@@ -27,7 +27,7 @@
        <script type="application/ld+json">…</script>
        ═══════════════════════════════════════════════════════════════════ -->
   <title>Which Spain Visa Is Right for You? | My Spanish Visa</title>
-  <meta name="description" content="Which Spain Visa Is Right for You?. Expert guidance for English-speaking foreigners navigating Spain visas and residency.">
+  <meta name="description" content="Which Spain visa is right for you? Answer 6 questions for an initial indication, using the figures for applications planned for 2027.">
   <link rel="canonical" href="https://www.myspanishvisa.com/visa-eligibility-quiz">
 
   <!-- Shared Open Graph defaults -->
@@ -590,7 +590,7 @@ main {
           "name": "What is the Digital Nomad Visa for Spain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Digital Nomad Visa (Visa de Nómada Digital) lets remote workers live in Spain while employed by non-Spanish companies. For 2026, plan on at least €2,849 a month for one applicant, with a higher amount if family members apply with you; you also need proof of your remote work."
+            "text": "The Digital Nomad Visa (Visa de Nómada Digital) lets remote workers live in Spain while employed by non-Spanish companies. For applications planned for 2027, plan on at least €3,001 a month for one applicant, with a higher amount if family members apply with you; you also need proof of your remote work."
           }
         },
         {
@@ -866,7 +866,7 @@ html, body { max-width: 100%; overflow-x: clip; }
       <div class="msv__trust-item">4,000+ people guided to Spanish visas</div>
       <div class="msv__trust-item">99.2% accuracy rate</div>
       <div class="msv__trust-item">UK & Spain-qualified immigration experts</div>
-      <div class="msv__trust-item">Updated for 2026 regulations</div>
+      <div class="msv__trust-item">Updated for the 2027 figures</div>
     </div>
   </div>
 
@@ -1033,8 +1033,16 @@ html, body { max-width: 100%; overflow-x: clip; }
             </div>
             <div class="msv__option-card" data-value="kids-only">
               <div class="msv__option-radio"></div>
-              <span class="msv__option-label">With children only</a>
+              <span class="msv__option-label">With children only</span>
             </div>
+          </div>
+          <div id="quiz-children-wrap" style="margin-top:1.5rem;" hidden>
+            <label for="quiz-children" style="display:block;font-weight:700;color:var(--navy);margin:0 0 .5rem;">How many children are moving with you?</label>
+            <select id="quiz-children" style="width:100%;max-width:320px;padding:.8rem 1rem;border:2px solid var(--border);border-radius:8px;font-size:1rem;font-family:inherit;background:var(--white);color:var(--navy);">
+              <option value="">Choose</option>
+              <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+              <option value="4">4</option><option value="5">5</option><option value="6">6</option>
+            </select>
           </div>
           <div class="msv__quiz-controls">
             <button class="msv__btn-back" onclick="quizApp.prevStep()">← Back</button>
@@ -1093,7 +1101,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <div class="msv__benefit-card">
           <div class="msv__benefit-icon">🎯</div>
           <div class="msv__benefit-title">Accuracy You Can Trust</div>
-          <div class="msv__benefit-desc">Built by immigration experts with 15+ years of visa experience and updated for 2026 regulations.</div>
+          <div class="msv__benefit-desc">Built by immigration experts with 15+ years of visa experience and updated for the 2027 figures.</div>
         </div>
         <div class="msv__benefit-card">
           <div class="msv__benefit-icon">✓</div>
@@ -1139,7 +1147,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <details>
           <summary>What is the Digital Nomad Visa for Spain?</summary>
           <div class="msv__faq-answer">
-            <p>The Digital Nomad Visa (Visa de Nómada Digital) lets remote workers live in Spain while employed by non-Spanish companies. For 2026, plan on at least €2,849 a month for one applicant, with a higher amount if family members apply with you; you also need proof of your remote work.</p>
+            <p>The Digital Nomad Visa (Visa de Nómada Digital) lets remote workers live in Spain while employed by non-Spanish companies. For applications planned for 2027, plan on at least €3,001 a month for one applicant, with a higher amount if family members apply with you; you also need proof of your remote work.</p>
           </div>
         </details>
         <details>
@@ -1238,6 +1246,9 @@ const quizApp = {
         const stepId = step.id;
         const value = card.dataset.value;
         this.answers[stepId] = value;
+        if (stepId === 'step6') {
+          document.getElementById('quiz-children-wrap').hidden = !(value === 'spouse-kids' || value === 'kids-only');
+        }
       });
     });
   },
@@ -1264,6 +1275,10 @@ const quizApp = {
     }
 
     if (this.currentStep === 6) {
+      if ((this.answers.step6 === 'spouse-kids' || this.answers.step6 === 'kids-only') && !document.getElementById('quiz-children').value) {
+        alert('Please choose how many children are moving with you.');
+        return;
+      }
       this.showResults();
       return;
     }
@@ -1363,31 +1378,37 @@ const quizApp = {
   },
 
   showResults() {
-    // 2026 bases (checked 17 Oct 2026): IPREM €600/month; SMI €1,221/month (RD 126/2026).
-    // NLV  (RD 1155/2024 art. 62.1): 400% IPREM + 100% per dependant.
-    // DNV  (consular guidance): 200% SMI + 75% first family member + 25% each further member.
-    // Student (RD 1155/2024 art. 35): 100% IPREM + 75% first family member + 50% each further member.
+    // Figures checked 29 Nov 2026. Results are for applications planned for 2027.
+    // DNV: SMI €1,286/month (RD 1013/2026 art. 1; in force 1 Jan 2027). Planning figure = annual SMI (x14) x percentages / 12, rounded up once.
+    //      200% for the applicant + 75% first family member + 25% each further member.
+    // NLV  (RD 1155/2024 art. 62.1): 400% IPREM + 100% per family member. IPREM €600/month, currently applicable (Ley 31/2022 DA 90ª).
+    // Student (RD 1155/2024 art. 35.h): 100% IPREM + 75% first family member + 50% each further member.
     const purpose = this.answers.step2;
     const step3 = this.answers.step3;
     const income = this.answers.step4;
     const family = this.answers.step6;
-    const extra = family === 'spouse' ? 1 : family === 'spouse-kids' ? 3 : family === 'kids-only' ? 2 : 0;
+    const hasPartner = family === 'spouse' || family === 'spouse-kids';
+    const kids = (family === 'spouse-kids' || family === 'kids-only') ? (parseInt(document.getElementById('quiz-children').value, 10) || 1) : 0;
+    const extra = (hasPartner ? 1 : 0) + kids;
     const eur = n => '€' + Math.round(n).toLocaleString('en-GB');
     const nlvMin = 2400 + 600 * extra;
-    const dnvMin = Math.ceil((34188 + (extra > 0 ? 12820.5 + 4273.5 * (extra - 1) : 0)) / 12); // 2026 planning basis: 200% of the annual SMI (€17,094) over 12 months
+    const dnvMin = Math.ceil((36008 + (extra > 0 ? 13503 + 4501 * (extra - 1) : 0)) / 12); // annual SMI €18,004
     const stuMin = 600 + (extra > 0 ? 450 + 300 * (extra - 1) : 0);
     const bandTop = { 'under-1000': 1000, '1000-2000': 2000, '2000-3500': 3500, '3500-5000': 5000, 'over-5000': Infinity }[income];
     const bandLow = { 'under-1000': 0, '1000-2000': 1000, '2000-3500': 2000, '3500-5000': 3500, 'over-5000': 5000 }[income];
-    const household = extra === 0 ? 'for one person' : 'for your household (' + (extra + 1) + ' people, as an estimate)';
-    const incomeNote = (min) => bandTop < min
-      ? 'Initial indication: the income band you selected may be below the 2026 guide of ' + eur(min) + '/month ' + household + '. Savings, other income or other details can change this, so ask our team for a specialist review.'
-      : (bandLow < min ? 'Initial indication: your income band is close to the 2026 guide of ' + eur(min) + '/month ' + household + '. Our team can review the details with you.'
-                       : 'Initial indication: your income band appears to meet the 2026 guide of ' + eur(min) + '/month ' + household + '.');
+    const kidsTxt = kids === 1 ? '1 child' : kids + ' children';
+    const who = hasPartner ? 'you, your partner' + (kids ? ' and ' + kidsTxt : '') : 'you and ' + kidsTxt;
+    const household = extra === 0 ? 'for one person' : 'for your household of ' + (extra + 1) + ' (' + who + ')';
+    const ipremNote = ' €600 a month is the currently applicable IPREM. No new figure has been published for 2027; if one is, we\'ll update this guidance.';
+    const incomeNote = (min) => (bandTop < min
+      ? 'Initial indication: the income band you selected may be below ' + eur(min) + '/month ' + household + '. Savings, other income or other details can change this, so ask our team for a specialist review.'
+      : (bandLow < min ? 'Initial indication: your income band is close to ' + eur(min) + '/month ' + household + '. Our team can review the details with you.'
+                       : 'Initial indication: your income band appears to meet ' + eur(min) + '/month ' + household + '.')) + ipremNote;
     const dnvNote = (min) => (bandTop < min
-      ? 'Initial indication: below the planning figure. The income band you selected may be below our 2026 planning figure of ' + eur(min) + '/month ' + household + '. Other documented work income or details can change this, so ask our team for a specialist review.'
-      : (bandLow < min ? 'Initial indication: close to the planning figure of ' + eur(min) + '/month ' + household + '. Our team can review the details with you.'
-                       : 'Initial indication: meets the planning figure of ' + eur(min) + '/month ' + household + '.'))
-      + ' The threshold that applies depends on your filing route (the UGE and consulates cite €2,442 a month for one person), so confirm it with us before you apply.';
+      ? 'Below the 2027 planning figure (initial indication): ' + eur(min) + '/month ' + household + '. Other documented work income or details can change this, so ask our team for a specialist review.'
+      : (bandLow < min ? 'Your income band spans the 2027 planning figure of ' + eur(min) + '/month ' + household + '. <a href="/spain-digital-nomad-visa-income-calculator?applicants=' + (extra + 1) + '">Use the calculator with your exact monthly income.</a>'
+                       : 'Meets the 2027 planning figure (initial indication): ' + eur(min) + '/month ' + household + '.'))
+      + ' <a href="/dnv-income-requirements#figures-basis">How the planning figure is calculated</a>.';
     let primaryVisa = null;
     let alternatives = [];
 
@@ -1398,8 +1419,9 @@ const quizApp = {
         desc: (purpose === 'property' ? 'Buying property does not by itself give you residency. ' : '') +
               'The Non-Lucrative Visa is for people living on pensions, savings, investments or rental income, without working. ' + incomeNote(nlvMin),
         requirements: ['Passive income or savings (400% of IPREM, plus 100% per dependant)', 'Private health insurance', 'Criminal record certificate', 'Medical certificate'],
-        timeline: 'Consulates decide within 1 month of a complete application',
-        financial: eur(nlvMin) + '/month ' + household + ', or savings covering the year',
+        timeline: 'Two stages of up to 1 month each: the residence authorisation, then the visa',
+        financialLabel: 'Minimum for 2027 applications:',
+        financial: eur(nlvMin) + '/month ' + household + ', or savings covering the year (currently applicable IPREM)',
         link: '/non-lucrative-visa-spain',
         apply: 'https://dashboard.platinumlegalspain.com/nlv'
       };
@@ -1410,9 +1432,9 @@ const quizApp = {
         desc: (step3 === 'self-employed'
                ? 'For freelancers working mainly for clients outside Spain (at least 3 months with your clients; Spanish clients up to 20% of your work). '
                : 'For employees working remotely for a company outside Spain (at least 3 months with your employer). ') + dnvNote(dnvMin),
-        requirements: ['Income of 200% of the minimum wage (plan on €2,849+ a month in 2026), plus family amounts', 'Degree or 3+ years’ professional experience', 'Employer letter or client contracts', 'Health cover'],
-        timeline: 'In Spain (UGE): about 20 working days; consulates vary',
-        financialLabel: '2026 planning figure:',
+        requirements: ['Income of 200% of the minimum wage (plan on €3,001+ a month for applications planned for 2027), plus family amounts', 'Degree or 3+ years’ professional experience', 'Employer letter or client contracts', 'Health cover'],
+        timeline: 'In Spain (UGE): a decision within 20 working days; at a consulate: within 10 working days',
+        financialLabel: '2027 planning figure:',
         financial: eur(dnvMin) + '/month ' + household + ' (confirm the threshold for your filing route)',
         link: '/digital-nomad-visa-spain',
         apply: 'https://dashboard.platinumlegalspain.com/dnv'
@@ -1427,10 +1449,11 @@ const quizApp = {
       primaryVisa = {
         name: 'Student Visa',
         icon: '🎓',
-        desc: 'For students accepted on a course at an authorised Spanish institution.' + (step3 === 'accepted' ? '' : ' You will need your acceptance letter before you apply.'),
+        desc: 'For students accepted on a course at an authorised Spanish institution.' + (step3 === 'accepted' ? '' : ' You will need your acceptance letter before you apply.') + ipremNote,
         requirements: ['Acceptance letter from an authorised institution', 'Proof of funds (100% of IPREM, plus family amounts)', 'Health insurance', 'Criminal record certificate if 18+'],
         timeline: 'Varies by consulate — apply well before your course starts',
-        financial: eur(stuMin) + '/month ' + household + ' (prepaid accommodation can count)',
+        financialLabel: 'Minimum for 2027 applications:',
+        financial: eur(stuMin) + '/month ' + household + ' (currently applicable IPREM; prepaid accommodation counts towards it)',
         link: '/student-visa-spain',
         apply: 'https://dashboard.platinumlegalspain.com/student-visa'
       };
@@ -1537,6 +1560,8 @@ const quizApp = {
     document.getElementById('step1').classList.remove('hidden');
     document.getElementById('currentStep').textContent = '1';
     document.getElementById('progressFill').style.width = '16.67%';
+    document.getElementById('quiz-children').value = '';
+    document.getElementById('quiz-children-wrap').hidden = true;
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 };

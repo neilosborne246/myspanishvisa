@@ -26,8 +26,8 @@
        <link rel="canonical" href="https://www.myspanishvisa.com/spain-digital-nomad-visa-income-calculator/">>
        <script type="application/ld+json">…</script>
        ═══════════════════════════════════════════════════════════════════ -->
-  <title>Digital Nomad Visa Income Calculator | My Spanish Visa</title>
-  <meta name="description" content="Digital Nomad Visa Income Calculator. Expert guidance for English-speaking foreigners on Spain visas and residency.">
+  <title>Digital Nomad Visa Income Calculator 2027 | My Spanish Visa</title>
+  <meta name="description" content="Check your income against Spain's Digital Nomad Visa planning figure for applications planned for 2027, for one applicant or a family.">
   <link rel="canonical" href="https://www.myspanishvisa.com/spain-digital-nomad-visa-income-calculator">
 
   <!-- Shared Open Graph defaults -->
@@ -522,7 +522,7 @@ main {
       "@type": "WebPage",
       "@id": "https://www.myspanishvisa.com/spain-digital-nomad-visa-income-calculator/#webpage",
       "url": "https://www.myspanishvisa.com/spain-digital-nomad-visa-income-calculator/",
-      "name": "Spain Digital Nomad Visa Income Calculator 2026 | Check If You Qualify | My Spanish Visa",
+      "name": "Spain Digital Nomad Visa Income Calculator 2027 | Check If You Qualify | My Spanish Visa",
       "description": "Free calculator to determine if your income meets Spain's Digital Nomad Visa requirements. Calculate income needs, family member costs, and check Beckham Law benefits.",
       "isPartOf": { "@id": "https://www.myspanishvisa.com/#website" },
       "breadcrumb": { "@id": "https://www.myspanishvisa.com/spain-digital-nomad-visa-income-calculator/#breadcrumb" }
@@ -559,7 +559,7 @@ main {
           "name": "What is the income requirement for Spain's Digital Nomad Visa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The DNV requires annual income of 200% of Spain's Minimum Interprofessional Salary (SMI). For 2026, plan on at least €2,849 a month for one applicant, with a higher amount if family members apply with you. This is our planning figure: €34,188 a year spread over 12 months, matching the consulate in Buenos Aires's description of €2,442 a month over 14 payments. The UGE and consulates cite €2,442 a month, so confirm the threshold for your filing route. The first family member adds 75% of the minimum wage (about €1,068 a month on this basis) and each further member 25% (about €356)."
+            "text": "The DNV requires annual income of 200% of Spain's Minimum Interprofessional Salary (SMI). For applications planned for 2027, plan on at least €3,001 a month for one applicant, with a higher amount if family members apply with you. This is our planning figure: €36,008 a year spread over 12 months, using the method the consulate in Buenos Aires describes: €2,572 a month (calculated from the published 2027 minimum wage) over 14 payments. The official basis is €2,572 a month (calculated from the published 2027 minimum wage), so confirm the threshold for your filing route. The first family member adds 75% of the minimum wage (about €1,126 a month on this basis) and each further member 25% (about €376)."
           }
         },
         {
@@ -591,7 +591,7 @@ main {
           "name": "How does the calculator handle multiple family members?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Enter the total number of applicants (1-6) in the dropdown. The calculator adds 75% of the annual minimum wage (€12,820.50) for the first family member and 25% (€4,273.50) for each further member. The results show the total requirement and the breakdown."
+            "text": "Enter the total number of applicants (1-6) in the dropdown. The calculator adds 75% of the annual minimum wage (€13,503) for the first family member and 25% (€4,501) for each further member. The results show the total requirement and the breakdown."
           }
         },
         {
@@ -615,7 +615,7 @@ main {
           "name": "Is this calculator estimate accurate for my application?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This calculator provides an estimate based on 2026 requirements. Tax rates and visa income thresholds may change. For official confirmation, submit your documentation to Spanish immigration authorities or consult with an immigration lawyer specializing in DNV applications."
+            "text": "This calculator provides an estimate based on the figures for applications planned for 2027. Tax rates and visa income thresholds may change. For official confirmation, submit your documentation to Spanish immigration authorities or consult with an immigration lawyer specializing in DNV applications."
           }
         },
         {
@@ -817,7 +817,7 @@ html, body { max-width: 100%; overflow-x: clip; }
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">Qualifying Income Check</div>
         <h1>Digital Nomad Visa <span class="msv__shimmer">Income Calculator</span></h1>
-        <p>Instantly determine if your income meets Spain's Digital Nomad Visa requirements for 2026. Check your qualification status, calculate family member costs, and explore Beckham Law tax benefits.</p>
+        <p>Instantly determine if your income meets Spain's Digital Nomad Visa requirements for applications planned for 2027. Check your qualification status, calculate family member costs, and explore Beckham Law tax benefits.</p>
       </div>
     </div>
   </section>
@@ -860,6 +860,8 @@ html, body { max-width: 100%; overflow-x: clip; }
               <option value="4">4 (Primary + 3)</option>
               <option value="5">5 (Primary + 4)</option>
               <option value="6">6 (Primary + 5)</option>
+              <option value="7">7 (Primary + 6)</option>
+              <option value="8">8 (Primary + 7)</option>
             </select>
           </div>
         </div>
@@ -890,7 +892,7 @@ html, body { max-width: 100%; overflow-x: clip; }
           </div>
         </div>
 
-        <button class="dnv-calc-btn" onclick="calculateDNV()">Calculate My DNV Requirement</button>
+        <button class="dnv-calc-btn" onclick="calculateDNV()">Calculate my DNV planning figure</button>
 
         <!-- Results Section -->
         <div class="dnv-results" id="dnv-results">
@@ -900,7 +902,7 @@ html, body { max-width: 100%; overflow-x: clip; }
               <div class="dnv-result-title" id="dnv-result-title"></div>
             </div>
           </div>
-          <p class="dnv-route-note" style="font-size:.85rem;color:var(--muted);margin:.75rem 0 0;">This compares your income with our 2026 planning figure. The threshold that applies depends on your filing route: the UGE and consulates cite €2,442 a month for one applicant (200% of the €1,221 monthly minimum wage), so confirm the figure for your route with us before you apply.</p>
+          <p class="dnv-route-note" id="dnv-route-note" style="font-size:.85rem;color:var(--muted);margin:.75rem 0 0;">For applications planned for 2027. This is our planning figure, not an official threshold; confirm the figure for your filing route with us before you apply. <a href="/dnv-income-requirements#figures-basis">How the planning figure is calculated</a>.</p>
 
           <div class="dnv-result-grid">
             <div class="dnv-result-item">
@@ -968,14 +970,14 @@ html, body { max-width: 100%; overflow-x: clip; }
 
       <div style="max-width: 750px;">
         <h3>The Income Threshold Explained</h3>
-        <p>The DNV income requirement is set at <strong>200% of Spain's Minimum Interprofessional Salary (SMI)</strong>. For 2026, the SMI is €1,221 per month, paid 14 times a year (€17,094 a year). The UGE and consulates cite €2,442 a month. The consulate in Buenos Aires describes this as €2,442 over 14 payments (€34,188 a year), which is €2,849 a month over 12 payments. This calculator uses that 12-month figure as our planning figure; confirm the threshold that applies to your filing route.</p>
-        <p>The first family member applying with you adds <strong>75% of the SMI</strong> (€12,820.50 a year, about €1,068 a month on the 12-month basis), and each further member adds <strong>25%</strong> (€4,273.50 a year, about €356 a month).</p>
+        <p>The DNV income requirement is set at <strong>200% of Spain's Minimum Interprofessional Salary (SMI)</strong>. From 1 January 2027 the SMI is €1,286 per month, paid 14 times a year (€18,004 a year). The official basis is €2,572 a month (calculated from the published 2027 minimum wage). Using the method the consulate in Buenos Aires describes, that is €2,572 (calculated from the published 2027 minimum wage) over 14 payments (€36,008 a year), which is €3,001 a month over 12 payments. This calculator uses that 12-month figure as our planning figure; confirm the threshold that applies to your filing route.</p>
+        <p>The first family member applying with you adds <strong>75% of the SMI</strong> (€13,503 a year, about €1,126 a month on the 12-month basis), and each further member adds <strong>25%</strong> (€4,501 a year, about €376 a month).</p>
 
         <h3 style="margin-top: 2rem;">Example Household Income Needs</h3>
         <ul>
-          <li><strong>Single applicant:</strong> €34,188/year (€2,849/month)</li>
-          <li><strong>Applicant + spouse:</strong> €47,009/year (€3,918/month)</li>
-          <li><strong>Applicant + spouse + child:</strong> €51,282/year (€4,274/month)</li>
+          <li><strong>Single applicant:</strong> €36,008/year (€3,001/month)</li>
+          <li><strong>Applicant + spouse:</strong> €49,511/year (€4,126/month)</li>
+          <li><strong>Applicant + spouse + child:</strong> €54,012/year (€4,501/month)</li>
         </ul>
 
         <p style="margin-top: 2rem; padding: 1.2rem; background: #f0f7ff; border-left: 3px solid var(--red); border-radius: 6px;"><strong>Note:</strong> Family members don't necessarily need to have independent income—they rely on the primary applicant's income to meet the household requirement. However, each person increases the total threshold.</p>
@@ -1087,7 +1089,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <details>
           <summary>What is the income requirement for Spain's Digital Nomad Visa?</summary>
           <div class="msv__faq-answer">
-            <p>The DNV requires annual income of 200% of Spain's Minimum Interprofessional Salary (SMI). For 2026, plan on at least €2,849 a month for one applicant, with a higher amount if family members apply with you. This is our planning figure: €34,188 a year spread over 12 months, matching the consulate in Buenos Aires's description of €2,442 a month over 14 payments. The UGE and consulates cite €2,442 a month, so confirm the threshold for your filing route. The first family member adds 75% of the minimum wage (about €1,068 a month on this basis) and each further member 25% (about €356).</p>
+            <p>The DNV requires annual income of 200% of Spain's Minimum Interprofessional Salary (SMI). For applications planned for 2027, plan on at least €3,001 a month for one applicant, with a higher amount if family members apply with you. This is our planning figure: €36,008 a year spread over 12 months, using the method the consulate in Buenos Aires describes: €2,572 a month (calculated from the published 2027 minimum wage) over 14 payments. The official basis is €2,572 a month (calculated from the published 2027 minimum wage), so confirm the threshold for your filing route. The first family member adds 75% of the minimum wage (about €1,126 a month on this basis) and each further member 25% (about €376).</p>
           </div>
         </details>
         <details>
@@ -1111,7 +1113,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <details>
           <summary>How does the calculator handle multiple family members?</summary>
           <div class="msv__faq-answer">
-            <p>Enter the total number of applicants (1-6) in the dropdown. The calculator adds 75% of the annual minimum wage (€12,820.50) for the first family member and 25% (€4,273.50) for each further member. The results show the total requirement and the breakdown.</p>
+            <p>Enter the total number of applicants (1-6) in the dropdown. The calculator adds 75% of the annual minimum wage (€13,503) for the first family member and 25% (€4,501) for each further member. The results show the total requirement and the breakdown.</p>
           </div>
         </details>
         <details>
@@ -1129,7 +1131,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <details>
           <summary>Is this calculator estimate accurate for my application?</summary>
           <div class="msv__faq-answer">
-            <p>This calculator provides an estimate based on 2026 requirements. Tax rates and visa income thresholds may change. For official confirmation, submit your documentation to Spanish immigration authorities or consult with an immigration lawyer specializing in DNV applications.</p>
+            <p>This calculator provides an estimate based on the figures for applications planned for 2027. Tax rates and visa income thresholds may change. For official confirmation, submit your documentation to Spanish immigration authorities or consult with an immigration lawyer specializing in DNV applications.</p>
           </div>
         </details>
         <details>
@@ -1204,9 +1206,9 @@ const exchangeRates = {
   'CHF': 0.94
 };
 
-const smiMonthly = 1221; // RD 126/2026: €1,221/month in 14 payments
-const smiAnnual = smiMonthly * 14; // 14 payments = €17,094
-const primaryRequirement = smiAnnual * 2; // 200% of the annual SMI = €34,188 (€2,849/month over 12)
+const smiMonthly = 1286; // RD 1013/2026 art. 1: €1,286/month (14 payments), in force 1 January 2027
+const smiAnnual = smiMonthly * 14; // €18,004 (art. 3.1)
+const primaryRequirement = smiAnnual * 2; // planning figure: 200% of the annual SMI = €36,008 (€3,001/month over 12, rounded up)
 const familyRequirement = smiAnnual * 0.75; // 75%, first family member
 const furtherRequirement = smiAnnual * 0.25; // 25%, each further member
 
@@ -1244,12 +1246,12 @@ function calculateDNV() {
   resultsDiv.classList.add('show');
 
   document.getElementById('dnv-result-icon').textContent = qualifies ? '✅' : '⚠️';
-  document.getElementById('dnv-result-title').textContent = qualifies ? 'Meets the planning figure' : 'Below the planning figure';
+  document.getElementById('dnv-result-title').textContent = qualifies ? 'Meets the 2027 planning figure' : 'Below the 2027 planning figure';
   document.getElementById('dnv-required-eur').textContent = formatCurrency(totalRequirementEUR, 'EUR');
   document.getElementById('dnv-your-income').textContent = formatCurrency(annualIncomeEUR, 'EUR');
   document.getElementById('dnv-your-income-currency').textContent = currency;
   document.getElementById('dnv-required-monthly').textContent = formatCurrency(monthlyRequirementEUR, 'EUR');
-  document.getElementById('dnv-status-badge').textContent = qualifies ? '✅ Meets the planning figure' : '⚠️ Below the planning figure';
+  document.getElementById('dnv-status-badge').textContent = qualifies ? '✅ Meets the 2027 planning figure' : '⚠️ Below the 2027 planning figure';
   document.getElementById('dnv-status-badge').style.color = qualifies ? '#22c55e' : '#ef4444';
 
   document.getElementById('dnv-progress-fill').style.width = progressPercent + '%';
@@ -1284,6 +1286,12 @@ function calculateDNV() {
 
   window.scrollTo({ top: resultsDiv.offsetTop - 100, behavior: 'smooth' });
 }
+
+// Household size passed from the eligibility quiz (?applicants=1..8)
+(function () {
+  const n = new URLSearchParams(window.location.search).get('applicants');
+  if (n && /^[1-8]$/.test(n)) document.getElementById('dnv-applicants').value = n;
+})();
 
 document.addEventListener('keypress', function(e) {
   if (e.key === 'Enter' && document.activeElement.id === 'dnv-monthly-income') {
