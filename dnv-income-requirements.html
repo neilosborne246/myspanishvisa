@@ -566,6 +566,7 @@ main {
   </style>
 <style>/* Health Insurance menu: compact spacing between 900 and 1100px; keep page list styles out of header/footer */@media (max-width:1100px){.msv-nav__links > li > a,.msv-nav__links > li > button{padding:.5rem .4rem}.msv-nav__cta{padding-left:.85rem;padding-right:.85rem}}.msv .msv-nav ul li,.msv .msv-footer ul li{padding:0;margin:0;font-size:inherit;color:inherit}.msv .msv-nav ul li::before,.msv .msv-footer ul li::before{content:none;display:none}</style>
 <style>/* visual repair: R4 sticky header */html{scroll-padding-top:104px}@media (max-width:900px){.msv-nav__mobile.open{max-height:calc(100vh - 92px);overflow-y:auto;overscroll-behavior:contain}}</style>
+<style id="msv-table-scroll">.msv-table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}.msv-table-scroll>table{margin-left:0;margin-right:0}.msv-table-scroll:focus-visible{outline:2px solid #1a2b4a;outline-offset:2px}@media print{.msv-table-scroll{overflow:visible}}</style>
 </head>
 <body class="msv">
 <header class="msv-nav" role="banner">
@@ -742,6 +743,7 @@ main {
         <p>For applications planned for 2027, the figures use Spain's minimum wage of <strong>€1,286 a month</strong> (€18,004 a year, paid in 14 instalments), which takes effect on <strong>1 January 2027</strong>.</p>
       </div>
 
+      <div class="msv-table-scroll" role="region" aria-label="For applications planned for 2027 (monthly)" tabindex="0">
       <table class="income-table">
         <caption style="caption-side:top;text-align:left;font-weight:700;color:var(--navy);padding-bottom:.5rem;">For applications planned for 2027 (monthly)</caption>
         <thead><tr><th>Household</th><th>Our planning figure</th><th>Official basis (calculated from the published 2027 minimum wage)</th></tr></thead>
@@ -753,6 +755,7 @@ main {
           <tr><td>Applicant + 4 family members</td><td>€5,252</td><td>€4,501</td></tr>
         </tbody>
       </table>
+      </div>
       <p>As annual amounts, the planning figure is <strong>€36,008</strong> for one applicant, <strong>€49,511</strong> with one family member, <strong>€54,012</strong> with two, <strong>€58,513</strong> with three and <strong>€63,014</strong> with four.</p>
 
       <h3 id="figures-basis">How we calculate these figures</h3>
@@ -760,6 +763,7 @@ main {
       <p>Our <strong>planning figure</strong> is not an official threshold. It applies the same percentages to the annual minimum wage (14 payments) and spreads the result over 12 months, as the Spanish consulate in Buenos Aires describes, so it is the safer amount to show on any filing route. Household figures are worked out from the exact annual amount for the whole household and rounded up once, to the next whole euro. Official amounts are shown exactly. Each further family member adds €321.50 a month to the official basis, as calculated from the published 2027 minimum wage.</p>
 
       <h3>For comparison: 2026 figures</h3>
+      <div class="msv-table-scroll" role="region" aria-label="2026, until 31 December 2026 (minimum wage €1,221 a month)" tabindex="0">
       <table class="income-table">
         <caption style="caption-side:top;text-align:left;font-weight:700;color:var(--navy);padding-bottom:.5rem;">2026, until 31 December 2026 (minimum wage €1,221 a month)</caption>
         <thead><tr><th>Household</th><th>Our planning figure</th><th>Official basis</th></tr></thead>
@@ -770,6 +774,7 @@ main {
           <tr><td>Applicant + 3 family members</td><td>€4,630</td><td>€3,968.25</td></tr>
         </tbody>
       </table>
+      </div>
       <p style="font-size:0.8rem;color:var(--muted);">For 2026 the UGE's English FAQ and the consulates cite €2,442 a month for one applicant.</p>
 
       <div class="msv__alert msv__alert--info">
@@ -981,6 +986,7 @@ main {
         <p>Not everything that puts money in your bank account counts as income for the DNV. Spain also considers your tax obligations—see our guide on <a href="/dnv-tax-spain">tax and Beckham Law advantages</a> for how income is treated after you move. Here's what Spain recognizes:</p>
       </div>
 
+      <div class="msv-table-scroll" role="region" aria-label="What Counts as &quot;Income&quot;" tabindex="0">
       <table class="income-table">
         <thead>
           <tr>
@@ -1027,6 +1033,7 @@ main {
           </tr>
         </tbody>
       </table>
+      </div>
 
       <h3 style="margin-top: 2rem;">Income vs. Savings: The Key Distinction</h3>
       <p>Spain's Digital Nomad Visa is an <strong>income requirement</strong>, not a wealth requirement. The logic: you need to show you can support yourself through work, not by spending down savings. However, if your income is slightly below the threshold but you have substantial savings, you may be able to supplement your application with a savings declaration (though this is not guaranteed and varies by officer). To understand the full <a href="/dnv-documents">list of documents needed</a>, including how to present savings evidence, review our checklist.</p>

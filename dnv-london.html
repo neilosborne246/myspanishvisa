@@ -618,6 +618,7 @@ main {
   </style>
 <style>/* Health Insurance menu: compact spacing between 900 and 1100px; keep page list styles out of header/footer */@media (max-width:1100px){.msv-nav__links > li > a,.msv-nav__links > li > button{padding:.5rem .4rem}.msv-nav__cta{padding-left:.85rem;padding-right:.85rem}}.msv .msv-nav ul li,.msv .msv-footer ul li{padding:0;margin:0;font-size:inherit;color:inherit}.msv .msv-nav ul li::before,.msv .msv-footer ul li::before{content:none;display:none}</style>
 <style>/* visual repair: R4 sticky header */html{scroll-padding-top:104px}@media (max-width:900px){.msv-nav__mobile.open{max-height:calc(100vh - 92px);overflow-y:auto;overscroll-behavior:contain}}</style>
+<style id="msv-table-scroll">.msv-table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}.msv-table-scroll>table{margin-left:0;margin-right:0}.msv-table-scroll:focus-visible{outline:2px solid #1a2b4a;outline-offset:2px}@media print{.msv-table-scroll{overflow:visible}}</style>
 </head>
 <body class="msv">
 <header class="msv-nav" role="banner">
@@ -1003,6 +1004,7 @@ main {
             </ul>
 
             <h3>Complete Document Checklist</h3>
+            <div class="msv-table-scroll" role="region" aria-label="Complete Document Checklist" tabindex="0">
             <table class="msv__comparison-table">
                 <thead>
                     <tr>
@@ -1058,6 +1060,7 @@ main {
                     </tr>
                 </tbody>
             </table>
+            </div>
 
             <h3>Pro Tips for London Applicants</h3>
             <ul>
