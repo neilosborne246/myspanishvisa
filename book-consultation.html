@@ -548,6 +548,7 @@ body {
 <!-- ═══════════════════════════════════════════════════
      SITE NAVIGATION
      ═══════════════════════════════════════════════════ -->
+<style>/* v2: returning-client login link */.msv-nav__login{color:rgba(255,255,255,.85)!important;font-size:.8rem;font-weight:600;text-decoration:none;white-space:nowrap;margin-right:.9rem;flex-shrink:0}.msv-nav__login:hover{color:#fff!important;text-decoration:underline}@media (max-width:1199px){.msv-nav__login-pre{display:none}.msv-nav__login{margin-right:0}.msv-nav__inner{gap:1rem}}@media (max-width:980px){.msv-nav__inner{padding:0 1rem;gap:.75rem}.msv-nav__logo img{width:160px;height:auto}.msv-nav__links > li > a,.msv-nav__links > li > button{padding:.5rem .3rem}}@media (max-width:900px){.msv-nav__login{display:none}}</style>
 <header class="msv-nav" role="banner">
   <div class="msv-nav__inner">
     <a href="/" class="msv-nav__logo" aria-label="My Spanish Visa — Home"><img src="/assets/images/msv-logo-white.png" alt="My Spanish Visa" height="72" style="display:block;"></a>
@@ -594,7 +595,8 @@ body {
         <li><a href="/contact-us">Contact</a></li>
       </ul>
     </nav>
-    <a href="/book-consultation" class="msv-nav__cta">Start My Application →</a>
+    <a href="https://dashboard.platinumlegalspain.com/login-dashboard" class="msv-nav__login"><span class="msv-nav__login-pre">Already started? </span>Log in</a>
+    <a href="/book-consultation" class="msv-nav__cta">Choose Your Visa Service →</a>
     <button class="msv-nav__burger" aria-label="Open menu" aria-expanded="false" onclick="var m=document.querySelector('.msv-nav__mobile');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open);">
       <span></span><span></span><span></span>
     </button>
@@ -614,7 +616,8 @@ body {
     <a href="/best-visa-move-to-spain">Compare All Visas</a>
     <a href="/blog-index">Blog &amp; Guides</a>
     <a href="/about-us">About Us</a>    <a href="/contact-us">Contact</a>
-    <a href="/book-consultation" class="msv-nav__mobile-cta">Start My Application →</a>
+    <a href="https://dashboard.platinumlegalspain.com/login-dashboard">Already started? Log in</a>
+    <a href="/book-consultation" class="msv-nav__mobile-cta">Choose Your Visa Service →</a>
   </nav>
 </header>
 
@@ -793,7 +796,7 @@ body {
                     <h3>Not sure which applies to you?</h3>
                     <p>Create an account and start the application process &mdash; our questionnaire will help identify the right route based on your income, employment, and plans for Spain.</p>
                 </div>
-                <a href="https://dashboard.platinumlegalspain.com/nlv" class="msv__btn msv__btn--primary" style="flex-shrink:0;">Start Your Application</a>
+                <a href="#visa-options" class="msv__btn msv__btn--primary" style="flex-shrink:0;">Choose your visa service</a>
             </div>
 
         </div>
@@ -936,7 +939,7 @@ body {
                 <details>
                     <summary>What should I include when I first get in touch?</summary>
                     <div class="msv__faq-answer">
-                        <p>Tell us your nationality, the country where you legally live, the route you&rsquo;re considering, your main source of income, who will move with you and when you plan to move. Mention straight away if you&rsquo;ve had a visa refused or your current permission expires soon. Please don&rsquo;t send passports, certificates or other personal documents by email or in your first message. If we ask for documents, upload them through your secure <a href="https://dashboard.platinumlegalspain.com/">client portal</a>.</p>
+                        <p>Tell us your nationality, the country where you legally live, the route you&rsquo;re considering, your main source of income, who will move with you and when you plan to move. Mention straight away if you&rsquo;ve had a visa refused or your current permission expires soon. Please don&rsquo;t send passports, certificates or other personal documents by email or in your first message. If we ask for documents, upload them through your secure <a href="https://dashboard.platinumlegalspain.com/login-dashboard">client portal</a>.</p>
                     </div>
                 </details>
             </div>
@@ -952,7 +955,7 @@ body {
                 <span style="color: rgba(255,255,255,0.7);">Personalised document checklist</span>
             </div>
             <div class="msv__btn-group" style="justify-content: center;">
-                <a href="https://dashboard.platinumlegalspain.com/nlv" class="msv__btn msv__btn--primary">Start My Application</a>
+                <a href="#visa-options" class="msv__btn msv__btn--primary">Choose your visa service</a>
                 <a href="/contact-us" class="msv__btn msv__btn--outline-white">Speak to a Specialist</a>
             </div>
         </div>
@@ -1017,7 +1020,7 @@ body {
         <li><a href="/about-us">About Us</a></li>
         <li><a href="/contact-us">Contact</a></li>
         <li><a href="https://www.platinumlegalspain.com" rel="noopener">Platinum Legal Spain</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/nlv">Client Portal</a></li>
+        <li><a href="https://dashboard.platinumlegalspain.com/login-dashboard">Client Login</a></li>
       </ul>
     </div>
   </div>
@@ -1105,7 +1108,7 @@ body {
       "name": "What should I include when I first get in touch?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tell us your nationality, the country where you legally live, the route you’re considering, your main source of income, who will move with you and when you plan to move. Mention straight away if you’ve had a visa refused or your current permission expires soon. Please don’t send passports, certificates or other personal documents by email or in your first message. If we ask for documents, upload them through your secure <a href=\"https://dashboard.platinumlegalspain.com/\">client portal</a>."
+        "text": "Tell us your nationality, the country where you legally live, the route you’re considering, your main source of income, who will move with you and when you plan to move. Mention straight away if you’ve had a visa refused or your current permission expires soon. Please don’t send passports, certificates or other personal documents by email or in your first message. If we ask for documents, upload them through your secure <a href=\"https://dashboard.platinumlegalspain.com/login-dashboard\">client portal</a>."
       }
     }
   ]
