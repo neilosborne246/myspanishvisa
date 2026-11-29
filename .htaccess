@@ -48,7 +48,14 @@ RewriteRule ^homepage(?:\.html)?/?$ / [R=301,L]
 #     Files stay in the repo; no page or script loads them at runtime (checked 23 Nov 2026).
 RewriteRule ^(?:msv-menu|msv-footer|msv-navigation-menu|_template|MSV_ContactUs_SEO_Schema|MSV_MoveToSpain_SEO_Schema|MSV_SpainVisaOptions_SEO_Schema|MSV_TIE_Guides_SEO|MSV_JSON_LD_Schema_All_Pages)(?:\.html)?$ - [G,L]
 
-# 5) PDFs (dnv-document-checklist, moving-to-spain-checklist, nlv-document-checklist) are kept and still served.
+# 5) Retired PDF checklists -> the page that replaces each (301, one hop).
+#    Supersedes the 18 Oct 2026 note ("PDFs ... are kept and still served"): retired 29 Nov 2026 with owner approval,
+#    because the PDFs carried wrong figures and rules (DNV income EUR 33,150; IPREM given as EUR 2,400; DNV visa "valid for 2 years").
+#    The PDF files are removed from the repo. Absolute targets: the HTTPS and www rules above have already run, and these
+#    rules sit before the .html and clean-URL rules below, so each PDF gets exactly one 301 to a URL that returns 200 directly.
+RewriteRule ^dnv-document-checklist\.pdf$ https://www.myspanishvisa.com/dnv-documents [R=301,L,NC]
+RewriteRule ^nlv-document-checklist\.pdf$ https://www.myspanishvisa.com/nlv-documents [R=301,L,NC]
+RewriteRule ^moving-to-spain-checklist\.pdf$ https://www.myspanishvisa.com/move-to-spain [R=301,L,NC]
 
 # Student "renewal" is an extension of stay: one page owns the intent
 RewriteRule ^student-visa-spain-renewal(?:\.html)?/?$ https://www.myspanishvisa.com/student-visa-spain-extension [R=301,L]
