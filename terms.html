@@ -13,22 +13,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="https://js-eu1.hsforms.net">
-  <link rel="dns-prefetch" href="https://dashboard.platinumlegalspain.com">
+  <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ═══════════════════════════════════════════════════════════════════
-       PAGE-SPECIFIC HEAD — replace block below per page:
-       <title>Terms & Conditions | My Spanish Visa</title>
-       <meta name="description" content="…">
-       <meta property="og:title" content="…">
-       <meta property="og:description" content="…">
-       <meta property="og:url" content="https://www.myspanishvisa.com/…">
-       <meta property="og:image" content="…">
-       <link rel="canonical" href="https://www.myspanishvisa.com/terms/">>
-       <script type="application/ld+json">…</script>
-       ═══════════════════════════════════════════════════════════════════ -->
-  <title>Terms of Service | My Spanish Visa</title>
-  <meta name="description" content="Terms of Service. My Spanish Visa — Spain visa and residency guidance for English speakers.">
+  <title>Terms &amp; Conditions | My Spanish Visa</title>
+  <meta name="description" content="Terms &amp; Conditions for My Spanish Visa visa services, provided by Retail Consulting UK Ltd: scope, fees and instalments, cancellation, refunds, liability and governing law.">
   <link rel="canonical" href="https://www.myspanishvisa.com/terms">
+  <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/terms">
+  <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/terms">
+  <link rel="alternate" hreflang="fr" href="https://www.myspanishvisa.com/fr/terms">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.myspanishvisa.com/pt-br/terms">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.myspanishvisa.com/zh-cn/terms">
+  <link rel="alternate" hreflang="ru" href="https://www.myspanishvisa.com/ru/terms">
+  <link rel="alternate" hreflang="ar" href="https://www.myspanishvisa.com/ar/terms">
+  <link rel="alternate" hreflang="tr" href="https://www.myspanishvisa.com/tr/terms">
+  <link rel="alternate" hreflang="fa" href="https://www.myspanishvisa.com/fa/terms">
+  <link rel="alternate" hreflang="zh-TW" href="https://www.myspanishvisa.com/zh-tw/terms">
+  <link rel="alternate" hreflang="x-default" href="https://www.myspanishvisa.com/terms">
 
   <!-- Shared Open Graph defaults -->
   <meta property="og:type" content="website">
@@ -431,6 +431,108 @@ main {
   <link rel="icon" type="image/png" href="/assets/images/msv-favicon.png">
   <link rel="apple-touch-icon" href="/assets/images/msv-favicon.png">
 <style>/* Health Insurance menu: compact spacing between 900 and 1100px; keep page list styles out of header/footer */@media (max-width:1100px){.msv-nav__links > li > a,.msv-nav__links > li > button{padding:.5rem .4rem}.msv-nav__cta{padding-left:.85rem;padding-right:.85rem}}.msv .msv-nav ul li,.msv .msv-footer ul li{padding:0;margin:0;font-size:inherit;color:inherit}.msv .msv-nav ul li::before,.msv .msv-footer ul li::before{content:none;display:none}</style>
+<style id="msv-lang-css">
+.msv-langbar{background:#07101f;border-bottom:1px solid rgba(255,255,255,.12);position:relative;z-index:9600}
+.msv-langbar__inner{max-width:1200px;margin:0 auto;padding:0 1.5rem;display:flex;justify-content:flex-end;align-items:center;min-height:48px}
+/* flex-end is the logical end: right in LTR, left in RTL; the menu is anchored to the same edge */
+.msv-lang{position:relative}
+.msv-lang__btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;min-width:44px;padding:0 .9rem;margin:2px 0;background:#13233f;color:#fff;border:1.5px solid rgba(255,255,255,.75);border-radius:8px;font:600 15px/1.2 system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer}
+.msv-lang__btn:hover{background:#1c3359}
+.msv-lang__btn:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.msv-lang__icon{flex:0 0 auto}
+.msv-lang__arrow{font-size:.8rem;transition:transform .15s}
+.msv-lang__btn[aria-expanded="true"] .msv-lang__arrow{transform:rotate(180deg)}
+.msv-lang__menu{position:absolute;top:calc(100% + 6px);right:0;z-index:10050;list-style:none;margin:0;padding:.35rem 0;background:#fff;color:#0c1930;border:1px solid #cfd8e3;border-radius:10px;box-shadow:0 12px 32px rgba(12,25,48,.28);min-width:260px;max-width:calc(100vw - 2rem);max-height:calc(100vh - 80px);overflow-y:auto}
+[dir="rtl"] .msv-lang__menu{right:auto;left:0}
+.msv-lang__menu[hidden]{display:none}
+.msv-lang__menu li{margin:0;padding:0;list-style:none}
+.msv-lang__menu li::before{content:none!important;display:none!important}
+.msv-lang__item{position:relative;display:grid;grid-template-columns:20px 1fr;column-gap:.7rem;align-items:center;min-height:44px;padding:.45rem 2.4rem .45rem 1rem;color:#0c1930!important;text-decoration:none!important;font:600 15px/1.3 system-ui,-apple-system,'Segoe UI',sans-serif}
+.msv-lang__item:hover,.msv-lang__item:focus{background:#eef3f9;outline:none}
+.msv-lang__item:focus-visible{outline:3px solid #0c1930;outline-offset:-3px}
+.msv-lang__item.is-current{background:#e3ecf7}
+.msv-lang__item.is-current::after{content:"✓";position:absolute;right:1rem;top:50%;transform:translateY(-50%)}
+[dir="rtl"] .msv-lang__item.is-current::after{right:auto;left:1rem}
+.msv-lang__flag{display:block;width:20px;height:15px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(12,25,48,.22);flex:0 0 auto}
+.msv-lang__item .msv-lang__flag{grid-column:1;grid-row:1}
+.msv-lang__item-name{grid-column:2;grid-row:1}
+[dir="rtl"] .msv-lang__item{padding:.45rem 1rem .45rem 2.4rem}
+.msv-lang__btn .msv-lang__flag{box-shadow:0 0 0 1px rgba(255,255,255,.55)}
+.msv-lang__item-note{grid-column:2;grid-row:2;display:block;font-weight:500;font-size:12.5px;color:#4a5568;margin-top:2px}
+@media (max-width:480px){.msv-langbar__inner{padding:0 1rem}.msv-lang__btn{font-size:15px}}
+@media print{.msv-langbar{display:none}}
+</style>
+<style id="msv-header-v2-css">
+/* header v2: selector in the main header, menu bar below */
+.msv-nav--v2{display:block}
+.msv-nav--v2 .msv-nav__inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:1rem;min-height:76px;padding:0 1.5rem}
+.msv-nav--v2 .msv-nav__inner,.msv-nav--v2 .msv-nav__links,.msv-nav--v2 .msv-nav__links>li,.msv-nav--v2 .msv-nav__links>li>a,.msv-nav--v2 .msv-nav__links>li>button{height:auto!important}
+.msv-nav--v2 .msv-nav__inner{min-height:78px}
+.msv-nav--v2 .msv-nav__logo{margin-inline-end:auto}
+.msv-nav--v2 .msv-lang{position:relative}
+.msv-nav--v2 .msv-lang__btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 .95rem;background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;font:600 15px/1.2 system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer;white-space:nowrap}
+.msv-nav--v2 .msv-lang__btn:hover{background:rgba(255,255,255,.16);border-color:#fff}
+.msv-nav--v2 .msv-lang__btn:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.msv-nav--v2 .msv-lang__icon{width:20px;height:20px}
+.msv-nav--v2 .msv-lang__menu{right:0;left:auto;top:calc(100% + 8px)}
+[dir="rtl"] .msv-nav--v2 .msv-lang__menu{left:0;right:auto}
+.msv-nav--v2 .msv-nav__login{display:inline-flex!important;align-items:center;gap:.4rem;min-height:44px;padding:0 .4rem;margin:0!important;color:#fff!important;font-size:.92rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.msv-nav--v2 .msv-nav__login:hover{text-decoration:underline;text-underline-offset:4px}
+.msv-nav--v2 .msv-nav__login:focus-visible,.msv-nav--v2 .msv-nav__cta:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.msv-nav--v2 .msv-nav__login-pre{display:none}
+.msv-nav--v2 .msv-nav__cta{display:inline-flex!important;align-items:center;min-height:44px;padding:0 1.15rem!important;border-radius:999px;white-space:nowrap;font-size:.92rem}
+.msv-nav--v2 .msv-nav__bar{background:rgba(255,255,255,.06);border-top:1px solid rgba(255,255,255,.12)}
+.msv-nav--v2 .msv-nav__bar-inner{max-width:1200px;margin:0 auto;padding:0 1.5rem}
+.msv-nav--v2 .msv-nav__links{display:flex!important;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;align-items:stretch}
+.msv-nav--v2 .msv-nav__links>li{position:relative}
+.msv-nav--v2 .msv-nav__links>li>a,.msv-nav--v2 .msv-nav__links>li>button{display:inline-flex;align-items:center;gap:.35rem;min-height:50px;padding:0 .95rem!important;color:#fff!important;font-size:.97rem!important;font-weight:600;background:none;border:0;border-bottom:3px solid transparent;cursor:pointer;text-decoration:none}
+.msv-nav--v2 .msv-nav__links>li>a:hover,.msv-nav--v2 .msv-nav__links>li>button:hover,.msv-nav--v2 .msv-nav__links>li:focus-within>button,.msv-nav--v2 .msv-nav__links>li.is-open>button{border-bottom-color:#be0011;background:rgba(255,255,255,.06)}
+.msv-nav--v2 .msv-nav__links>li>a:focus-visible,.msv-nav--v2 .msv-nav__links>li>button:focus-visible{outline:3px solid #facf39;outline-offset:-3px}
+.msv-nav--v2 .msv-nav__dropdown{top:100%;border-radius:0 0 12px 12px;padding:.5rem 0;box-shadow:0 18px 40px rgba(8,18,38,.28)}
+.msv-nav--v2 .msv-nav__links>li.is-open .msv-nav__dropdown{display:block}
+.msv-nav--v2.msv-lang-open .msv-nav__links>li .msv-nav__dropdown{display:none!important}
+.msv-nav--v2 .msv-nav__dropdown a{font-size:.92rem;padding:.6rem 1.1rem;color:#0c1930;overflow-wrap:anywhere;hyphens:auto}
+.msv-nav--v2 .msv-nav__dropdown a:hover,.msv-nav--v2 .msv-nav__dropdown a:focus-visible{background:#eef3f9;color:#be0011;outline:none}
+.msv-nav--v2 .msv-nav__dropdown--visas{min-width:780px}
+.msv-nav--v2 .msv-nav__dd-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 .5rem}
+.msv-nav--v2 .msv-nav__dd-cols>div{display:contents}
+.msv-nav--v2 .msv-nav__dd-group{padding:.25rem 0}
+.msv-nav--v2 .msv-nav__dd-label{padding:.6rem 1.1rem .35rem;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#be0011;border-bottom:1px solid #e3e8ef;margin:0 1.1rem .25rem 1.1rem;padding-inline:0}
+.msv-nav--v2 .msv-nav__dd-compare{grid-column:1/-1;border-top:1px solid #e3e8ef;margin-top:.35rem}
+[dir="rtl"] .msv-nav--v2 .msv-nav__dropdown{left:auto;right:0}
+.msv-nav--v2 .msv-nav__burger{display:none}
+.msv-nav--v2 .msv-nav__mobile.open{display:flex;flex-direction:column}
+.msv-nav--v2 .msv-nav__mobile-cta{order:-3;margin:.9rem 0 .4rem;text-align:center}
+.msv-nav--v2 .msv-nav__mobile>a[href*="login"]{order:-2;font-weight:700}
+.msv-nav--v2 .msv-nav__mobile-group{display:block;padding:.75rem 0 .2rem;color:#9fb3d1;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:1100px){.msv-nav--v2 .msv-nav__links>li>a,.msv-nav--v2 .msv-nav__links>li>button{padding:0 .7rem!important;font-size:.93rem!important}.msv-nav--v2 .msv-nav__dropdown--visas{min-width:700px}}
+@media (max-width:960px){
+ .msv-nav--v2 .msv-nav__bar{display:none}
+ .msv-nav--v2 .msv-nav__burger{display:flex!important}
+ .msv-nav--v2 .msv-nav__login{display:none!important}
+}
+@media (max-width:640px){
+ .msv-nav--v2 .msv-nav__inner{gap:.5rem;padding:0 .75rem;min-height:64px}
+ .msv-nav--v2 .msv-nav__cta{display:none!important}
+ .msv-nav--v2 .msv-nav__logo img{width:118px!important;max-height:none}
+ .msv-nav--v2 .msv-lang__btn{min-height:42px;padding:0 .65rem;gap:.35rem;font-size:14px}
+ .msv-nav--v2 .msv-lang__icon{width:18px;height:18px}
+ .msv-nav--v2 .msv-lang__menu{position:fixed;top:68px;left:.75rem!important;right:.75rem!important;min-width:0;max-width:none}
+}
+@media (max-width:360px){.msv-nav--v2 .msv-lang__name{max-width:96px;overflow:hidden;text-overflow:ellipsis}}
+</style>
+<style id="msv-chrome-css">
+.msv-nav__dropdown--visas{min-width:560px}
+.msv-nav__dd-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 .25rem}
+.msv-nav__dd-label{padding:.55rem 1rem .25rem;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5b6577}
+.msv-nav__dd-compare{border-top:1px solid #e3e8ef;margin-top:.35rem}
+.msv-nav__mobile-head{padding:.8rem 0 .3rem;color:#facf39;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.msv-en{display:inline-block;margin-left:.35rem;padding:0 .3rem;border:1px solid currentColor;border-radius:3px;font-size:.66rem;font-weight:700;line-height:1.35;opacity:.85}
+[dir="rtl"] .msv-en{margin-left:0;margin-right:.35rem}
+.msv-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:1100px){.msv-nav__dropdown--visas{min-width:520px}}
+</style>
+<style id="msv-polish-css">.msv-nav__logo img{height:auto!important;max-height:72px}.msv__persona-cta{display:inline-flex;align-items:center;min-height:40px}.msv-btn-sm{display:inline-flex;align-items:center;justify-content:center;min-height:40px}@media (max-width:700px){.msv__comparison-table{display:block;max-width:100%;overflow-x:auto}}@media (max-width:600px){[style*="grid-template-columns: 1fr 1fr"],[style*="grid-template-columns: repeat(2, 1fr)"],[style*="grid-template-columns: repeat(3, 1fr)"],.dnv-calc-row{grid-template-columns:minmax(0,1fr)!important}[style*="grid-template-columns: repeat(4, 1fr)"],[style*="grid-template-columns:repeat(4,1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}.dnv-calc-field{min-width:0}.dnv-calc-field select,.dnv-calc-field input{width:100%;max-width:100%;min-width:0;box-sizing:border-box}}@media (max-width:1024px){.msv__comparison-table{display:block;max-width:100%;overflow-x:auto}}</style>
 </head>
 <body>
 
@@ -438,21 +540,24 @@ main {
      SITE NAVIGATION
      ═══════════════════════════════════════════════════ -->
 <style>/* v2: returning-client login link */.msv-nav__login{color:rgba(255,255,255,.85)!important;font-size:.8rem;font-weight:600;text-decoration:none;white-space:nowrap;margin-right:.9rem;flex-shrink:0}.msv-nav__login:hover{color:#fff!important;text-decoration:underline}@media (max-width:1199px){.msv-nav__login-pre{display:none}.msv-nav__login{margin-right:0}.msv-nav__inner{gap:1rem}}@media (max-width:980px){.msv-nav__inner{padding:0 1rem;gap:.75rem}.msv-nav__logo img{width:160px;height:auto}.msv-nav__links > li > a,.msv-nav__links > li > button{padding:.5rem .3rem}}@media (max-width:900px){.msv-nav__login{display:none}}</style>
-<header class="msv-nav" role="banner">
+<header class="msv-nav msv-nav--v2" role="banner">
+  
   <div class="msv-nav__inner">
     <a href="/" class="msv-nav__logo" aria-label="My Spanish Visa — Home"><img src="/assets/images/msv-logo-white.png" alt="My Spanish Visa" height="72" style="display:block;"></a>
+    
+    <div class="msv-nav__langwrap" data-msv-lang><div class="msv-lang"><button type="button" class="msv-lang__btn" aria-haspopup="true" aria-expanded="false" aria-controls="msv-lang-menu" aria-label="Language: English"><img class="msv-lang__flag" src="/assets/flags/gb.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async"><span class="msv-lang__name" lang="en">English</span><span class="msv-lang__arrow" aria-hidden="true">▾</span></button><ul class="msv-lang__menu" id="msv-lang-menu" hidden><li><a href="/terms" lang="en" dir="ltr" aria-current="true" class="msv-lang__item is-current"><img class="msv-lang__flag" src="/assets/flags/gb.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">English</span></a></li><li><a href="/es/terms" hreflang="es" lang="es" dir="ltr" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/es.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Español</span></a></li><li><a href="/fr/terms" hreflang="fr" lang="fr" dir="ltr" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/fr.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Français</span></a></li><li><a href="/pt-br/terms" hreflang="pt-BR" lang="pt-BR" dir="ltr" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/br.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Português (Brasil)</span></a></li><li><a href="/zh-cn/terms" hreflang="zh-Hans-CN" lang="zh-Hans-CN" dir="ltr" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/cn.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">简体中文</span></a></li><li><a href="/ru/terms" hreflang="ru" lang="ru" dir="ltr" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/ru.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Русский</span></a></li><li><a href="/ar/terms" hreflang="ar" lang="ar" dir="rtl" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/sa.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">العربية</span></a></li><li><a href="/tr/terms" hreflang="tr" lang="tr" dir="ltr" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/tr.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Türkçe</span></a></li><li><a href="/fa/terms" hreflang="fa" lang="fa" dir="rtl" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/ir.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">فارسی</span></a></li><li><a href="/zh-tw/terms" hreflang="zh-Hant-TW" lang="zh-Hant-TW" dir="ltr" class="msv-lang__item"><img class="msv-lang__flag" src="/assets/flags/tw.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">繁體中文</span></a></li></ul></div></div>
+    <a href="https://dashboard.myspanishvisa.com/dashboard" class="msv-nav__login"><svg class="msv-nav__login-icon" aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span class="msv-nav__login-pre">Already started? </span>Log in</a>
+    <a href="/book-consultation" class="msv-nav__cta">Choose Your Visa Service →</a>
+    <button class="msv-nav__burger" aria-label="Open menu" aria-expanded="false" onclick="var m=document.querySelector('.msv-nav__mobile');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open);">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="msv-nav__bar"><div class="msv-nav__bar-inner">
     <nav aria-label="Main navigation">
       <ul class="msv-nav__links">
         <li>
           <button class="msv-nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Visas <span class="msv-nav__chevron">▾</span></button>
-          <div class="msv-nav__dropdown" role="menu">
-            <a href="/non-lucrative-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🏖️</span>Non-Lucrative Visa</a>
-            <a href="/digital-nomad-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">💻</span>Digital Nomad Visa</a>
-            <a href="/student-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🎓</span>Student Visa</a>
-            <div class="msv-nav__dropdown-divider"></div>
-            <a href="/spain-visa-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🔄</span>Visa Renewals</a>
-            <a href="/best-visa-move-to-spain" role="menuitem"><span class="msv-nav__dropdown-icon">⚖️</span>Compare All Visas</a>
-          </div>
+          <div class="msv-nav__dropdown msv-nav__dropdown--visas" role="menu"><div class="msv-nav__dd-cols"><div><div class="msv-nav__dd-group"><div class="msv-nav__dropdown-label msv-nav__dd-label">Visa applications</div><a href="/non-lucrative-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🏖️</span>Non-Lucrative Visa</a><a href="/digital-nomad-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">💻</span>Digital Nomad Visa</a><a href="/student-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🎓</span>Student Visa</a></div><div class="msv-nav__dd-group"><div class="msv-nav__dropdown-label msv-nav__dd-label">Renewals &amp; extensions</div><a href="/nlv-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🔄</span>Non-Lucrative Residence Renewal</a><a href="/dnv-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🔄</span>Digital Nomad Residence Renewal</a><a href="/student-visa-spain-extension" role="menuitem"><span class="msv-nav__dropdown-icon">📚</span>Student Visa Extension</a><a href="/spain-visa-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🗂️</span>All Visa Renewals</a></div></div><div><div class="msv-nav__dd-group"><div class="msv-nav__dropdown-label msv-nav__dd-label">Residence &amp; citizenship</div><a href="/highly-qualified-professional-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">💼</span>Highly Qualified Professional (PAC &amp; EU Blue Card)</a><a href="/long-term-residence-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🏛️</span>Long-Term Residence (national &amp; EU)</a><a href="/citizenship-by-residence" role="menuitem"><span class="msv-nav__dropdown-icon">🇪🇸</span>Citizenship by Residence</a></div><a href="/best-visa-move-to-spain" role="menuitem" class="msv-nav__dd-compare"><span class="msv-nav__dropdown-icon">⚖️</span>Compare All Visas</a></div></div></div>
         </li>
         <li>
           <button aria-haspopup="true" aria-expanded="false">Health Insurance <span class="msv-nav__chevron">▾</span></button>
@@ -484,16 +589,21 @@ main {
         <li><a href="/contact-us">Contact</a></li>
       </ul>
     </nav>
-    <a href="https://dashboard.platinumlegalspain.com/login-dashboard" class="msv-nav__login"><span class="msv-nav__login-pre">Already started? </span>Log in</a>
-    <a href="/book-consultation" class="msv-nav__cta">Choose Your Visa Service →</a>
-    <button class="msv-nav__burger" aria-label="Open menu" aria-expanded="false" onclick="var m=document.querySelector('.msv-nav__mobile');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open);">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
+  </div></div>
   <nav class="msv-nav__mobile" aria-label="Mobile navigation">
+    <span class="msv-nav__mobile-head">Visas</span>
+    <span class="msv-nav__mobile-group">Visa applications</span>
     <a href="/non-lucrative-visa-spain" class="msv-nav__mobile-sub">Non-Lucrative Visa</a>
     <a href="/digital-nomad-visa-spain" class="msv-nav__mobile-sub">Digital Nomad Visa</a>
     <a href="/student-visa-spain" class="msv-nav__mobile-sub">Student Visa</a>
+    <span class="msv-nav__mobile-group">Renewals &amp; extensions</span>
+    <a href="/nlv-renewal" class="msv-nav__mobile-sub">Non-Lucrative Residence Renewal</a>
+    <a href="/dnv-renewal" class="msv-nav__mobile-sub">Digital Nomad Residence Renewal</a>
+    <a href="/student-visa-spain-extension" class="msv-nav__mobile-sub">Student Visa Extension</a>
+    <span class="msv-nav__mobile-group">Residence &amp; citizenship</span>
+    <a href="/highly-qualified-professional-visa-spain" class="msv-nav__mobile-sub">Highly Qualified Professional (PAC &amp; EU Blue Card)</a>
+    <a href="/long-term-residence-spain" class="msv-nav__mobile-sub">Long-Term Residence (national &amp; EU)</a>
+    <a href="/citizenship-by-residence" class="msv-nav__mobile-sub">Citizenship by Residence</a>
     <a href="/private-health-insurance-spain">Health Insurance</a>
     <a href="/private-health-insurance-spain" class="msv-nav__mobile-sub">Private Health Insurance in Spain</a>
     <a href="/health-insurance-eu-citizens-spain" class="msv-nav__mobile-sub">EU Citizens</a>
@@ -505,7 +615,7 @@ main {
     <a href="/best-visa-move-to-spain">Compare All Visas</a>
     <a href="/blog-index">Blog &amp; Guides</a>
     <a href="/about-us">About Us</a>    <a href="/contact-us">Contact</a>
-    <a href="https://dashboard.platinumlegalspain.com/login-dashboard">Already started? Log in</a>
+    <a href="https://dashboard.myspanishvisa.com/dashboard">Already started? Log in</a>
     <a href="/book-consultation" class="msv-nav__mobile-cta">Choose Your Visa Service →</a>
   </nav>
 </header>
@@ -515,12 +625,6 @@ main {
      ═══════════════════════════════════════════════════ -->
 <main>
 <!-- FRAGMENT_START -->
-<!-- ============================================================
-     MY SPANISH VISA — Terms of Service
-     Elementor Full-Width HTML Widget · April 2026
-     Slug: /terms-of-service/
-     ============================================================ -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -529,11 +633,11 @@ main {
       "@type": "WebPage",
       "@id": "https://www.myspanishvisa.com/terms#webpage",
       "url": "https://www.myspanishvisa.com/terms",
-      "name": "Terms of Service | My Spanish Visa",
-      "description": "Terms of Service for My Spanish Visa — scope of services, payment terms, cancellation policy, limitation of liability, and governing law.",
+      "name": "My Spanish Visa Visa Services Terms & Conditions",
+      "description": "Terms & Conditions for My Spanish Visa visa services, provided by Retail Consulting UK Ltd: scope, fees and instalments, cancellation, refunds, liability and governing law.",
       "inLanguage": "en",
       "isPartOf": { "@id": "https://www.myspanishvisa.com/#website" },
-      "dateModified": "2026-04-01",
+      "dateModified": "2026-12-06",
       "breadcrumb": { "@id": "https://www.myspanishvisa.com/terms#breadcrumb" }
     },
     {
@@ -541,28 +645,12 @@ main {
       "@id": "https://www.myspanishvisa.com/terms#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.myspanishvisa.com" },
-        { "@type": "ListItem", "position": 2, "name": "Terms of Service", "item": "https://www.myspanishvisa.com/terms" }
+        { "@type": "ListItem", "position": 2, "name": "Terms & Conditions", "item": "https://www.myspanishvisa.com/terms" }
       ]
     }
   ]
 }
 </script>
-<!-- Open Graph / Social -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.myspanishvisa.com/terms-of-service/">
-<meta property="og:title" content="Terms of Service | My Spanish Visa">
-<meta property="og:description" content="Terms of Service for My Spanish Visa — scope of services, payment terms, cancellation policy, and governing law.">
-<meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:site_name" content="My Spanish Visa">
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@myspanishvisa">
-<meta name="twitter:title" content="Terms of Service | My Spanish Visa">
-<meta name="twitter:description" content="Terms of Service for My Spanish Visa — scope of services, payment terms, cancellation policy, and governing law.">
-<meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa.jpg">
-
 <style>
 /* ── iOS Safari pinch-zoom overflow safety ─────────────────────────── */
 html, body { max-width: 100%; overflow-x: clip; }
@@ -678,163 +766,119 @@ html, body { max-width: 100%; overflow-x: clip; }
 .msv__legal-body p + p { margin-top: 0; }
 .msv__legal-meta { font-size: 0.82rem; color: var(--muted); margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
 .msv__legal-meta strong { color: var(--navy); }
+.msv__legal-address{line-height:1.7}
+.msv__legal-body time{white-space:nowrap}
 </style>
 
 <div class="msv">
-  <!-- ── Hero ──────────────────────────────────────────────── -->
+
   <section class="msv__hero">
     <div class="msv__container">
       <div class="msv__hero-inner">
-        <span class="msv__eyebrow">Legal &amp; Compliance</span>
-        <h1>Terms of Service</h1>
-        <p>The terms and conditions governing your use of My Spanish Visa and any services you purchase from us. Please read these carefully before proceeding.</p>
+        <h1>My Spanish Visa Visa Services Terms &amp; Conditions</h1>
       </div>
     </div>
   </section>
 
-  <!-- ── Trust bar ──────────────────────────────────────── -->
-  <div class="msv__trust-bar">
-    <div class="msv__trust-bar-inner">
-      <div class="msv__trust-item">Governed by Spanish law</div>
-      <div class="msv__trust-item">Backed by PLS Platinum Legal Spain</div>
-      <div class="msv__trust-item">3-instalment payment option</div>
-      <div class="msv__trust-item">Clear cancellation policy</div>
-      <div class="msv__trust-item">Last updated April 2026</div>
-    </div>
-  </div>
-
-  <!-- ── Main content ─────────────────────────────────────── -->
   <section class="msv__section">
     <div class="msv__container--narrow">
       <div class="msv__legal-body">
 
-        <p class="msv__legal-meta">
-          <strong>Service Provider:</strong> My Spanish Visa / PLS Platinum Legal Spain, Spain &nbsp;|&nbsp;
-          <strong>Last Updated:</strong> April 2026 &nbsp;|&nbsp;
-          <strong>Governing Law:</strong> Spain
-        </p>
+        <p class="msv__legal-meta"><strong>Effective date:</strong> <time datetime="2026-12-06">6 December 2026</time></p>
 
-        <div class="msv__alert msv__alert--warn">
-          <span class="msv__alert-icon">⚠️</span>
-          <p><strong>Important notice:</strong> Nothing on this website constitutes legal advice. My Spanish Visa connects clients with qualified legal professionals at PLS Platinum Legal Spain. By using our website or purchasing any service, you agree to these Terms of Service in full.</p>
-        </div>
-
-        <h2>1. About My Spanish Visa</h2>
-        <p>My Spanish Visa ("we", "us", "our") is an information, eligibility assessment, and visa assistance service operated by PLS Platinum Legal Spain. We are not a law firm, and we do not provide legal advice. Our role is to help English-speaking individuals understand Spanish visa and residency options, determine their eligibility, and connect them with qualified immigration lawyers and legal professionals at PLS Platinum Legal Spain who manage their applications.</p>
-        <p>Any legal advice, document review, or case representation is provided by PLS Platinum Legal Spain acting in their capacity as a regulated Spanish legal services firm — not by My Spanish Visa as a separate entity.</p>
-
-        <div class="msv__note">
-          <span class="msv__note-label">Please Note</span>
-          Nothing on this website constitutes legal advice. My Spanish Visa connects clients with qualified legal professionals at PLS Platinum Legal Spain. Immigration law is complex and subject to change; outcomes are never guaranteed.
-        </div>
-
-        <h2>2. Scope of Services</h2>
-        <p>My Spanish Visa offers the following services, as described on our website and confirmed in your service agreement or invoice:</p>
-
-        <h3>Information and Eligibility</h3>
+        <h2 id="s1">1. Introduction</h2>
+        <p>These Visa Services Terms &amp; Conditions (“Terms”) govern the provision of online visa processing services, digital portal access, document management, and associated administrative support (collectively, the “Visa Services”).</p>
+        <p>These Terms apply to your use of the Visa Services portal and to any Visa Service you purchase. Please read them before registering or paying. If you do not agree, you must not proceed with registration or payment.</p>
+        <p>The person who enters into the contract must be at least 18 years old. An application may include children or other dependants where the visa route and the service purchased allow it.</p>
+        <h2 id="s2">2. Company Information</h2>
+        <p>Visa Services are provided and invoiced by:</p>
         <ul>
-          <li>Free educational content, guides, and FAQs about Spanish visas and residency routes</li>
-          <li>An online eligibility quiz to indicate which visa types may be appropriate for your circumstances</li>
-          <li>General information about document requirements, income thresholds, and application timelines</li>
+          <li><strong>Company Name:</strong> Retail Consulting UK Ltd</li>
+          <li><strong>Company Number:</strong> 06711242</li>
+          <li><strong>Registered Address:</strong> 211 Manchester New Road, Manchester M24 1JT, United Kingdom</li>
+          <li><strong>Jurisdiction:</strong> England &amp; Wales</li>
+          <li><strong>Email:</strong> <a href="mailto:info@retailconsultinguk.com">info@retailconsultinguk.com</a></li>
         </ul>
-
-        <h3>Paid Services</h3>
+        <p>In these Terms, “we”, “us” and “our” refer to Retail Consulting UK Ltd. “You” refers to the client who registers for or purchases the Visa Services.</p>
+        <h2 id="s3">3. Acceptance of Terms</h2>
+        <p>By ticking the signup checkbox, “I accept the Terms &amp; Conditions of My Spanish Visa”, you agree to be bound by these Terms. Please also read the Visa Services Privacy Policy, which explains how we handle your personal data.</p>
+        <p>Before paying, check the visa route, applicants, included services, total price and instalment schedule shown at checkout. Keep a copy of these Terms and your purchase confirmation.</p>
+        <p>We may update these Terms from time to time. The version you accept when you purchase a Visa Service applies to that purchase unless we agree a change with you or a change is required by law.</p>
+        <h2 id="s4">4. Scope of Visa Services</h2>
+        <p>We offer support for the Spanish visa and residence routes shown at signup. These include the Non-Lucrative Visa, Digital Nomad Visa, Student Visa, Non-Lucrative Residence Renewal and Digital Nomad Residence Renewal.</p>
+        <p>The package you purchase sets out the work and applicants covered. Each package covers one application process for the applicants named at purchase, including any dependants listed in the order. Contact us if you want to add an applicant or need a further submission. We will explain any change to the scope and fee before undertaking additional work.</p>
+        <p>Depending on the package, Visa Services may include:</p>
         <ul>
-          <li><strong>Consultation:</strong> A one-to-one video or telephone consultation with an immigration specialist from PLS Platinum Legal Spain to assess your situation and outline your options</li>
-          <li><strong>Document Guidance Package:</strong> Personalised guidance on preparing your specific document bundle, including checklists, translation advice, and document review</li>
-          <li><strong>Full Application Management:</strong> End-to-end preparation, submission support, and liaison with the relevant Spanish consulate or immigration authority on your behalf, carried out by PLS Platinum Legal Spain</li>
+          <li>Digital account access, document upload and storage.</li>
+          <li>An eligibility review and a checklist of the documents needed for your application.</li>
+          <li>Administrative document review, application preparation assistance and case guidance.</li>
+          <li>Submission coordination and communication support, including help responding to requests from authorities where covered by your package.</li>
+          <li>Digital delivery of your prepared documents through the dashboard. Courier delivery applies where included or separately agreed.</li>
+          <li>Sworn translation coordination where included in your package, subject to Section 8.</li>
         </ul>
-        <p>The specific services included in your engagement are set out in the proposal or invoice agreed with you before payment. Services not listed in your agreement are not included and may be subject to additional fees.</p>
+        <p>You are responsible for obtaining your original documents, including any official certificates or apostilles required for your case. You book your own consulate and TIE appointments and complete TIE registration and any municipal registration required after arrival. We can explain these steps as part of your application guidance.</p>
+        <p>Visa Services do not include tax advice, Schengen visa assistance, housing services, travel authorisation advice or post-approval social security or self-employment registration. Administrative appeal support is included only where expressly agreed in writing. Court representation requires a separate written agreement. Private health insurance is arranged separately, and any policy is subject to the insurer’s own terms.</p>
+        <p>Our work under the package ends when the agreed services have been delivered or the case closes following the authority’s decision, subject to any remaining work expressly included in your package. Further work can be agreed separately.</p>
+        <h2 id="s5">5. Service Provider Status</h2>
+        <p>Retail Consulting UK Ltd provides administrative and processing assistance only. All immigration and visa decisions are made solely by the relevant governmental authorities or consular bodies.</p>
+        <p>Nothing in these Terms constitutes a guarantee of visa approval, processing time or any particular outcome. We cannot control appointment availability, requests for additional evidence or changes in authority requirements.</p>
+        <h2 id="s6">6. Account Registration and Security</h2>
+        <p>You must provide accurate and complete information, keep your login credentials confidential and notify us promptly of any unauthorised use of your account. Keep your email address and other contact details up to date.</p>
+        <p>You must provide authentic, lawfully obtained documents. Tell us promptly if your circumstances change, and provide any additional documents or information requested in time for the relevant deadline.</p>
+        <p>Missing, late or inaccurate information can delay your application or lead to refusal. We are not responsible for consequences to the extent they are caused by information or documents you failed to provide accurately or on time. If additional work or third-party costs are needed as a result, we will explain them before charging you.</p>
+        <h2 id="s7">7. Communications, Case Managers and Meetings</h2>
+        <p>Upload application documents through your dashboard. Use the dashboard and the email channels we identify for enquiries and case updates. Check both regularly, particularly when an appointment or official deadline is approaching.</p>
+        <p>We respond to enquiries and review submitted documents within four business days. Holiday periods or peak workloads may affect this timeframe. We will tell you in advance where reasonably practicable. If a required document or an official deadline is at risk, tell us promptly and give us the relevant date and details.</p>
+        <p>We assign a case manager to guide you through your application. We may reassign your case during staff absence or for other operational reasons. The number of scheduled meetings depends on your package. The first meeting may last up to 45 minutes and subsequent meetings up to 30 minutes. If you miss a scheduled meeting, it may count towards your allowance. Rescheduling is subject to availability.</p>
+        <h2 id="s8">8. Fees, Instalments and Third-Party Costs</h2>
+        <p>All payments for Visa Services are processed by Retail Consulting UK Ltd. Your visa service is payable in two or three instalments, depending on the package you choose. Your total price, currency, instalment amounts and payment milestones are shown at checkout and in your dashboard.</p>
+        <p>The first instalment covers the initial work included in your package, which may include setting up your case, reviewing your circumstances, preparing a document checklist and giving you access to the dashboard. Later instalments cover the work and milestones specified in your payment schedule. Any final instalment becomes due at the milestone shown in the schedule you accepted.</p>
+        <p>Government fees, sworn translations, courier charges, insurance and other third-party costs are separate unless your package expressly includes them.</p>
+        <p><strong>Sworn translations.</strong> The included allowances for initial applications are up to €80 per adult applicant for the Non-Lucrative Visa, up to €150 per adult applicant for the Digital Nomad Visa, and up to €50 per adult applicant for the Student Visa. Children have no separate allowance. We will explain any costs above the allowance before arranging additional translations on your behalf. If you arrange your own translations, a reimbursement or fee deduction applies only if we agree it in writing.</p>
+        <p><strong>Resubmissions.</strong> If the authorities refuse your application, the original case will normally close, subject to any review or appeal assistance included in your package. A new application is a separate service. We will confirm its scope and fees before starting. Further work may also be chargeable if resubmission is needed because documents expire or are missing, an appointment is missed, your circumstances change, or required information is late, where the reason is outside our responsibility.</p>
+        <p><strong>External costs.</strong> You are responsible for third-party costs you incur directly, such as visa-centre charges, official document fees, apostilles, notarisation, couriers, travel and accommodation. Delays, refusals or rescheduling by an authority do not by themselves require My Spanish Visa to reimburse those expenses. This does not affect any remedy you may have where we are responsible for the loss or the law provides otherwise.</p>
+        <h2 id="s9">9. Starting Work and Statutory Cancellation</h2>
+        <p>We can begin work on your visa service after receiving your first instalment if you expressly request an immediate start.</p>
+        <p><strong>Immediate-start request and acknowledgement.</strong> By ticking the box accepting the Terms &amp; Conditions of My Spanish Visa, I expressly request that Retail Consulting UK Ltd begin my visa service once it receives my first instalment, before any applicable statutory cancellation period ends. I understand that if I cancel during that period, I may have to pay a proportionate amount for work already supplied. Where the law allows, I acknowledge that I will lose my statutory right to cancel once the contracted service has been fully performed.</p>
+        <p>If a statutory cancellation period applies to your purchase and you cancel during it after requesting an early start, we may charge a proportionate amount for the service actually supplied up to the time you tell us you are cancelling, where permitted by law. We calculate that amount against the total agreed service price and credit any instalments you have already paid.</p>
+        <p>Where applicable law allows, your statutory right to cancel ends once we have fully performed the contracted service, provided you requested an immediate start and acknowledged that full performance would end that right.</p>
+        <p>To cancel, email <a href="mailto:info@retailconsultinguk.com">info@retailconsultinguk.com</a> with your name and, if available, your order or case reference. You may also use the model cancellation form if one was provided with your purchase.</p>
+        <h2 id="s10">10. Refund Policy</h2>
+        <p>Please read this carefully before proceeding. All payments are non-refundable except where required by applicable law. This includes if you change your mind, postpone your move, cannot obtain a required approval or permit, or are affected by circumstances outside our control, such as a change in your personal situation or in government or consular policy.</p>
+        <p>If you discontinue the Services, we will confirm what work has already been carried out and what costs have been incurred on your behalf, such as authorised translations, deliveries or government fees. Payments already made are subject to the refund policy above. No further instalments are due for work we have not performed, and we will explain any amount that remains payable for work already carried out or authorised costs already incurred.</p>
+        <p>Your first instalment covers the initial work included in your package, such as creating your case profile, giving you access to the dashboard and carrying out preliminary consultations or reviews. If you request an immediate start, we can begin this work once your first instalment is received. We send a welcome email with your onboarding details. Your statutory cancellation rights are set out in Section 9.</p>
+        <p>If you have difficulty using the dashboard, contact us for support. Technical issues outside our control do not by themselves entitle you to a refund. Nothing in this policy limits any cancellation, refund or other remedy you are entitled to by law.</p>
+        <h2 id="s11">11. Inactive Cases and Changes of Visa Route</h2>
+        <p><strong>Inactive cases.</strong> If you do not respond to follow-ups or provide required documents for one and a half months, we may put your case on hold and notify you. If the case has been on hold for six months or more, a €100 reactivation fee applies, subject to applicable law. We will tell you what is needed to resume the case before charging the fee.</p>
+        <p>We allow one year from your first instalment to complete the application preparation steps, including the documents and information we need from you. Government processing after submission is outside this timeframe. If your case cannot proceed within the year, we will explain whether it can continue and agree any further work or costs with you before proceeding.</p>
+        <p><strong>Changing visa route.</strong> You may request one change of visa type within 90 days of signup, before the second instalment is due. We will review whether the new route is suitable and tell you about any difference in price before you agree to the change. Later or additional changes, or a change requiring substantially different work, may require a new agreement and additional fees. We will explain those fees before proceeding.</p>
+        <h2 id="s12">12. Limitation of Liability</h2>
+        <p>To the fullest extent permitted by law, our total liability is limited to the fees paid for the specific Visa Service, and we are not liable for indirect or consequential losses. We are not responsible for delays or refusals caused solely by the relevant authorities or other matters outside our reasonable control.</p>
+        <p>Nothing in these Terms excludes or limits liability for fraud, death or personal injury caused by negligence, or any liability or consumer right that cannot lawfully be excluded or limited.</p>
+        <h2 id="s13">13. Service Availability and Interruptions</h2>
+        <p>We do not guarantee uninterrupted access to the online portal. Temporary interruptions may occur due to maintenance, system updates or technical issues.</p>
+        <p>If an interruption prevents you from uploading a document or taking a step needed for a deadline, contact us promptly by email so we can assist. This section does not limit any rights you have if we fail to provide the service as agreed.</p>
+        <h2 id="s14">14. Data Protection and the Dashboard AI Assistant</h2>
+        <p>Retail Consulting UK Ltd acts as data controller for personal data processed in connection with Visa Services. Processing is governed by the Visa Services Privacy Policy and applicable data protection law, including UK GDPR where applicable.</p>
+        <p>The Privacy Policy explains what information we collect, why it is used, how it is protected, who may receive it and how to exercise your rights. Case files are retained during your case and for 10 months after it closes, subject to any retention exceptions set out in the Privacy Policy or required by law.</p>
+        <p><strong>Dashboard AI assistant.</strong> The AI assistant uses only the information you enter directly into it. It does not automatically access your visa application, uploaded documents, case history or payment records. Our Visa Services Privacy Policy explains how we handle information you submit to the assistant. If an automated answer conflicts with a case-specific instruction or an official notice, check with your case manager before acting on it.</p>
+        <h2 id="s15">15. Refusal, Suspension and Termination</h2>
+        <p>We may refuse, pause or end a service if you provide false or fraudulent information, request unlawful action, behave abusively or threaten staff, reverse or dispute a payment that is due, or otherwise seriously breach these Terms. Raising a complaint or exercising a statutory right does not in itself justify suspension or termination.</p>
+        <p>Where reasonably practicable, we will explain the reason in writing and give you an opportunity to resolve the issue. We may act immediately where necessary to protect people, prevent fraud or comply with the law.</p>
+        <p>If the service ends, we will explain what work has been completed, what remains outstanding and how any payment or refund will be handled under Sections 9 and 10 and applicable law.</p>
+        <h2 id="s16">16. Governing Law and Jurisdiction</h2>
+        <p>These Terms are governed by the laws of England and Wales. The courts of England and Wales have jurisdiction over disputes arising in connection with these Terms, subject to any mandatory right you have as a consumer to bring proceedings elsewhere or rely on protections in your country of residence.</p>
+        <p>If any provision cannot be enforced, the remaining provisions continue to apply to the extent permitted by law.</p>
+        <h2 id="s17">17. Contact Information and Complaints</h2>
+        <p>For questions, cancellations or complaints about your Visa Services, contact:</p>
+        <p class="msv__legal-address">Retail Consulting UK Ltd<br>
+          211 Manchester New Road<br>
+          Manchester M24 1JT<br>
+          United Kingdom<br>
+          Company No: 06711242<br>
+          Email: <a href="mailto:info@retailconsultinguk.com">info@retailconsultinguk.com</a></p>
+        <p>Please include your name, case reference if available, and a description of the issue. We will review your complaint and explain the next steps.</p>
 
-        <h2>3. Eligibility and Accuracy of Information</h2>
-        <p>You are responsible for providing accurate, complete, and up-to-date information when using our services. Eligibility results from our quiz are indicative only and do not constitute a formal assessment or guarantee of visa approval. Eligibility for Spanish visas is determined by the relevant consulate or Spanish immigration authority, not by My Spanish Visa or PLS Platinum Legal Spain.</p>
-        <p>We make every effort to keep the information on our website accurate and current. However, Spanish immigration law and requirements change regularly. We cannot guarantee that all content is up to date at the time you read it. Always confirm requirements with the relevant consulate before submitting an application.</p>
-
-        <h2>4. Payment Terms</h2>
-        <p>Payment for paid services is required in advance unless otherwise agreed in writing. Prices are quoted in Euros (EUR) unless stated otherwise, and are inclusive of Spanish VAT (IVA) where applicable.</p>
-
-        <h3>Instalment Option</h3>
-        <p>For full application management packages, we offer a 3-instalment payment plan to spread the cost of your service fee:</p>
-        <ul>
-          <li><strong>Instalment 1 (Onboarding):</strong> 40% of the total service fee, due upon signing your service agreement</li>
-          <li><strong>Instalment 2 (Document Stage):</strong> 35% of the total service fee, due when your document bundle is completed and ready for submission</li>
-          <li><strong>Instalment 3 (Submission):</strong> 25% of the total service fee, due upon submission to the consulate or immigration authority</li>
-        </ul>
-        <p>Instalment terms are available on application management packages only. Consultations and document guidance packages require payment in full at the time of booking. Instalments are non-refundable once the corresponding stage of work has been completed.</p>
-
-        <h3>Payment Methods</h3>
-        <p>We accept payment by credit or debit card via our secure payment provider, and by bank transfer for amounts over €1,000. Payment details are provided on your invoice. Government fees (consulate fees, TIE application fees, etc.) are separate from our service fees and are payable directly by the client.</p>
-
-        <h2>5. Cancellation and Refund Policy</h2>
-
-        <h3>Consultations</h3>
-        <p>Consultation fees are refundable if you cancel with at least 48 hours' notice before your scheduled appointment. Cancellations within 48 hours of the appointment, or failure to attend without notice, are non-refundable. You may reschedule a consultation once at no charge, provided you do so with at least 24 hours' notice.</p>
-
-        <h3>Document Guidance and Application Management</h3>
-        <p>Where work has commenced on your case, fees for completed stages of work are non-refundable. If you wish to cancel your engagement:</p>
-        <ul>
-          <li>Before work begins: a full refund of any amounts paid will be issued within 14 days</li>
-          <li>After work begins but before the first milestone: a refund of 50% of the first payment, reflecting administrative costs already incurred</li>
-          <li>After the first milestone is completed: no refund for the completed stage; any remaining instalments are cancelled</li>
-        </ul>
-        <p>Refund requests must be submitted in writing to <a href="https://www.myspanishvisa.com/contact-us">our contact page</a> or by emailing our team directly. We aim to process all refund requests within 14 business days.</p>
-
-        <h2>6. Limitation of Liability</h2>
-        <p>To the fullest extent permitted by applicable law, My Spanish Visa and PLS Platinum Legal Spain shall not be liable for:</p>
-        <ul>
-          <li>Any decision made by a Spanish consulate, embassy, or immigration authority in relation to your visa or residency application</li>
-          <li>Delays in consulate processing times, appointment availability, or government administration beyond our control</li>
-          <li>Any loss arising from inaccurate, incomplete, or outdated information provided by you</li>
-          <li>Changes in Spanish immigration law or requirements that affect your application after your service agreement is signed</li>
-          <li>Any indirect, consequential, or incidental losses including loss of earnings, travel costs, or relocation expenses</li>
-        </ul>
-        <p>Our total liability to you for any claim arising from our services shall not exceed the total fees paid by you for the specific service giving rise to the claim.</p>
-
-        <h2>7. Your Obligations</h2>
-        <p>By engaging our services, you agree to:</p>
-        <ul>
-          <li>Provide accurate, complete, and truthful information about your personal circumstances, finances, and immigration history</li>
-          <li>Respond promptly to requests for documents or information from our team</li>
-          <li>Inform us immediately of any change in your circumstances that may affect your application</li>
-          <li>Not submit fraudulent, forged, or misleading documents — doing so may constitute a criminal offence and will result in immediate termination of our services without refund</li>
-          <li>Pay all invoiced amounts by the due date specified</li>
-        </ul>
-
-        <h2>8. Intellectual Property</h2>
-        <p>All content on this website — including text, guides, tools, graphics, logos, and the My Spanish Visa brand — is owned by or licensed to PLS Platinum Legal Spain. You may not reproduce, redistribute, or repurpose our content without prior written permission. Personal use (reading, saving, printing for your own use) is permitted.</p>
-
-        <h2>9. Third-Party Links and Tools</h2>
-        <p>Our website contains links to third-party websites including Spanish government portals, consulate websites, and partner tools. These links are provided for your convenience only. We do not control, endorse, or accept responsibility for the content or practices of any third-party website.</p>
-
-        <h2>10. Termination</h2>
-        <p>We reserve the right to suspend or terminate our services to you at any time if: you breach these Terms; you provide false information; your conduct is abusive toward our team; or if continuing the engagement would breach professional obligations. In the event of termination by us without cause, we will refund fees proportionate to any uncompleted work.</p>
-
-        <h2>11. Changes to These Terms</h2>
-        <p>We may update these Terms of Service periodically to reflect changes in our services or applicable law. Material changes will be communicated to active clients by email. Continued use of our website or services after any change constitutes acceptance of the updated Terms.</p>
-
-        <h2>12. Governing Law and Dispute Resolution</h2>
-        <p>These Terms of Service are governed by and construed in accordance with the laws of Spain. Any dispute arising from or in connection with these Terms shall first be referred to mediation through a mutually agreed mediator. If mediation is unsuccessful, disputes shall be subject to the exclusive jurisdiction of the courts of Spain.</p>
-        <p>For clients based in the United Kingdom, your statutory rights under UK consumer law are not affected by these Terms. UK-based clients may also seek resolution through the UK Small Claims Court for disputes up to £10,000.</p>
-
-        <h2>13. Contact Us</h2>
-        <p>If you have questions about these Terms of Service, please contact us:</p>
-        <ul>
-          <li><strong>Website:</strong> <a href="https://www.myspanishvisa.com/contact-us">www.myspanishvisa.com/contact-us/</a></li>
-          <li><strong>Service Provider:</strong> My Spanish Visa / PLS Platinum Legal Spain, Spain</li>
-        </ul>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Bottom CTA ────────────────────────────────────────── -->
-  <section class="msv__cta-band">
-    <div class="msv__container--narrow">
-      <h2>Ready to Move to Spain?</h2>
-      <p>Get expert guidance from the team at PLS Platinum Legal Spain. Start with a free eligibility check or book a consultation today.</p>
-      <div class="msv__btn-group">
-        <a href="https://www.myspanishvisa.com/visa-eligibility-quiz" class="msv__btn msv__btn--primary">Get Started Today →</a>
-        <a href="https://www.myspanishvisa.com/book-consultation" class="msv__btn msv__btn--outline-white">Choose your visa service</a>
       </div>
     </div>
   </section>
@@ -852,10 +896,10 @@ html, body { max-width: 100%; overflow-x: clip; }
   <div class="msv-footer__top">
     <div class="msv-footer__brand">
       <a href="/" class="msv-footer__logo" aria-label="My Spanish Visa"><img src="/assets/images/msv-logo-white.png" alt="My Spanish Visa" height="72" style="display:block;"></a>
-      <p class="msv-footer__tagline">Specialist Spain visa &amp; residency guidance for English-speaking foreigners. A service of Platinum Legal Spain.</p>
+      <p class="msv-footer__tagline">Specialist visa and residence services in Spain. Visa services provided by Retail Consulting UK Ltd.</p>
       <div class="msv-footer__trust">
-        <span class="msv-footer__trust-item">All English. No barriers.</span>
-        <span class="msv-footer__trust-item">Solicitors &amp; immigration specialists</span>
+        <span class="msv-footer__trust-item">Visa and residence specialists</span>
+        <span class="msv-footer__trust-item">Immigration specialists</span>
         <span class="msv-footer__trust-item">100% online process</span>
       </div>
     </div>
@@ -865,11 +909,17 @@ html, body { max-width: 100%; overflow-x: clip; }
         <li><a href="/non-lucrative-visa-spain">Non-Lucrative Visa</a></li>
         <li><a href="/digital-nomad-visa-spain">Digital Nomad Visa</a></li>
         <li><a href="/student-visa-spain">Student Visa</a></li>
-        <li><a href="/spain-visa-renewal">Visa Renewals</a></li>
+        <li><a href="/nlv-renewal">Non-Lucrative Residence Renewal</a></li>
+        <li><a href="/dnv-renewal">Digital Nomad Residence Renewal</a></li>
+        <li><a href="/student-visa-spain-extension">Student Visa Extension</a></li>
+        <li><a href="/spain-visa-renewal">All Visa Renewals</a></li>
+        <li><a href="/highly-qualified-professional-visa-spain">Highly Qualified Professional (PAC &amp; EU Blue Card)</a></li>
+        <li><a href="/long-term-residence-spain">Long-Term Residence (national &amp; EU)</a></li>
+        <li><a href="/citizenship-by-residence">Citizenship by Residence</a></li>
         <li><a href="/best-visa-move-to-spain">Compare All Visas</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/nlv">Apply: NLV</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/dnv">Apply: DNV</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/student-visa">Apply: Student Visa</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/nlv">Apply: NLV</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/dnv">Apply: DNV</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/student-visa">Apply: Student Visa</a></li>
       </ul>
     </div>
     <div>
@@ -899,20 +949,61 @@ html, body { max-width: 100%; overflow-x: clip; }
       <div class="msv-footer__col-title">Company</div>
       <ul class="msv-footer__links">
         <li><a href="/about-us">About Us</a></li>
-        <li><a href="/contact-us">Contact</a></li>
+        <li><a href="/contact-us">Contact</a></li><li class="msv-footer__legal"><a href="/terms">Terms &amp; Conditions</a></li><li class="msv-footer__legal"><a href="/privacy-policy">Privacy Policy</a></li>
         <li><a href="https://www.platinumlegalspain.com" rel="noopener">Platinum Legal Spain</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/login-dashboard">Client Login</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/dashboard">Client Login</a></li>
       </ul>
     </div>
   </div>
   <div class="msv-footer__bottom">
     <div class="msv-footer__bottom-inner">
-      <p class="msv-footer__disclaimer"><strong style="color:rgba(255,255,255,0.5);">Disclaimer:</strong> My Spanish Visa provides visa processing support and is not a law firm. Content on this site is for informational purposes only and does not constitute legal advice. Immigration rules change frequently — always verify requirements with official sources or a qualified specialist. My Spanish Visa is a trading name of Platinum Legal Spain.</p>
+      <p class="msv-footer__disclaimer"><strong style="color:rgba(255,255,255,0.5);">Disclaimer:</strong> My Spanish Visa provides visa processing support and is not a law firm. Content on this site is for informational purposes only and does not constitute legal advice. Immigration rules change frequently — always verify requirements with official sources or a qualified specialist.</p>
       <span class="msv-footer__copyright">© 2026 My Spanish Visa. All rights reserved.</span>
     </div>
   </div>
 </footer>
 
 
+<script id="msv-lang-js">
+(function(){
+  function init(root){
+    var btn=root.querySelector('.msv-lang__btn'), menu=root.querySelector('.msv-lang__menu');
+    if(!btn||!menu)return;
+    function items(){return Array.prototype.slice.call(menu.querySelectorAll('a'));}
+    function open(focusFirst){menu.hidden=false;btn.setAttribute('aria-expanded','true');if(focusFirst){var c=menu.querySelector('[aria-current]')||items()[0];if(c)c.focus();}}
+    function close(refocus){menu.hidden=true;btn.setAttribute('aria-expanded','false');if(refocus)btn.focus();}
+    btn.addEventListener('click',function(e){e.stopPropagation();if(menu.hidden)open(e.detail===0);else close(false);});
+    btn.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='Enter'||e.key===' '){if(menu.hidden){e.preventDefault();open(true);}}});
+    menu.addEventListener('keydown',function(e){var l=items(),i=l.indexOf(document.activeElement);
+      if(e.key==='Escape'){e.preventDefault();close(true);}
+      else if(e.key==='ArrowDown'){e.preventDefault();l[(i+1)%l.length].focus();}
+      else if(e.key==='ArrowUp'){e.preventDefault();l[(i-1+l.length)%l.length].focus();}
+      else if(e.key==='Home'){e.preventDefault();l[0].focus();}
+      else if(e.key==='End'){e.preventDefault();l[l.length-1].focus();}
+      else if(e.key==='Tab'){close(false);}});
+    document.addEventListener('click',function(e){if(!root.contains(e.target))close(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden)close(true);});
+  }
+  var r=document.querySelectorAll('[data-msv-lang] .msv-lang');for(var i=0;i<r.length;i++)init(r[i]);
+})();
+</script>
+<script id="msv-header-v2-js">
+(function(){
+  var hd=document.querySelector('.msv-nav--v2'); if(!hd)return;
+  var lang=hd.querySelector('.msv-lang'), lbtn=lang&&lang.querySelector('.msv-lang__btn'), lmenu=lang&&lang.querySelector('.msv-lang__menu');
+  var items=Array.prototype.slice.call(hd.querySelectorAll('.msv-nav__links>li'));
+  function closeNav(except){items.forEach(function(li){if(li!==except){li.classList.remove('is-open');var b=li.querySelector(':scope>button');if(b)b.setAttribute('aria-expanded','false');}});}
+  function closeLang(){if(lmenu&&!lmenu.hidden){lmenu.hidden=true;lbtn.setAttribute('aria-expanded','false');}hd.classList.remove('msv-lang-open');}
+  if(lbtn){lbtn.addEventListener('click',function(){setTimeout(function(){var open=!lmenu.hidden;hd.classList.toggle('msv-lang-open',open);if(open){closeNav(null);if(document.activeElement&&hd.querySelector('.msv-nav__links').contains(document.activeElement))document.activeElement.blur();}},0);});}
+  items.forEach(function(li){
+    var b=li.querySelector(':scope>button');
+    li.addEventListener('mouseenter',closeLang); li.addEventListener('focusin',closeLang);
+    if(b){b.addEventListener('click',function(e){e.preventDefault();var open=!li.classList.contains('is-open');closeNav(li);li.classList.toggle('is-open',open);b.setAttribute('aria-expanded',open?'true':'false');closeLang();});}
+  });
+  document.addEventListener('click',function(e){if(!hd.contains(e.target))closeNav(null);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeNav(null);});
+  var burger=hd.querySelector('.msv-nav__burger'); if(burger)burger.addEventListener('click',closeLang);
+})();
+</script>
 </body>
 </html>

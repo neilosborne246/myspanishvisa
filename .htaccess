@@ -60,6 +60,12 @@ RewriteRule ^moving-to-spain-checklist\.pdf$ https://www.myspanishvisa.com/move-
 # Student "renewal" is an extension of stay: one page owns the intent
 RewriteRule ^student-visa-spain-renewal(?:\.html)?/?$ https://www.myspanishvisa.com/student-visa-spain-extension [R=301,L]
 
+# 6 Dec 2026 (owner): golden-visa replacement redirect (Option B, as on staging since 3 Dec).
+# /blog/spain-nlv-vs-golden-visa/ (and its flat .html variants) -> the closure / alternatives guide, one hop.
+RewriteRule ^blog/spain-nlv-vs-golden-visa/?$ https://www.myspanishvisa.com/blog/spain-golden-visa-abolished-alternatives/ [R=301,L,NC]
+RewriteCond %{THE_REQUEST} ^[A-Z]+\s/blog-spain-nlv-vs-golden-visa(?:\.html)?/?(?:[?\s])
+RewriteRule ^ https://www.myspanishvisa.com/blog/spain-golden-visa-abolished-alternatives/ [R=301,L]
+
 # Flat blog duplicates → the canonical /blog/slug/ URL in one hop (the .html and trailing-slash variants included).
 # Matched on THE_REQUEST so the internal /blog/slug/ → blog-slug.html rewrite below never loops back here.
 # Explicit list: the 314 posts in sitemap.xml (generated 23 Nov 2026). Category pages, blog-index and the 3 insurer-named stubs are excluded.
@@ -75,6 +81,10 @@ RewriteCond %{THE_REQUEST} ^[A-Z]+\s/blog-(south-africans-moving-to-spain|spain-
 RewriteRule ^ /blog/%1/ [R=301,L]
 RewriteCond %{THE_REQUEST} ^[A-Z]+\s/blog-(spanish-citizenship-by-descent|spanish-citizenship-naturalisation-guide|spanish-drivers-licence|spanish-passport-visa-free-countries|spanish-social-security-number-guide|spanish-tax-system-expats-explained|start-business-spain|student-visa-barcelona-spain|student-visa-madrid-spain|student-visa-malaga-spain|student-visa-murcia-spain|student-visa-renewal-spain-guide|student-visa-san-sebastian-spain|student-visa-seville-spain|student-visa-spain-americans|student-visa-spain-bring-family|student-visa-spain-common-rejections|student-visa-spain-financial-proof|student-visa-spain-health-insurance|student-visa-spain-language-school|student-visa-spain-requirements-2026|student-visa-spain-to-work-permit|student-visa-spain-uk-students|student-visa-spain-work-hours|student-visa-valencia-spain|student-visa-vs-digital-nomad-visa-spain|switching-health-insurance-spain|sworn-translation-spain-visa|taxes-non-lucrative-visa-spain|temporary-vs-permanent-residency-spain|tie-card-renewal-complete-guide|uk-citizens-spain-after-brexit|uk-pension-spain|us-social-security-spain|utilities-phone-spain-foreigner|visa-compliant-health-insurance-spain|what-happens-if-spain-visa-not-renewed|which-spain-visa-right-for-me|work-while-studying-spain-student-visa)(?:\.html)?/?(?:[?\s])
 RewriteRule ^ /blog/%1/ [R=301,L]
+
+# Locale homepages: /xx/index and /xx/index.html -> /xx/ in one hop. Directory URLs /xx/ are served
+# by DirectoryIndex; /xx (no slash) gets mod_dir's slash redirect. English URLs are unaffected.
+RewriteRule ^(es|fr|pt-br|zh-cn|ru|ar|tr|fa|zh-tw)/index(?:\.html)?$ https://www.myspanishvisa.com/$1/ [R=301,L]
 
 # Redirect .html extension URLs to clean URL (must come before clean-URL serve rule)
 RewriteCond %{THE_REQUEST} ^[A-Z]+\s/([^?\s]+)\.html[\s?]

@@ -13,19 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="https://js-eu1.hsforms.net">
-  <link rel="dns-prefetch" href="https://dashboard.platinumlegalspain.com">
+  <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ═══════════════════════════════════════════════════════════════════
-       PAGE-SPECIFIC HEAD — replace block below per page:
-       <title>Nlv Americans | My Spanish Visa</title>
-       <meta name="description" content="…">
-       <meta property="og:title" content="…">
-       <meta property="og:description" content="…">
-       <meta property="og:url" content="https://www.myspanishvisa.com/…">
-       <meta property="og:image" content="…">
-       <link rel="canonical" href="https://www.myspanishvisa.com/nlv-americans/">>
-       <script type="application/ld+json">…</script>
-       ═══════════════════════════════════════════════════════════════════ -->
   <title>Non-Lucrative Visa Spain for Americans: A US Citizen&#x27;s Complete Guide | My Spanish Visa</title>
   <meta name="description" content="Apply for Spain&#x27;s Non-Lucrative Visa from the USA: €2,400/month income, FBI check and apostille, US consulates, health insurance and our €1,499 service.">
   <link rel="canonical" href="https://www.myspanishvisa.com/nlv-americans">
@@ -432,6 +421,108 @@ main {
   <link rel="icon" type="image/png" href="/assets/images/msv-favicon.png">
   <link rel="apple-touch-icon" href="/assets/images/msv-favicon.png">
 <style>/* Health Insurance menu: compact spacing between 900 and 1100px; keep page list styles out of header/footer */@media (max-width:1100px){.msv-nav__links > li > a,.msv-nav__links > li > button{padding:.5rem .4rem}.msv-nav__cta{padding-left:.85rem;padding-right:.85rem}}.msv .msv-nav ul li,.msv .msv-footer ul li{padding:0;margin:0;font-size:inherit;color:inherit}.msv .msv-nav ul li::before,.msv .msv-footer ul li::before{content:none;display:none}</style>
+<style id="msv-lang-css">
+.msv-langbar{background:#07101f;border-bottom:1px solid rgba(255,255,255,.12);position:relative;z-index:9600}
+.msv-langbar__inner{max-width:1200px;margin:0 auto;padding:0 1.5rem;display:flex;justify-content:flex-end;align-items:center;min-height:48px}
+/* flex-end is the logical end: right in LTR, left in RTL; the menu is anchored to the same edge */
+.msv-lang{position:relative}
+.msv-lang__btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;min-width:44px;padding:0 .9rem;margin:2px 0;background:#13233f;color:#fff;border:1.5px solid rgba(255,255,255,.75);border-radius:8px;font:600 15px/1.2 system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer}
+.msv-lang__btn:hover{background:#1c3359}
+.msv-lang__btn:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.msv-lang__icon{flex:0 0 auto}
+.msv-lang__arrow{font-size:.8rem;transition:transform .15s}
+.msv-lang__btn[aria-expanded="true"] .msv-lang__arrow{transform:rotate(180deg)}
+.msv-lang__menu{position:absolute;top:calc(100% + 6px);right:0;z-index:10050;list-style:none;margin:0;padding:.35rem 0;background:#fff;color:#0c1930;border:1px solid #cfd8e3;border-radius:10px;box-shadow:0 12px 32px rgba(12,25,48,.28);min-width:260px;max-width:calc(100vw - 2rem);max-height:calc(100vh - 80px);overflow-y:auto}
+[dir="rtl"] .msv-lang__menu{right:auto;left:0}
+.msv-lang__menu[hidden]{display:none}
+.msv-lang__menu li{margin:0;padding:0;list-style:none}
+.msv-lang__menu li::before{content:none!important;display:none!important}
+.msv-lang__item{position:relative;display:grid;grid-template-columns:20px 1fr;column-gap:.7rem;align-items:center;min-height:44px;padding:.45rem 2.4rem .45rem 1rem;color:#0c1930!important;text-decoration:none!important;font:600 15px/1.3 system-ui,-apple-system,'Segoe UI',sans-serif}
+.msv-lang__item:hover,.msv-lang__item:focus{background:#eef3f9;outline:none}
+.msv-lang__item:focus-visible{outline:3px solid #0c1930;outline-offset:-3px}
+.msv-lang__item.is-current{background:#e3ecf7}
+.msv-lang__item.is-current::after{content:"✓";position:absolute;right:1rem;top:50%;transform:translateY(-50%)}
+[dir="rtl"] .msv-lang__item.is-current::after{right:auto;left:1rem}
+.msv-lang__flag{display:block;width:20px;height:15px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px rgba(12,25,48,.22);flex:0 0 auto}
+.msv-lang__item .msv-lang__flag{grid-column:1;grid-row:1}
+.msv-lang__item-name{grid-column:2;grid-row:1}
+[dir="rtl"] .msv-lang__item{padding:.45rem 1rem .45rem 2.4rem}
+.msv-lang__btn .msv-lang__flag{box-shadow:0 0 0 1px rgba(255,255,255,.55)}
+.msv-lang__item-note{grid-column:2;grid-row:2;display:block;font-weight:500;font-size:12.5px;color:#4a5568;margin-top:2px}
+@media (max-width:480px){.msv-langbar__inner{padding:0 1rem}.msv-lang__btn{font-size:15px}}
+@media print{.msv-langbar{display:none}}
+</style>
+<style id="msv-header-v2-css">
+/* header v2: selector in the main header, menu bar below */
+.msv-nav--v2{display:block}
+.msv-nav--v2 .msv-nav__inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:1rem;min-height:76px;padding:0 1.5rem}
+.msv-nav--v2 .msv-nav__inner,.msv-nav--v2 .msv-nav__links,.msv-nav--v2 .msv-nav__links>li,.msv-nav--v2 .msv-nav__links>li>a,.msv-nav--v2 .msv-nav__links>li>button{height:auto!important}
+.msv-nav--v2 .msv-nav__inner{min-height:78px}
+.msv-nav--v2 .msv-nav__logo{margin-inline-end:auto}
+.msv-nav--v2 .msv-lang{position:relative}
+.msv-nav--v2 .msv-lang__btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 .95rem;background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;font:600 15px/1.2 system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer;white-space:nowrap}
+.msv-nav--v2 .msv-lang__btn:hover{background:rgba(255,255,255,.16);border-color:#fff}
+.msv-nav--v2 .msv-lang__btn:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.msv-nav--v2 .msv-lang__icon{width:20px;height:20px}
+.msv-nav--v2 .msv-lang__menu{right:0;left:auto;top:calc(100% + 8px)}
+[dir="rtl"] .msv-nav--v2 .msv-lang__menu{left:0;right:auto}
+.msv-nav--v2 .msv-nav__login{display:inline-flex!important;align-items:center;gap:.4rem;min-height:44px;padding:0 .4rem;margin:0!important;color:#fff!important;font-size:.92rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.msv-nav--v2 .msv-nav__login:hover{text-decoration:underline;text-underline-offset:4px}
+.msv-nav--v2 .msv-nav__login:focus-visible,.msv-nav--v2 .msv-nav__cta:focus-visible{outline:3px solid #facf39;outline-offset:2px}
+.msv-nav--v2 .msv-nav__login-pre{display:none}
+.msv-nav--v2 .msv-nav__cta{display:inline-flex!important;align-items:center;min-height:44px;padding:0 1.15rem!important;border-radius:999px;white-space:nowrap;font-size:.92rem}
+.msv-nav--v2 .msv-nav__bar{background:rgba(255,255,255,.06);border-top:1px solid rgba(255,255,255,.12)}
+.msv-nav--v2 .msv-nav__bar-inner{max-width:1200px;margin:0 auto;padding:0 1.5rem}
+.msv-nav--v2 .msv-nav__links{display:flex!important;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;align-items:stretch}
+.msv-nav--v2 .msv-nav__links>li{position:relative}
+.msv-nav--v2 .msv-nav__links>li>a,.msv-nav--v2 .msv-nav__links>li>button{display:inline-flex;align-items:center;gap:.35rem;min-height:50px;padding:0 .95rem!important;color:#fff!important;font-size:.97rem!important;font-weight:600;background:none;border:0;border-bottom:3px solid transparent;cursor:pointer;text-decoration:none}
+.msv-nav--v2 .msv-nav__links>li>a:hover,.msv-nav--v2 .msv-nav__links>li>button:hover,.msv-nav--v2 .msv-nav__links>li:focus-within>button,.msv-nav--v2 .msv-nav__links>li.is-open>button{border-bottom-color:#be0011;background:rgba(255,255,255,.06)}
+.msv-nav--v2 .msv-nav__links>li>a:focus-visible,.msv-nav--v2 .msv-nav__links>li>button:focus-visible{outline:3px solid #facf39;outline-offset:-3px}
+.msv-nav--v2 .msv-nav__dropdown{top:100%;border-radius:0 0 12px 12px;padding:.5rem 0;box-shadow:0 18px 40px rgba(8,18,38,.28)}
+.msv-nav--v2 .msv-nav__links>li.is-open .msv-nav__dropdown{display:block}
+.msv-nav--v2.msv-lang-open .msv-nav__links>li .msv-nav__dropdown{display:none!important}
+.msv-nav--v2 .msv-nav__dropdown a{font-size:.92rem;padding:.6rem 1.1rem;color:#0c1930;overflow-wrap:anywhere;hyphens:auto}
+.msv-nav--v2 .msv-nav__dropdown a:hover,.msv-nav--v2 .msv-nav__dropdown a:focus-visible{background:#eef3f9;color:#be0011;outline:none}
+.msv-nav--v2 .msv-nav__dropdown--visas{min-width:780px}
+.msv-nav--v2 .msv-nav__dd-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 .5rem}
+.msv-nav--v2 .msv-nav__dd-cols>div{display:contents}
+.msv-nav--v2 .msv-nav__dd-group{padding:.25rem 0}
+.msv-nav--v2 .msv-nav__dd-label{padding:.6rem 1.1rem .35rem;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#be0011;border-bottom:1px solid #e3e8ef;margin:0 1.1rem .25rem 1.1rem;padding-inline:0}
+.msv-nav--v2 .msv-nav__dd-compare{grid-column:1/-1;border-top:1px solid #e3e8ef;margin-top:.35rem}
+[dir="rtl"] .msv-nav--v2 .msv-nav__dropdown{left:auto;right:0}
+.msv-nav--v2 .msv-nav__burger{display:none}
+.msv-nav--v2 .msv-nav__mobile.open{display:flex;flex-direction:column}
+.msv-nav--v2 .msv-nav__mobile-cta{order:-3;margin:.9rem 0 .4rem;text-align:center}
+.msv-nav--v2 .msv-nav__mobile>a[href*="login"]{order:-2;font-weight:700}
+.msv-nav--v2 .msv-nav__mobile-group{display:block;padding:.75rem 0 .2rem;color:#9fb3d1;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:1100px){.msv-nav--v2 .msv-nav__links>li>a,.msv-nav--v2 .msv-nav__links>li>button{padding:0 .7rem!important;font-size:.93rem!important}.msv-nav--v2 .msv-nav__dropdown--visas{min-width:700px}}
+@media (max-width:960px){
+ .msv-nav--v2 .msv-nav__bar{display:none}
+ .msv-nav--v2 .msv-nav__burger{display:flex!important}
+ .msv-nav--v2 .msv-nav__login{display:none!important}
+}
+@media (max-width:640px){
+ .msv-nav--v2 .msv-nav__inner{gap:.5rem;padding:0 .75rem;min-height:64px}
+ .msv-nav--v2 .msv-nav__cta{display:none!important}
+ .msv-nav--v2 .msv-nav__logo img{width:118px!important;max-height:none}
+ .msv-nav--v2 .msv-lang__btn{min-height:42px;padding:0 .65rem;gap:.35rem;font-size:14px}
+ .msv-nav--v2 .msv-lang__icon{width:18px;height:18px}
+ .msv-nav--v2 .msv-lang__menu{position:fixed;top:68px;left:.75rem!important;right:.75rem!important;min-width:0;max-width:none}
+}
+@media (max-width:360px){.msv-nav--v2 .msv-lang__name{max-width:96px;overflow:hidden;text-overflow:ellipsis}}
+</style>
+<style id="msv-chrome-css">
+.msv-nav__dropdown--visas{min-width:560px}
+.msv-nav__dd-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 .25rem}
+.msv-nav__dd-label{padding:.55rem 1rem .25rem;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5b6577}
+.msv-nav__dd-compare{border-top:1px solid #e3e8ef;margin-top:.35rem}
+.msv-nav__mobile-head{padding:.8rem 0 .3rem;color:#facf39;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.msv-en{display:inline-block;margin-left:.35rem;padding:0 .3rem;border:1px solid currentColor;border-radius:3px;font-size:.66rem;font-weight:700;line-height:1.35;opacity:.85}
+[dir="rtl"] .msv-en{margin-left:0;margin-right:.35rem}
+.msv-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:1100px){.msv-nav__dropdown--visas{min-width:520px}}
+</style>
+<style id="msv-polish-css">.msv-nav__logo img{height:auto!important;max-height:72px}.msv__persona-cta{display:inline-flex;align-items:center;min-height:40px}.msv-btn-sm{display:inline-flex;align-items:center;justify-content:center;min-height:40px}@media (max-width:700px){.msv__comparison-table{display:block;max-width:100%;overflow-x:auto}}@media (max-width:600px){[style*="grid-template-columns: 1fr 1fr"],[style*="grid-template-columns: repeat(2, 1fr)"],[style*="grid-template-columns: repeat(3, 1fr)"],.dnv-calc-row{grid-template-columns:minmax(0,1fr)!important}[style*="grid-template-columns: repeat(4, 1fr)"],[style*="grid-template-columns:repeat(4,1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}.dnv-calc-field{min-width:0}.dnv-calc-field select,.dnv-calc-field input{width:100%;max-width:100%;min-width:0;box-sizing:border-box}}@media (max-width:1024px){.msv__comparison-table{display:block;max-width:100%;overflow-x:auto}}</style>
 </head>
 <body>
 
@@ -439,21 +530,24 @@ main {
      SITE NAVIGATION
      ═══════════════════════════════════════════════════ -->
 <style>/* v2: returning-client login link */.msv-nav__login{color:rgba(255,255,255,.85)!important;font-size:.8rem;font-weight:600;text-decoration:none;white-space:nowrap;margin-right:.9rem;flex-shrink:0}.msv-nav__login:hover{color:#fff!important;text-decoration:underline}@media (max-width:1199px){.msv-nav__login-pre{display:none}.msv-nav__login{margin-right:0}.msv-nav__inner{gap:1rem}}@media (max-width:980px){.msv-nav__inner{padding:0 1rem;gap:.75rem}.msv-nav__logo img{width:160px;height:auto}.msv-nav__links > li > a,.msv-nav__links > li > button{padding:.5rem .3rem}}@media (max-width:900px){.msv-nav__login{display:none}}</style>
-<header class="msv-nav" role="banner">
+<header class="msv-nav msv-nav--v2" role="banner">
+  
   <div class="msv-nav__inner">
     <a href="/" class="msv-nav__logo" aria-label="My Spanish Visa — Home"><img src="/assets/images/msv-logo-white.png" alt="My Spanish Visa" height="72" style="display:block;"></a>
+    
+    <div class="msv-nav__langwrap" data-msv-lang><div class="msv-lang"><button type="button" class="msv-lang__btn" aria-haspopup="true" aria-expanded="false" aria-controls="msv-lang-menu" aria-label="Language: English"><img class="msv-lang__flag" src="/assets/flags/gb.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async"><span class="msv-lang__name" lang="en">English</span><span class="msv-lang__arrow" aria-hidden="true">▾</span></button><ul class="msv-lang__menu" id="msv-lang-menu" hidden><li><a href="/nlv-americans" lang="en" dir="ltr" aria-current="true" class="msv-lang__item is-current"><img class="msv-lang__flag" src="/assets/flags/gb.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">English</span></a></li><li><a href="/es/" hreflang="es" lang="es" dir="ltr" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/es.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Español</span><span class="msv-lang__item-note">Página de inicio: esta página aún no está traducida</span></a></li><li><a href="/fr/" hreflang="fr" lang="fr" dir="ltr" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/fr.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Français</span><span class="msv-lang__item-note">Page d’accueil : cette page n’est pas encore traduite</span></a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" dir="ltr" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/br.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Português (Brasil)</span><span class="msv-lang__item-note">Página inicial: esta página ainda não foi traduzida</span></a></li><li><a href="/zh-cn/" hreflang="zh-Hans-CN" lang="zh-Hans-CN" dir="ltr" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/cn.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">简体中文</span><span class="msv-lang__item-note">首页：本页尚未翻译</span></a></li><li><a href="/ru/" hreflang="ru" lang="ru" dir="ltr" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/ru.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Русский</span><span class="msv-lang__item-note">Главная страница: эта страница ещё не переведена</span></a></li><li><a href="/ar/" hreflang="ar" lang="ar" dir="rtl" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/sa.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">العربية</span><span class="msv-lang__item-note">الصفحة الرئيسية: هذه الصفحة غير مترجمة بعد</span></a></li><li><a href="/tr/" hreflang="tr" lang="tr" dir="ltr" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/tr.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">Türkçe</span><span class="msv-lang__item-note">Ana sayfa: bu sayfa henüz çevrilmedi</span></a></li><li><a href="/fa/" hreflang="fa" lang="fa" dir="rtl" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/ir.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">فارسی</span><span class="msv-lang__item-note">صفحهٔ اصلی: این صفحه هنوز ترجمه نشده است</span></a></li><li><a href="/zh-tw/" hreflang="zh-Hant-TW" lang="zh-Hant-TW" dir="ltr" class="msv-lang__item" data-msv-lang-fallback><img class="msv-lang__flag" src="/assets/flags/tw.svg" width="20" height="15" alt="" aria-hidden="true" decoding="async" loading="lazy"><span class="msv-lang__item-name">繁體中文</span><span class="msv-lang__item-note">首頁：本頁尚未翻譯</span></a></li></ul></div></div>
+    <a href="https://dashboard.myspanishvisa.com/dashboard" class="msv-nav__login"><svg class="msv-nav__login-icon" aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span class="msv-nav__login-pre">Already started? </span>Log in</a>
+    <a href="/book-consultation" class="msv-nav__cta">Choose Your Visa Service →</a>
+    <button class="msv-nav__burger" aria-label="Open menu" aria-expanded="false" onclick="var m=document.querySelector('.msv-nav__mobile');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open);">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="msv-nav__bar"><div class="msv-nav__bar-inner">
     <nav aria-label="Main navigation">
       <ul class="msv-nav__links">
         <li>
           <button class="msv-nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Visas <span class="msv-nav__chevron">▾</span></button>
-          <div class="msv-nav__dropdown" role="menu">
-            <a href="/non-lucrative-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🏖️</span>Non-Lucrative Visa</a>
-            <a href="/digital-nomad-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">💻</span>Digital Nomad Visa</a>
-            <a href="/student-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🎓</span>Student Visa</a>
-            <div class="msv-nav__dropdown-divider"></div>
-            <a href="/spain-visa-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🔄</span>Visa Renewals</a>
-            <a href="/best-visa-move-to-spain" role="menuitem"><span class="msv-nav__dropdown-icon">⚖️</span>Compare All Visas</a>
-          </div>
+          <div class="msv-nav__dropdown msv-nav__dropdown--visas" role="menu"><div class="msv-nav__dd-cols"><div><div class="msv-nav__dd-group"><div class="msv-nav__dropdown-label msv-nav__dd-label">Visa applications</div><a href="/non-lucrative-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🏖️</span>Non-Lucrative Visa</a><a href="/digital-nomad-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">💻</span>Digital Nomad Visa</a><a href="/student-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🎓</span>Student Visa</a></div><div class="msv-nav__dd-group"><div class="msv-nav__dropdown-label msv-nav__dd-label">Renewals &amp; extensions</div><a href="/nlv-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🔄</span>Non-Lucrative Residence Renewal</a><a href="/dnv-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🔄</span>Digital Nomad Residence Renewal</a><a href="/student-visa-spain-extension" role="menuitem"><span class="msv-nav__dropdown-icon">📚</span>Student Visa Extension</a><a href="/spain-visa-renewal" role="menuitem"><span class="msv-nav__dropdown-icon">🗂️</span>All Visa Renewals</a></div></div><div><div class="msv-nav__dd-group"><div class="msv-nav__dropdown-label msv-nav__dd-label">Residence &amp; citizenship</div><a href="/highly-qualified-professional-visa-spain" role="menuitem"><span class="msv-nav__dropdown-icon">💼</span>Highly Qualified Professional (PAC &amp; EU Blue Card)</a><a href="/long-term-residence-spain" role="menuitem"><span class="msv-nav__dropdown-icon">🏛️</span>Long-Term Residence (national &amp; EU)</a><a href="/citizenship-by-residence" role="menuitem"><span class="msv-nav__dropdown-icon">🇪🇸</span>Citizenship by Residence</a></div><a href="/best-visa-move-to-spain" role="menuitem" class="msv-nav__dd-compare"><span class="msv-nav__dropdown-icon">⚖️</span>Compare All Visas</a></div></div></div>
         </li>
         <li>
           <button aria-haspopup="true" aria-expanded="false">Health Insurance <span class="msv-nav__chevron">▾</span></button>
@@ -485,16 +579,21 @@ main {
         <li><a href="/contact-us">Contact</a></li>
       </ul>
     </nav>
-    <a href="https://dashboard.platinumlegalspain.com/login-dashboard" class="msv-nav__login"><span class="msv-nav__login-pre">Already started? </span>Log in</a>
-    <a href="/book-consultation" class="msv-nav__cta">Choose Your Visa Service →</a>
-    <button class="msv-nav__burger" aria-label="Open menu" aria-expanded="false" onclick="var m=document.querySelector('.msv-nav__mobile');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open);">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
+  </div></div>
   <nav class="msv-nav__mobile" aria-label="Mobile navigation">
+    <span class="msv-nav__mobile-head">Visas</span>
+    <span class="msv-nav__mobile-group">Visa applications</span>
     <a href="/non-lucrative-visa-spain" class="msv-nav__mobile-sub">Non-Lucrative Visa</a>
     <a href="/digital-nomad-visa-spain" class="msv-nav__mobile-sub">Digital Nomad Visa</a>
     <a href="/student-visa-spain" class="msv-nav__mobile-sub">Student Visa</a>
+    <span class="msv-nav__mobile-group">Renewals &amp; extensions</span>
+    <a href="/nlv-renewal" class="msv-nav__mobile-sub">Non-Lucrative Residence Renewal</a>
+    <a href="/dnv-renewal" class="msv-nav__mobile-sub">Digital Nomad Residence Renewal</a>
+    <a href="/student-visa-spain-extension" class="msv-nav__mobile-sub">Student Visa Extension</a>
+    <span class="msv-nav__mobile-group">Residence &amp; citizenship</span>
+    <a href="/highly-qualified-professional-visa-spain" class="msv-nav__mobile-sub">Highly Qualified Professional (PAC &amp; EU Blue Card)</a>
+    <a href="/long-term-residence-spain" class="msv-nav__mobile-sub">Long-Term Residence (national &amp; EU)</a>
+    <a href="/citizenship-by-residence" class="msv-nav__mobile-sub">Citizenship by Residence</a>
     <a href="/private-health-insurance-spain">Health Insurance</a>
     <a href="/private-health-insurance-spain" class="msv-nav__mobile-sub">Private Health Insurance in Spain</a>
     <a href="/health-insurance-eu-citizens-spain" class="msv-nav__mobile-sub">EU Citizens</a>
@@ -506,7 +605,7 @@ main {
     <a href="/best-visa-move-to-spain">Compare All Visas</a>
     <a href="/blog-index">Blog &amp; Guides</a>
     <a href="/about-us">About Us</a>    <a href="/contact-us">Contact</a>
-    <a href="https://dashboard.platinumlegalspain.com/login-dashboard">Already started? Log in</a>
+    <a href="https://dashboard.myspanishvisa.com/dashboard">Already started? Log in</a>
     <a href="/book-consultation" class="msv-nav__mobile-cta">Choose Your Visa Service →</a>
   </nav>
 </header>
@@ -560,7 +659,7 @@ main {
           "name": "How long does the FBI background check take for the NLV?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Standard FBI Identity History Summary processing takes 12–18 weeks. However, you can use an approved FBI channeler service to get results in 3–5 business days for an additional fee of $150–$200. Most Americans applying for the NLV use the expedited option because the 12–18 week timeline is too long to meet consulate appointment windows. Popular channelers include FieldPrint and Identogo."
+            "text": "FBI processing times vary, so check the FBI's current guidance and start early. Approved FBI channeler services can be quicker, for an additional fee. Plan the check so it is ready, and still within your consulate's validity window, by your appointment. Popular channelers include FieldPrint and Identogo."
           }
         },
         {
@@ -581,10 +680,10 @@ main {
         },
         {
           "@type": "Question",
-          "name": "Which US consulates process NLV applications?",
+          "name": "Which consulate processes my NLV application?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Eight US consulates in Spain process NLV applications: Madrid, Barcelona, Valencia, Seville, Bilbao, Palma de Mallorca, Alicante, and the main Embassy in Madrid (for escalations). Which consulate you use depends on where you'll live in Spain. Madrid is the busiest (2–4 month wait for appointments), while smaller consulates like Bilbao and Palma often have faster availability (1–3 weeks). Most processing takes 2–3 months from appointment to decision, though Madrid may take 4+ months due to volume."
+            "text": "You apply at the Spanish consulate (or its visa centre) that serves the US state where you legally live, not at a US consulate in Spain. Appointment availability varies by consulate and visa centre, so book as early as you can. The law sets a one-month maximum for the decision on the residence authorisation, and the consulate then has up to a month to issue the visa. Actual timing depends on the consulate; we tell you what to expect when we file."
           }
         },
         {
@@ -597,10 +696,10 @@ main {
         },
         {
           "@type": "Question",
-          "name": "What income do I need in USD to qualify for the NLV in 2026?",
+          "name": "What income do I need in USD to qualify for the NLV?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For 2026, you need €2,400 a month for a single applicant (400% of IPREM, set in euros), about $2,600 at $1.08 per euro. For couples, €3,000 a month (about $3,250). For each further family member, add €600 a month (about $650). This income can come from Social Security, pensions, 401(k) withdrawals, IRA withdrawals, investment income, rental income, or any combination. The exact USD equivalent changes annually with IPREM adjustments and exchange rates, so check with your specific consulate for current rates."
+            "text": "You need €2,400 a month for a single applicant (400% of the currently applicable IPREM, set in euros). For couples, €3,000 a month. For each further family member, add €600 a month. Savings can be used instead of, or alongside, income. Convert at the current exchange rate and leave a margin. This income can come from Social Security, pensions, 401(k) withdrawals, IRA withdrawals, investment income, rental income, or any combination. The exact USD equivalent changes annually with IPREM adjustments and exchange rates, so check with your specific consulate for current rates."
           }
         },
         {
@@ -608,7 +707,7 @@ main {
           "name": "Do I need an apostille for my FBI background check?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, your FBI Identity History Summary must be apostilled by the US State Department. The apostille authenticates the document for legal use in Spain (a signatory to the Hague Apostille Convention). Cost: approximately $20. Processing: 3–5 weeks standard, or faster through expedited services. You can get it done in person at the US State Department in Washington DC (1 day), by mail (3–5 weeks), or through a local authentication service ($50–$100 additional cost)."
+            "text": "Yes, your FBI Identity History Summary must be apostilled by the US State Department. The apostille authenticates the document for legal use in Spain (a signatory to the Hague Apostille Convention). You can apply by mail or through an authentication service (for an additional fee); check the State Department's current options, fees and processing times."
           }
         }
       ]
@@ -838,7 +937,7 @@ html, body { max-width: 100%; overflow-x: clip; }
   <div class="msv__trust-bar">
     <div class="msv__container">
       <div class="msv__trust-bar-inner">
-        <div class="msv__trust-item">8 US consulates in Spain process NLV</div>
+        <div class="msv__trust-item">Apply at the Spanish consulate for your US state</div>
         <div class="msv__trust-item">FBI background check required</div>
         <div class="msv__trust-item">IRS filing continues worldwide</div>
         <div class="msv__trust-item">US-Spain tax treaty applies</div>
@@ -852,18 +951,18 @@ html, body { max-width: 100%; overflow-x: clip; }
       <div class="msv__facts">
         <div class="msv__fact">
           <span class="msv__fact-icon">🏛️</span>
-          <span class="msv__fact-label">US Consulates</span>
-          <span class="msv__fact-value">8 locations across Spain</span>
+          <span class="msv__fact-label">Where to Apply</span>
+          <span class="msv__fact-value">Spanish consulate for your US state</span>
         </div>
         <div class="msv__fact">
           <span class="msv__fact-icon">⏱️</span>
           <span class="msv__fact-label">Processing Time</span>
-          <span class="msv__fact-value">2–4 months consulate to decision</span>
+          <span class="msv__fact-value">Depends on the consulate</span>
         </div>
         <div class="msv__fact">
           <span class="msv__fact-icon">💰</span>
           <span class="msv__fact-label">Consulate Fee</span>
-          <span class="msv__fact-value">€80–€100 per applicant</span>
+          <span class="msv__fact-value">We confirm it before you apply</span>
         </div>
         <div class="msv__fact">
           <span class="msv__fact-icon">💵</span>
@@ -920,10 +1019,10 @@ html, body { max-width: 100%; overflow-x: clip; }
 <div class="msvg__panel">
 <p class="msvg__title">Non-Lucrative Visa applications for Americans: we handle it with you</p>
 <div class="msvg__price">€1,499 <span>for one adult, paid in stages</span></div>
-<p>€400 to get started, €400 before submission and €699 only when your visa is approved.</p>
-<ul class="msvg__ticks"><li>Free eligibility check before you commit to anything</li><li>Document checklist tailored to your consulate</li><li>Official translations included up to €80 per person</li><li>We prepare, review and file your application with you</li></ul>
+<p>€400 to get started, €600 before your application is submitted or your documents are sent, and €499 only when your visa is approved.</p>
+<ul class="msvg__ticks"><li>Free eligibility check before you commit to anything</li><li>Document checklist tailored to your consulate</li><li>Official translations included up to €80 per adult</li><li>We prepare, review and file your application with you</li></ul>
 <div class="msvg__btns">
-<a href="https://dashboard.platinumlegalspain.com/nlv" class="msvg__btn msvg__btn--red">Start my NLV application</a>
+<a href="https://dashboard.myspanishvisa.com/nlv" class="msvg__btn msvg__btn--red">Start my NLV application</a>
 <a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishvisa&amp;utm_medium=referral&amp;utm_campaign=visa_health_insurance&amp;utm_content=nlv-americans" class="msvg__btn msvg__btn--line">Get My Health Insurance Quote</a>
 </div>
 <p class="msvg__note">Health insurance quotes come from our insurance partner. <a href="/nlv-pricing">See full NLV pricing</a>.</p>
@@ -939,7 +1038,7 @@ html, body { max-width: 100%; overflow-x: clip; }
       <ul style="margin-bottom: 2rem;">
         <li>No work requirement—retirees, pension recipients, and investment-income earners qualify easily.</li>
         <li>Passive income from US sources (Social Security, IRAs, investment accounts) counts toward the income requirement.</li>
-        <li>Renewable annually—you're not locked into a multi-year commitment.</li>
+        <li>Renewable: the first permit lasts one year, then renewals are for two years each.</li>
         <li>No residency quota—Spain accepts NLV applications from all nations, including the US.</li>
         <li>Gateway to permanent residence—after 5 years on NLV, you can apply for indefinite residence.</li>
         <li>Growing community—thousands of Americans already living in Spain on NLV means established networks and English-speaking services.</li>
@@ -948,7 +1047,7 @@ html, body { max-width: 100%; overflow-x: clip; }
       <h3 style="margin-bottom: 1rem;">Who Qualifies</h3>
       <p>To qualify for the NLV as a US citizen, you need:</p>
       <ul style="margin-bottom: 2rem;">
-        <li>Minimum income of €2,400 a month for a single applicant in 2026 (about $2,600 at $1.08 per euro).</li>
+        <li>Income or savings of €2,400 a month for a single applicant (€28,800 for the first year), set in euros at the currently applicable IPREM; check the current exchange rate.</li>
         <li>A valid US passport.</li>
         <li>A clean criminal record (FBI background check).</li>
         <li>Private health insurance registered in Spain.</li>
@@ -958,210 +1057,145 @@ html, body { max-width: 100%; overflow-x: clip; }
       <p>Unlike work visas, the NLV has no language requirement, no job offer needed, and no startup investment required. Your income just needs to be sustainable and verifiable—which is straightforward for Americans with US Social Security, pensions, or investment accounts.</p>
 
     </div>
-  </section>
-
-  <!-- ── US Consulates ─────────────────────────────────── -->
+  </section>  <!-- ── Spanish consulates in the US ──────────────────── -->
   <section class="msv__section--cream">
     <div class="msv__container">
       <div class="msv__section-hd">
-        <h2>US Consulates That Process the NLV</h2>
-        <p>Spain has eight US consulates that handle NLV applications. Your application goes to the consulate in the city where you'll live. Below is practical information about each one, including the regions it covers, typical processing times, and appointment booking details.</p>
+        <h2>Where Americans Apply: Spanish Consulates in the US</h2>
+        <p>You apply for the NLV at the Spanish consulate that covers the US state where you live, before you move. The jurisdictions below are taken from each consulate's own page on the Spanish Ministry of Foreign Affairs website (exteriores.gob.es). In the US, visa applications are generally submitted through the BLS International visa centre; check your consulate's page before booking. Honorary consulates do not handle visas.</p>
       </div>
 
       <div class="msv__consulate-grid">
         <div class="msv__consulate-card">
-          <h3>US Consulate General — Madrid</h3>
-          <div class="msv__consulate-card-loc">📍 Calle Serrano 75, Madrid 28006</div>
+          <h3>Consulate General of Spain — Boston</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">Madrid, Castilla-La Mancha, Castilla y León, Extremadura</span>
+              <span class="msv__consulate-info-value">Maine, Massachusetts, New Hampshire, Rhode Island, Vermont</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">2–3 months</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Fee</span>
-              <span class="msv__consulate-info-value">€85 per applicant</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Website</span>
-              <span class="msv__consulate-info-value"><a href="https://es.usembassy.gov/es/embajada/madrid/" target="_blank">es.usembassy.gov/madrid</a></span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/boston/es/Consulado/Paginas/Demarcaci%c3%b3n.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">Spain's largest and busiest consulate. Schedule appointments well in advance (typically 4–8 weeks out). English-speaking staff available.</p>
         </div>
-
         <div class="msv__consulate-card">
-          <h3>US Consulate — Barcelona</h3>
-          <div class="msv__consulate-card-loc">📍 Paseo de la Reina Elisenda 23, Barcelona 08034</div>
+          <h3>Consulate General of Spain — Chicago</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">Catalonia, Aragon, most of Levante region</span>
+              <span class="msv__consulate-info-value">Illinois, Indiana, Iowa, Kansas, Kentucky, Michigan, Minnesota, Missouri, Nebraska, North Dakota, Ohio, South Dakota, Wisconsin</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">2–4 months</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Fee</span>
-              <span class="msv__consulate-info-value">€85 per applicant</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Website</span>
-              <span class="msv__consulate-info-value"><a href="https://es.usembassy.gov/es/barcelona/" target="_blank">es.usembassy.gov/barcelona</a></span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/chicago/es/Consulado/Paginas/Demarcaci%c3%b3n.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">Second-busiest consulate, especially popular with remote workers and digital nomads. Expect to wait 6–10 weeks for an appointment.</p>
         </div>
-
         <div class="msv__consulate-card">
-          <h3>US Consulate — Valencia</h3>
-          <div class="msv__consulate-card-loc">📍 Calle Isabel de Villena 26, Valencia 46011</div>
+          <h3>Consulate General of Spain — Houston</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">Valencia, Murcia, part of Alicante province</span>
+              <span class="msv__consulate-info-value">Texas, New Mexico, Oklahoma, Louisiana, Arkansas, Tennessee, Alabama, Mississippi</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">2–3 months</span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/houston/es/Consulado/Paginas/Demarcaci%c3%b3n.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Fee</span>
-              <span class="msv__consulate-info-value">€85 per applicant</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Website</span>
-              <span class="msv__consulate-info-value"><a href="https://es.usembassy.gov/es/valencia/" target="_blank">es.usembassy.gov/valencia</a></span>
+              <span class="msv__consulate-info-label">NLV bank statements</span>
+              <span class="msv__consulate-info-value">Houston asks for the last 12 months of statements, all pages. Other consulates set different periods, so follow the page for your consulate.</span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">Less busy than Madrid or Barcelona. Typically faster appointment availability (3–5 weeks out). Smaller, efficient team.</p>
         </div>
-
         <div class="msv__consulate-card">
-          <h3>US Consulate — Seville</h3>
-          <div class="msv__consulate-card-loc">📍 Paseo de las Delicias 7, Seville 41012</div>
+          <h3>Consulate General of Spain — Los Angeles</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">Andalusia (southern Spain)</span>
+              <span class="msv__consulate-info-value">Southern California (Imperial, Inyo, Kern, Los Angeles, Orange, Riverside, San Bernardino, San Diego, San Luis Obispo, Santa Barbara and Ventura counties), Arizona, Colorado, Utah</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">2–3 months</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Fee</span>
-              <span class="msv__consulate-info-value">€85 per applicant</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Website</span>
-              <span class="msv__consulate-info-value"><a href="https://es.usembassy.gov/es/sevilla/" target="_blank">es.usembassy.gov/sevilla</a></span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/losangeles/es/Consulado/Paginas/Demarcacion.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">Services southern Spain. Good alternative if you're retiring to Andalusia. Generally available for appointments within 2–4 weeks.</p>
         </div>
-
         <div class="msv__consulate-card">
-          <h3>US Consulate — Bilbao</h3>
-          <div class="msv__consulate-card-loc">📍 Alameda Urquijo 2, Bilbao 48008</div>
+          <h3>Consulate General of Spain — Miami</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">Basque Country, Navarre, northern regions</span>
+              <span class="msv__consulate-info-value">Florida, Georgia, South Carolina</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">2–3 months</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Fee</span>
-              <span class="msv__consulate-info-value">€85 per applicant</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Website</span>
-              <span class="msv__consulate-info-value"><a href="https://es.usembassy.gov/es/bilbao/" target="_blank">es.usembassy.gov/bilbao</a></span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/miami/es/Consulado/Paginas/Demarcacion.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">Services the Basque region. Lower application volume than major consulates. Often fastest appointment times (1–3 weeks).</p>
         </div>
-
         <div class="msv__consulate-card">
-          <h3>US Consulate — Palma de Mallorca</h3>
-          <div class="msv__consulate-card-loc">📍 Carrer de Foners 6, Palma de Mallorca 07012</div>
+          <h3>Consulate General of Spain — New York</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">Balearic Islands (Mallorca, Menorca, Ibiza, Formentera)</span>
+              <span class="msv__consulate-info-value">New York, New Jersey, Connecticut, Pennsylvania, Delaware</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">2–3 months</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Fee</span>
-              <span class="msv__consulate-info-value">€85 per applicant</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Website</span>
-              <span class="msv__consulate-info-value"><a href="https://es.usembassy.gov/es/palma/" target="_blank">es.usembassy.gov/palma</a></span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/nuevayork/es/Consulado/Paginas/Demarcacion.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">Services the islands. Smaller office with quick appointment availability. Good choice if you're relocating to Mallorca or other islands.</p>
         </div>
-
         <div class="msv__consulate-card">
-          <h3>US Consulate — Alicante</h3>
-          <div class="msv__consulate-card-loc">📍 Avda. Ramón y Cajal 4, Alicante 03005</div>
+          <h3>Consulate General of Spain — San Francisco</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">Southern Alicante province, Costa Blanca</span>
+              <span class="msv__consulate-info-value">Northern California (listed counties), Alaska, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, Wyoming and the US Pacific territories</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">2–3 months</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Fee</span>
-              <span class="msv__consulate-info-value">€85 per applicant</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Website</span>
-              <span class="msv__consulate-info-value"><a href="https://es.usembassy.gov/es/alicante/" target="_blank">es.usembassy.gov/alicante</a></span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/sanfrancisco/es/Consulado/Paginas/Demarcacion.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">Services the Costa Blanca. Popular with retirees. Quick appointment availability. High English-speaker concentration.</p>
         </div>
-
         <div class="msv__consulate-card">
-          <h3>US Consulate — Washington DC</h3>
-          <div class="msv__consulate-card-loc">📍 US Department of State, Visa Services, Washington DC</div>
+          <h3>Consulate General of Spain — Washington, DC</h3>
           <div class="msv__consulate-info">
             <div class="msv__consulate-info-item">
               <span class="msv__consulate-info-label">Covers</span>
-              <span class="msv__consulate-info-value">VLS (Visa Lottery Service) & consular passport services</span>
+              <span class="msv__consulate-info-value">District of Columbia, Maryland, Virginia, West Virginia, North Carolina</span>
             </div>
             <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Processing</span>
-              <span class="msv__consulate-info-value">Not applicable for NLV</span>
-            </div>
-            <div class="msv__consulate-info-item">
-              <span class="msv__consulate-info-label">Note</span>
-              <span class="msv__consulate-info-value">You must apply through one of the eight Spain-based consulates above.</span>
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/washington/es/Paginas/index.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
             </div>
           </div>
-          <p style="font-size: 0.9rem; color: var(--muted); margin-top: 1rem;">The US Embassy in Madrid (Calle Serrano 75) handles any issues that cannot be resolved at individual consulates. Contact through the Madrid consulate website.</p>
+        </div>
+        <div class="msv__consulate-card">
+          <h3>Consulate General of Spain — San Juan, Puerto Rico</h3>
+          <div class="msv__consulate-info">
+            <div class="msv__consulate-info-item">
+              <span class="msv__consulate-info-label">Covers</span>
+              <span class="msv__consulate-info-value">Puerto Rico (including Vieques and Culebra) and the US Virgin Islands</span>
+            </div>
+            <div class="msv__consulate-info-item">
+              <span class="msv__consulate-info-label">Official page</span>
+              <span class="msv__consulate-info-value"><a href="https://www.exteriores.gob.es/Consulados/sanjuandepuertorico/es/Consulado/Paginas/Demarcaci%c3%b3n.aspx" target="_blank" rel="noopener">exteriores.gob.es</a></span>
+            </div>
+          </div>
         </div>
       </div>
 
       <div class="msv__alert msv__alert--info">
         <span class="msv__alert-icon">ℹ️</span>
-        <p><strong>Important:</strong> Each consulate may have slightly different document requirements, processing timelines, and appointment availability. Always check your specific consulate's website before submitting documents. If your location is near a consulate with a shorter wait time, you may be able to apply there instead of the nearest one—ask the consulate directly.</p>
+        <p><strong>Check your consulate's own page.</strong> Each consulate publishes its own document list and appointment arrangements, and county lists for California are set out on the Los Angeles and San Francisco pages (Inyo County appears on both, so confirm with the consulate). Apply where you live; you cannot choose a consulate with a shorter wait.</p>
       </div>
+
+      <h3 style="margin-top: 2.5rem;">Once you are in Spain: separate offices</h3>
+      <p>After you arrive, your NLV matters are handled by Spanish authorities: the TIE card at the police, renewals at the Oficina de Extranjería. The US Embassy in Madrid and the US consular offices in Spain are US government offices for American citizens' services (passports, notarials, emergencies); they do not process Spanish visas or residence permits. See <a href="https://es.usembassy.gov/" target="_blank" rel="noopener">es.usembassy.gov</a>.</p>
 
     </div>
   </section>
@@ -1171,22 +1205,22 @@ html, body { max-width: 100%; overflow-x: clip; }
     <div class="msv__container--narrow">
       <div class="msv__section-hd">
         <h2>FBI Background Check for Americans</h2>
-        <p>Every US citizen applying for the NLV must obtain an FBI Identity History Summary, commonly called the FBI background check or FBI clearance. This is a Spain immigration requirement, not optional. Here's exactly how to get it, how long it takes, and the fastest paths forward.</p>
+        <p>Every US citizen applying for the NLV must obtain an FBI Identity History Summary, commonly called the FBI background check or FBI clearance. This is a Spain immigration requirement, not optional. Here's how to get it and how to plan around it.</p>
       </div>
 
       <h3 style="margin-bottom: 1rem;">How to Request Your FBI Identity History Summary</h3>
       <p style="margin-bottom: 1rem;">The FBI Identity History Summary is a document showing your fingerprints and any FBI record of criminal activity (or confirmation that you have no record). You request this directly from the FBI Identification Records Services.</p>
       <ul style="margin-bottom: 2rem;">
         <li><strong>Online request:</strong> Visit <a href="https://www.fbi.gov/services/records-management/foipa" target="_blank">fbi.gov/records</a>, create an account, and submit your request digitally. Provide fingerprints by ink card or electronic submission. This is the most direct route.</li>
-        <li><strong>By mail:</strong> Print the form from the FBI website (form not required; plain letter sufficient), include fingerprints on FBI Form FD-258 (ink fingerprint card), and send to: FBI Identity Records Services, Clarksburg, WV 26306. Processing time is longer (4–8 weeks).</li>
+        <li><strong>By mail:</strong> Print the form from the FBI website (form not required; plain letter sufficient), include fingerprints on FBI Form FD-258 (ink fingerprint card), and send to: FBI Identity Records Services, Clarksburg, WV 26306. Processing by mail takes longer.</li>
         <li><strong>By phone:</strong> Call the FBI Records request line at 304-625-5590 to ask questions or verify submission status. They cannot take applications by phone.</li>
       </ul>
 
-      <h3 style="margin-bottom: 1rem;">Standard Processing: 12–18 Weeks</h3>
-      <p style="margin-bottom: 2rem;">If you submit via the online system or by mail without using a channeler service, expect 12–18 weeks for processing. This is the free path, but the timeline is long. Many applicants miss their consulate appointment window while waiting for the FBI.</p>
+      <h3 style="margin-bottom: 1rem;">Standard Processing</h3>
+      <p style="margin-bottom: 2rem;">If you submit via the online system or by mail without using a channeler service, processing can take a long time; check the FBI's current guidance. Many applicants miss their consulate appointment window while waiting for the FBI.</p>
 
-      <h3 style="margin-bottom: 1rem;">Expedited Processing: 3–5 Days</h3>
-      <p style="margin-bottom: 1rem;">Use an <strong>approved FBI channeler service</strong—a private company authorized by the FBI to process background checks. Channelers offer dramatically faster turnaround (3–5 business days) by using a direct relationship with the FBI. Cost: typically $150–$200 (additional fee on top of the FBI free request).</p>
+      <h3 style="margin-bottom: 1rem;">Expedited Processing</h3>
+      <p style="margin-bottom: 1rem;">Use an <strong>approved FBI channeler service</strong—a private company authorized by the FBI to process background checks. Channelers can offer a quicker turnaround, for an additional fee.</p>
       <p style="margin-bottom: 2rem;"><strong>Recommended channelers:</strong></p>
       <ul style="margin-bottom: 2rem;">
         <li><a href="https://www.fieldprint.com/" target="_blank">FieldPrint</a> — Available at most CVS and Walgreens locations. Quick and convenient.</li>
@@ -1205,7 +1239,7 @@ html, body { max-width: 100%; overflow-x: clip; }
 
       <div class="msv__alert msv__alert--warn">
         <span class="msv__alert-icon">⚠️</span>
-        <p><strong>Pro tip for Americans:</strong> If you plan to apply for the NLV and think you might need more than 3–4 months before your consulate appointment, start the FBI process immediately. If you're on a tight timeline (appointment within 2–3 months), use a channeler service to get results in days. The consulate will not wait for a delayed FBI check—you'll miss your appointment window.</p>
+        <p><strong>Pro tip for Americans:</strong> Start the FBI process as soon as you decide to apply. If your appointment is close, an approved channeler service may be quicker. The consulate will not wait for a delayed FBI check—you'll miss your appointment window.</p>
       </div>
 
     </div>
@@ -1220,14 +1254,14 @@ html, body { max-width: 100%; overflow-x: clip; }
       </div>
 
       <h3 style="margin-bottom: 1rem;">Federal vs. State Apostille</h3>
-      <p style="margin-bottom: 2rem;"><strong>FBI Identity History Summary:</strong> Apostilled by the <strong>US State Department</strong> (federal level). Cost: ~$20. Processing: 3–5 weeks standard; 2–3 weeks expedited.</p>
-      <p style="margin-bottom: 2rem;"><strong>State-issued documents</strong> (birth certificates, marriage certificates, educational diplomas): Apostilled by the <strong>Secretary of State in that state</strong>. Cost varies by state ($15–$30). Processing varies by state (1–2 weeks typical).</p>
+      <p style="margin-bottom: 2rem;"><strong>FBI Identity History Summary:</strong> Apostilled by the <strong>US State Department</strong> (federal level). Check the State Department's current fee and processing times.</p>
+      <p style="margin-bottom: 2rem;"><strong>State-issued documents</strong> (birth certificates, marriage certificates, educational diplomas): Apostilled by the <strong>Secretary of State in that state</strong>. Fees and processing times vary by state.</p>
       <p style="margin-bottom: 2rem;"><strong>Example:</strong> If you're from California, your birth certificate apostille comes from the California Secretary of State. Your FBI check apostille comes from the US State Department.</p>
 
       <h3 style="margin-bottom: 1rem;">How to Get a US State Department Apostille (FBI Check)</h3>
       <ul style="margin-bottom: 2rem;">
-        <li><strong>By mail:</strong> Mail your FBI Identity History Summary to: US State Department, Office of Authentications, Room 125, 2201 C Street NW, Washington DC 20520. Include a check for $20 and a cover letter requesting apostille. Processing: 3–5 weeks.</li>
-        <li><strong>By expedited service:</strong> Pay $30 for 2–3 week processing, or use a local professional authentication service (search "apostille service Washington DC"). Cost: $50–$100.</li>
+        <li><strong>By mail:</strong> Mail your FBI Identity History Summary to: US State Department, Office of Authentications, Room 125, 2201 C Street NW, Washington DC 20520. Include the fee and a cover letter requesting apostille. Check the State Department's current fee and processing times.</li>
+        <li><strong>By expedited service:</strong> Faster options may be available, or use a local professional authentication service (search "apostille service Washington DC"). Cost: $50–$100.</li>
         <li><strong>In person:</strong> Visit the State Department office in Washington DC Monday–Friday, 8:30 AM–4:00 PM. You can get apostilles same-day. Location: 2201 C Street NW, Washington DC 20520.</li>
       </ul>
 
@@ -1273,7 +1307,7 @@ html, body { max-width: 100%; overflow-x: clip; }
 
       <h3 style="color: rgba(255,255,255,0.9); margin-bottom: 1rem;">How to Present US Financial Documents</h3>
       <ul style="margin-bottom: 2rem;">
-        <li><strong>Bank statements:</strong> Provide 12 months of recent statements from your US bank. Highlight deposits from Social Security, pension, investment account transfers, or other income sources.</li>
+        <li><strong>Bank statements:</strong> Provide the period your consulate asks for: Houston asks for the last 12 months, while Los Angeles, Washington, San Francisco and Boston ask for the last 3 months. Highlight deposits from Social Security, pension, investment account transfers, or other income sources.</li>
         <li><strong>Currency:</strong> The consulate accepts statements in USD. List the monthly average income in USD and note the EUR equivalent (using the current month's exchange rate from the consulate's listed rate, usually ~1 EUR = 1.10 USD).</li>
         <li><strong>Summary letter:</strong> Write a simple letter detailing your income sources, amounts, and frequency. Example: "I receive US Social Security of $2,400/month and investment income of $400/month, totaling $2,800/month USD (~€2,590)."</li>
         <li><strong>Translation:</strong> All English-language documents must be translated to Spanish by a sworn translator. The consulate often has a list of approved translators.</li>
@@ -1430,7 +1464,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <div class="msv__mistake-card">
           <div class="msv__mistake-card-num">1</div>
           <h3>Starting the FBI Check Too Late</h3>
-          <p>The FBI background check takes 12–18 weeks via the standard process. Many Americans don't realize this and miss their consulate appointment window. Solution: Start the FBI process 4–5 months before your intended consulate appointment, or use an expedited channeler service (3–5 days, costs $150–$200).</p>
+          <p>The standard FBI process can take a long time, and many Americans miss their consulate appointment window. Solution: start the FBI check as soon as you decide to apply, or use an approved channeler service (an additional fee applies).</p>
         </div>
 
         <div class="msv__mistake-card">
@@ -1460,7 +1494,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <div class="msv__mistake-card">
           <div class="msv__mistake-card-num">6</div>
           <h3>Underestimating Document Preparation Time</h3>
-          <p>Getting documents translated, apostilled, and certified takes time. Americans often begin applying 2–3 months before their consulate appointment and run out of time. Start 5–6 months in advance. This is especially critical if you have documents from multiple states.</p>
+          <p>Getting documents translated, apostilled, and certified takes time. Applicants who start late often run out of time. Start as soon as you know your plans, and work back from your consulate's appointment availability and its published document list. This is especially critical if you have documents from multiple states.</p>
         </div>
       </div>
 
@@ -1472,10 +1506,10 @@ html, body { max-width: 100%; overflow-x: clip; }
     <div class="msv__container--narrow">
       <div class="msv__section-hd">
         <h2>After Arrival in Spain: NIE, TIE, Bank Accounts & More</h2>
-        <p>You've been approved, received your visa, and arrived in Spain. What comes next? Here's the step-by-step process for the first 30 days—including getting your NIE, opening a bank account, and establishing residency.</p>
+        <p>You've been approved, received your visa, and arrived in Spain. What comes next? Here's the step-by-step process for your first weeks in Spain—including getting your NIE, opening a bank account, and establishing residency.</p>
       </div>
 
-      <h3 style="margin-bottom: 1rem;">Step 1: Get Your NIE (First 30 Days)</h3>
+      <h3 style="margin-bottom: 1rem;">Step 1: Get Your NIE (Soon After Arrival)</h3>
       <p style="margin-bottom: 1rem;">Your NIE (Número de Identidad de Extranjero) is your foreigner identification number—essential for everything in Spain. You get the NIE at the National Police (Policía Nacional) office in your city. Bring:</p>
       <ul style="margin-bottom: 2rem;">
         <li>Your passport</li>
@@ -1484,13 +1518,13 @@ html, body { max-width: 100%; overflow-x: clip; }
         <li>A completed application form (available at the police office)</li>
       </ul>
 
-      <p style="margin-bottom: 2rem;">Processing takes 1–2 weeks. You'll receive a paper NIE document and a temporary certificate. Keep both safe—you'll need the NIE number for everything: bank accounts, healthcare, taxes, etc.</p>
+      <p style="margin-bottom: 2rem;">Timing varies by office. You'll receive a paper NIE document and a temporary certificate. Keep both safe—you'll need the NIE number for everything: bank accounts, healthcare, taxes, etc.</p>
 
-      <h3 style="margin-bottom: 1rem;">Step 2: Get Your TIE Card (Optional but Recommended)</h3>
-      <p style="margin-bottom: 1rem;">The TIE (Tarjeta de Identidad de Extranjero) is a physical ID card that proves your legal residency. While not strictly required if you have your NIE, most Americans get one because it's easier to carry than a passport. You can apply for your TIE at the same National Police office after getting your NIE. Cost: €10–$20. Processing: 1–3 weeks.</p>
+      <h3 style="margin-bottom: 1rem;">Step 2: Apply for Your TIE Card (Required, Within One Month)</h3>
+      <p style="margin-bottom: 1rem;">The TIE (Tarjeta de Identidad de Extranjero) is the physical residence card that proves your legal residency. It is required: apply in person within one month of entering Spain on your visa, with the National Police (at a police station or Oficina de Extranjeros, depending on the province). Book a cita previa at icp.administracionelectronica.gob.es and bring the EX-17 form, your passport and visa, one recent colour photo and proof of the fee (tasa Modelo 790, código 012). You collect the card in person once it has been issued; timing varies by office.</p>
 
-      <h3 style="margin-bottom: 1rem;">Step 3: Register at the Padrón (First 30 Days)</h3>
-      <p style="margin-bottom: 1rem;">The padrón is the municipal registration of residents. You must register within 30 days of arrival at your local town hall (Ayuntamiento). Bring:</p>
+      <h3 style="margin-bottom: 1rem;">Step 3: Register at the Padrón (Soon After You Move In)</h3>
+      <p style="margin-bottom: 1rem;">The padrón is the municipal registration of residents. You must register at the town hall (Ayuntamiento) of the municipality where you live (Ley 7/1985, art. 15). The law sets no deadline in days, but register soon after you move in. Bring:</p>
       <ul style="margin-bottom: 2rem;">
         <li>Your passport</li>
         <li>Your NIE document</li>
@@ -1540,7 +1574,7 @@ html, body { max-width: 100%; overflow-x: clip; }
       <div style="background:#fff;border:2px solid var(--border);border-radius:12px;padding:1.75rem 2rem;">
         <p style="font-weight:700;color:var(--navy);margin:0 0 0.5rem;font-size:0.95rem;">Health insurance for your visa</p>
         <p style="color:var(--muted);font-size:0.9rem;margin:0;line-height:1.75;">
-        Visa-compliant private health insurance is arranged by our insurance partner for English-speaking foreigners in Spain.<br>
+        Visa-compliant private health insurance is arranged by our insurance partner for people moving to Spain.<br>
         <a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishvisa&amp;utm_medium=referral&amp;utm_campaign=visa_health_insurance" target="_blank" rel="noopener" style="color:#be0011;font-weight:700;">Get My Health Insurance Quote →</a> &nbsp;·&nbsp; <a href="/contact-us" style="color:#0c1930;font-weight:700;">Need help with your visa application?</a>
       </p>
       </div>
@@ -1566,12 +1600,12 @@ html, body { max-width: 100%; overflow-x: clip; }
 <h2>Non-Lucrative Visa costs and document checklist for Americans</h2>
 <p>What you pay, who you pay it to, and the documents the Spanish consulate that covers your state will expect. Final requirements are set by each consulate, so we check your list against yours before you file.</p>
 <h3>What it costs</h3>
-<table class="msvg__table"><tbody><tr><th scope="row">Our NLV application service</th><td>€1,499 for one adult — €400 to get started, €400 before submission and €699 only when your visa is approved</td></tr><tr><th scope="row">Official translations</th><td>Included up to €80 per person</td></tr><tr><th scope="row">Consular visa fee</th><td>Paid to the consulate; the amount depends on the consulate and your nationality. We confirm it before you apply</td></tr><tr><th scope="row">Criminal record check and apostille</th><td>Paid to the issuing authority (FBI check and US apostille)</td></tr><tr><th scope="row">Private health insurance</th><td>Required for every applicant — priced on a personalised quote</td></tr></tbody></table>
+<div class="msv-table-scroll" style="overflow-x:auto;max-width:100%"><table class="msvg__table"><tbody><tr><th scope="row">Our NLV application service</th><td>€1,499 for one adult — €400 to get started, €600 before your application is submitted or your documents are sent, and €499 only when your visa is approved</td></tr><tr><th scope="row">Official translations</th><td>Included up to €80 per adult</td></tr><tr><th scope="row">Consular visa fee</th><td>Paid to the consulate; the amount depends on the consulate and your nationality. We confirm it before you apply</td></tr><tr><th scope="row">Criminal record check and apostille</th><td>Paid to the issuing authority (FBI check and US apostille)</td></tr><tr><th scope="row">Private health insurance</th><td>Required for every applicant — priced on a personalised quote</td></tr></tbody></table></div>
 
 <h3>Document checklist</h3>
-<ul class="msvg__check"><li>Completed national visa application form and a recent passport photo</li><li>Valid passport, with copies of the pages your consulate asks for</li><li>Proof that you live in your consulate’s area, such as a US driver’s licence or state ID</li><li>Proof of income or savings: at least €28,800 a year (€2,400 a month) for the main applicant, plus €7,200 a year (€600 a month) for each family member — bank, pension or investment statements</li><li>Private health insurance from an insurer authorised in Spain, with full cover and no co-payments — we can arrange a quote</li><li>FBI Identity History Summary (fingerprint-based), apostilled by the US Department of State</li><li>Medical certificate confirming you have no illness that poses a serious public-health risk under the International Health Regulations (2005)</li><li>Residence authorisation fee form (Modelo 790, código 052)</li><li>Sworn Spanish translations of any document not in Spanish (included up to €80 per person)</li></ul>
+<ul class="msvg__check"><li>Completed national visa application form and a recent passport photo</li><li>Valid passport, with copies of the pages your consulate asks for</li><li>Proof that you live in your consulate’s area, such as a US driver’s licence or state ID</li><li>Proof of income or savings: at least €28,800 a year (€2,400 a month) for the main applicant, plus €7,200 a year (€600 a month) for each family member — bank, pension or investment statements</li><li>Private health insurance from an insurer authorised in Spain, with full cover and no co-payments — we can arrange a quote</li><li>FBI Identity History Summary (fingerprint-based), apostilled by the US Department of State</li><li>Medical certificate confirming you have no illness that poses a serious public-health risk under the International Health Regulations (2005)</li><li>Residence authorisation fee form (Modelo 790, código 052)</li><li>Sworn Spanish translations of any document not in Spanish (included up to €80 per adult)</li></ul>
 <div class="msvg__btns" style="margin:1rem 0 .4rem">
-<a href="https://dashboard.platinumlegalspain.com/nlv" class="msvg__btn msvg__btn--red">Start my NLV application</a>
+<a href="https://dashboard.myspanishvisa.com/nlv" class="msvg__btn msvg__btn--red">Start my NLV application</a>
 <a href="https://spanish-healthinsurance.com/get-a-quote/?utm_source=myspanishvisa&amp;utm_medium=referral&amp;utm_campaign=visa_health_insurance&amp;utm_content=nlv-americans" class="msvg__btn msvg__btn--navy">Get My Health Insurance Quote</a>
 </div>
 <p class="msvg__small">Health insurance quotes come from our insurance partner.</p>
@@ -1595,7 +1629,7 @@ html, body { max-width: 100%; overflow-x: clip; }
         <details>
           <summary>How long does the FBI background check take for the NLV?</summary>
           <div class="msv__faq-answer">
-            <p>Standard FBI Identity History Summary processing takes 12–18 weeks. However, you can use an approved FBI channeler service to get results in 3–5 business days for an additional fee of $150–$200. Most Americans applying for the NLV use the expedited option because the 12–18 week timeline is too long to meet consulate appointment windows. Popular channelers include FieldPrint and Identogo.</p>
+            <p>FBI processing times vary, so check the FBI's current guidance and start early. Approved FBI channeler services can be quicker, for an additional fee. Plan the check so it is ready, and still within your consulate's validity window, by your appointment. Popular channelers include FieldPrint and Identogo.</p>
           </div>
         </details>
 
@@ -1614,9 +1648,9 @@ html, body { max-width: 100%; overflow-x: clip; }
         </details>
 
         <details>
-          <summary>Which US consulates process NLV applications?</summary>
+          <summary>Which consulate processes my NLV application?</summary>
           <div class="msv__faq-answer">
-            <p>Eight US consulates in Spain process NLV applications: Madrid, Barcelona, Valencia, Seville, Bilbao, Palma de Mallorca, Alicante, and the main Embassy in Madrid (for escalations). Which consulate you use depends on where you'll live in Spain. Madrid is the busiest (2–4 month wait for appointments), while smaller consulates like Bilbao and Palma often have faster availability (1–3 weeks). Most processing takes 2–3 months from appointment to decision, though Madrid may take 4+ months due to volume.</p>
+            <p>You apply at the Spanish consulate (or its visa centre) that serves the US state where you legally live, not at a US consulate in Spain. Appointment availability varies by consulate and visa centre, so book as early as you can. The law sets a one-month maximum for the decision on the residence authorisation, and the consulate then has up to a month to issue the visa. Actual timing depends on the consulate; we tell you what to expect when we file.</p>
           </div>
         </details>
 
@@ -1628,16 +1662,16 @@ html, body { max-width: 100%; overflow-x: clip; }
         </details>
 
         <details>
-          <summary>What income do I need in USD to qualify for the NLV in 2026?</summary>
+          <summary>What income do I need in USD to qualify for the NLV?</summary>
           <div class="msv__faq-answer">
-            <p>For 2026, you need €2,400 a month for a single applicant (400% of IPREM, set in euros), about $2,600 at $1.08 per euro. For couples, €3,000 a month (about $3,250). For each further family member, add €600 a month (about $650). This income can come from Social Security, pensions, 401(k) withdrawals, IRA withdrawals, investment income, rental income, or any combination. The exact USD equivalent changes annually with IPREM adjustments and exchange rates, so check with your specific consulate for current rates.</p>
+            <p>You need €2,400 a month for a single applicant (400% of the currently applicable IPREM, set in euros). For couples, €3,000 a month. For each further family member, add €600 a month. Savings can be used instead of, or alongside, income. Convert at the current exchange rate and leave a margin. This income can come from Social Security, pensions, 401(k) withdrawals, IRA withdrawals, investment income, rental income, or any combination. The exact USD equivalent changes annually with IPREM adjustments and exchange rates, so check with your specific consulate for current rates.</p>
           </div>
         </details>
 
         <details>
           <summary>Do I need an apostille for my FBI background check?</summary>
           <div class="msv__faq-answer">
-            <p>Yes, your FBI Identity History Summary must be apostilled by the US State Department. The apostille authenticates the document for legal use in Spain (a signatory to the Hague Apostille Convention). Cost: approximately $20. Processing: 3–5 weeks standard, or faster through expedited services. You can get it done in person at the US State Department in Washington DC (1 day), by mail (3–5 weeks), or through a local authentication service ($50–$100 additional cost).</p>
+            <p>Yes, your FBI Identity History Summary must be apostilled by the US State Department. The apostille authenticates the document for legal use in Spain (a signatory to the Hague Apostille Convention). You can apply by mail or through an authentication service (for an additional fee); check the State Department's current options, fees and processing times.</p>
           </div>
         </details>
       </div>
@@ -1723,7 +1757,7 @@ html, body { max-width: 100%; overflow-x: clip; }
             <a href="/book-consultation" class="msv__related-card">
               <span class="msv__related-icon">✅</span>
               <span class="msv__related-title">Eligibility Quiz</span>
-              <span class="msv__related-desc">5-minute free assessment to confirm NLV is right for you</span>
+              <span class="msv__related-desc">Free assessment to confirm NLV is right for you</span>
             </a>
             <a href="/retire-to-spain-from-usa" class="msv__related-card">
               <span class="msv__related-icon">🗽</span>
@@ -1748,10 +1782,10 @@ html, body { max-width: 100%; overflow-x: clip; }
   <div class="msv-footer__top">
     <div class="msv-footer__brand">
       <a href="/" class="msv-footer__logo" aria-label="My Spanish Visa"><img src="/assets/images/msv-logo-white.png" alt="My Spanish Visa" height="72" style="display:block;"></a>
-      <p class="msv-footer__tagline">Specialist Spain visa &amp; residency guidance for English-speaking foreigners. A service of Platinum Legal Spain.</p>
+      <p class="msv-footer__tagline">Specialist visa and residence services in Spain. Visa services provided by Retail Consulting UK Ltd.</p>
       <div class="msv-footer__trust">
-        <span class="msv-footer__trust-item">All English. No barriers.</span>
-        <span class="msv-footer__trust-item">Solicitors &amp; immigration specialists</span>
+        <span class="msv-footer__trust-item">Visa and residence specialists</span>
+        <span class="msv-footer__trust-item">Immigration specialists</span>
         <span class="msv-footer__trust-item">100% online process</span>
       </div>
     </div>
@@ -1761,11 +1795,17 @@ html, body { max-width: 100%; overflow-x: clip; }
         <li><a href="/non-lucrative-visa-spain">Non-Lucrative Visa</a></li>
         <li><a href="/digital-nomad-visa-spain">Digital Nomad Visa</a></li>
         <li><a href="/student-visa-spain">Student Visa</a></li>
-        <li><a href="/spain-visa-renewal">Visa Renewals</a></li>
+        <li><a href="/nlv-renewal">Non-Lucrative Residence Renewal</a></li>
+        <li><a href="/dnv-renewal">Digital Nomad Residence Renewal</a></li>
+        <li><a href="/student-visa-spain-extension">Student Visa Extension</a></li>
+        <li><a href="/spain-visa-renewal">All Visa Renewals</a></li>
+        <li><a href="/highly-qualified-professional-visa-spain">Highly Qualified Professional (PAC &amp; EU Blue Card)</a></li>
+        <li><a href="/long-term-residence-spain">Long-Term Residence (national &amp; EU)</a></li>
+        <li><a href="/citizenship-by-residence">Citizenship by Residence</a></li>
         <li><a href="/best-visa-move-to-spain">Compare All Visas</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/nlv">Apply: NLV</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/dnv">Apply: DNV</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/student-visa">Apply: Student Visa</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/nlv">Apply: NLV</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/dnv">Apply: DNV</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/student-visa">Apply: Student Visa</a></li>
       </ul>
     </div>
     <div>
@@ -1795,20 +1835,61 @@ html, body { max-width: 100%; overflow-x: clip; }
       <div class="msv-footer__col-title">Company</div>
       <ul class="msv-footer__links">
         <li><a href="/about-us">About Us</a></li>
-        <li><a href="/contact-us">Contact</a></li>
+        <li><a href="/contact-us">Contact</a></li><li class="msv-footer__legal"><a href="/terms">Terms &amp; Conditions</a></li><li class="msv-footer__legal"><a href="/privacy-policy">Privacy Policy</a></li>
         <li><a href="https://www.platinumlegalspain.com" rel="noopener">Platinum Legal Spain</a></li>
-        <li><a href="https://dashboard.platinumlegalspain.com/login-dashboard">Client Login</a></li>
+        <li><a href="https://dashboard.myspanishvisa.com/dashboard">Client Login</a></li>
       </ul>
     </div>
   </div>
   <div class="msv-footer__bottom">
     <div class="msv-footer__bottom-inner">
-      <p class="msv-footer__disclaimer"><strong style="color:rgba(255,255,255,0.5);">Disclaimer:</strong> My Spanish Visa provides visa processing support and is not a law firm. Content on this site is for informational purposes only and does not constitute legal advice. Immigration rules change frequently — always verify requirements with official sources or a qualified specialist. My Spanish Visa is a trading name of Platinum Legal Spain.</p>
+      <p class="msv-footer__disclaimer"><strong style="color:rgba(255,255,255,0.5);">Disclaimer:</strong> My Spanish Visa provides visa processing support and is not a law firm. Content on this site is for informational purposes only and does not constitute legal advice. Immigration rules change frequently — always verify requirements with official sources or a qualified specialist.</p>
       <span class="msv-footer__copyright">© 2026 My Spanish Visa. All rights reserved.</span>
     </div>
   </div>
 </footer>
 
 
+<script id="msv-lang-js">
+(function(){
+  function init(root){
+    var btn=root.querySelector('.msv-lang__btn'), menu=root.querySelector('.msv-lang__menu');
+    if(!btn||!menu)return;
+    function items(){return Array.prototype.slice.call(menu.querySelectorAll('a'));}
+    function open(focusFirst){menu.hidden=false;btn.setAttribute('aria-expanded','true');if(focusFirst){var c=menu.querySelector('[aria-current]')||items()[0];if(c)c.focus();}}
+    function close(refocus){menu.hidden=true;btn.setAttribute('aria-expanded','false');if(refocus)btn.focus();}
+    btn.addEventListener('click',function(e){e.stopPropagation();if(menu.hidden)open(e.detail===0);else close(false);});
+    btn.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='Enter'||e.key===' '){if(menu.hidden){e.preventDefault();open(true);}}});
+    menu.addEventListener('keydown',function(e){var l=items(),i=l.indexOf(document.activeElement);
+      if(e.key==='Escape'){e.preventDefault();close(true);}
+      else if(e.key==='ArrowDown'){e.preventDefault();l[(i+1)%l.length].focus();}
+      else if(e.key==='ArrowUp'){e.preventDefault();l[(i-1+l.length)%l.length].focus();}
+      else if(e.key==='Home'){e.preventDefault();l[0].focus();}
+      else if(e.key==='End'){e.preventDefault();l[l.length-1].focus();}
+      else if(e.key==='Tab'){close(false);}});
+    document.addEventListener('click',function(e){if(!root.contains(e.target))close(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden)close(true);});
+  }
+  var r=document.querySelectorAll('[data-msv-lang] .msv-lang');for(var i=0;i<r.length;i++)init(r[i]);
+})();
+</script>
+<script id="msv-header-v2-js">
+(function(){
+  var hd=document.querySelector('.msv-nav--v2'); if(!hd)return;
+  var lang=hd.querySelector('.msv-lang'), lbtn=lang&&lang.querySelector('.msv-lang__btn'), lmenu=lang&&lang.querySelector('.msv-lang__menu');
+  var items=Array.prototype.slice.call(hd.querySelectorAll('.msv-nav__links>li'));
+  function closeNav(except){items.forEach(function(li){if(li!==except){li.classList.remove('is-open');var b=li.querySelector(':scope>button');if(b)b.setAttribute('aria-expanded','false');}});}
+  function closeLang(){if(lmenu&&!lmenu.hidden){lmenu.hidden=true;lbtn.setAttribute('aria-expanded','false');}hd.classList.remove('msv-lang-open');}
+  if(lbtn){lbtn.addEventListener('click',function(){setTimeout(function(){var open=!lmenu.hidden;hd.classList.toggle('msv-lang-open',open);if(open){closeNav(null);if(document.activeElement&&hd.querySelector('.msv-nav__links').contains(document.activeElement))document.activeElement.blur();}},0);});}
+  items.forEach(function(li){
+    var b=li.querySelector(':scope>button');
+    li.addEventListener('mouseenter',closeLang); li.addEventListener('focusin',closeLang);
+    if(b){b.addEventListener('click',function(e){e.preventDefault();var open=!li.classList.contains('is-open');closeNav(li);li.classList.toggle('is-open',open);b.setAttribute('aria-expanded',open?'true':'false');closeLang();});}
+  });
+  document.addEventListener('click',function(e){if(!hd.contains(e.target))closeNav(null);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeNav(null);});
+  var burger=hd.querySelector('.msv-nav__burger'); if(burger)burger.addEventListener('click',closeLang);
+})();
+</script>
 </body>
 </html>
