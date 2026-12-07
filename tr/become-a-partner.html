@@ -505,17 +505,21 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div class="msv__form-col">
           <span class="msv__form-col-label">İş ortaklığı başvurusu</span>
           <h3>Programa katılmak için başvurun</h3>
-                    <p>Bu bilgileri bize e-posta ile gönderin:</p>
-          <ul class="msvp-next">
-            <li>Ad soyad</li>
-            <li>İşletme, web sitesi veya sosyal medya profili</li>
-            <li>Ülke</li>
-            <li>İş ortağı kategorisi</li>
-            <li>Kitleniz veya müşterileriniz</li>
-            <li>Aylık tahmini yönlendirme sayısı <span class="msvp-opt">(isteğe bağlı)</span></li>
-          </ul>
-          <p class="msvp-hint" style="margin:0 0 1rem">Bu bilgileri başvurunuzu incelemek ve iş ortaklığı programı hakkında sizinle iletişime geçmek için kullanırız. <a href="/tr/privacy-policy">Gizlilik politikamıza</a> bakın.</p>
-          <p><a class="msv__btn msv__btn--primary" href="mailto:neil@myspanishvisa.com" dir="ltr">&#9993; neil@myspanishvisa.com</a></p>
+          <form class="msvp-form" id="msvp-apply" novalidate>
+            <div class="msvp-field"><label for="msvp-name">Ad soyad</label><input id="msvp-name" type="text" autocomplete="name" maxlength="120" required aria-describedby="msvp-name-err"><p class="msvp-err" id="msvp-name-err" data-err="name" hidden>Lütfen adınızı ve soyadınızı girin.</p></div>
+            <div class="msvp-field"><label for="msvp-email">E-posta adresi</label><input id="msvp-email" type="email" autocomplete="email" maxlength="160" required dir="ltr" aria-describedby="msvp-email-err"><p class="msvp-err" id="msvp-email-err" data-err="email" hidden>Lütfen geçerli bir e-posta adresi girin.</p></div>
+            <div class="msvp-field"><label for="msvp-biz">İşletme adı <span class="msvp-opt">(isteğe bağlı)</span></label><input id="msvp-biz" type="text" autocomplete="organization" maxlength="160"></div>
+            <div class="msvp-field"><label for="msvp-web">Web sitesi veya sosyal medya profili <span class="msvp-opt">(isteğe bağlı)</span></label><input id="msvp-web" type="text" inputmode="url" maxlength="300" dir="ltr"></div>
+            <div class="msvp-field"><label for="msvp-country">Ülke</label><input id="msvp-country" type="text" autocomplete="country-name" maxlength="80" required aria-describedby="msvp-country-err"><p class="msvp-err" id="msvp-country-err" data-err="country" hidden>Lütfen ülkenizi girin.</p></div>
+            <div class="msvp-field"><label for="msvp-cat">İş ortağı kategorisi</label><select id="msvp-cat" required aria-describedby="msvp-cat-err"><option value="">Bir kategori seçin</option><option value="c1">Influencer veya içerik üreticisi</option><option value="c2">Topluluk organizatörü</option><option value="c3">Emlak danışmanı</option><option value="c4">Sigorta acentesi veya şirketi</option><option value="c5">Taşınma veya nakliyat şirketi</option><option value="c6">Vergi danışmanı</option><option value="c7">Diğer işletme</option></select><p class="msvp-err" id="msvp-cat-err" data-err="cat" hidden>Lütfen bir iş ortağı kategorisi seçin.</p></div>
+            <div class="msvp-field"><label for="msvp-aud">Bize kitlenizden veya müşterilerinizden bahsedin</label><textarea id="msvp-aud" maxlength="3000" required aria-describedby="msvp-aud-err"></textarea><p class="msvp-err" id="msvp-aud-err" data-err="aud" hidden>Lütfen bize kitlenizden veya müşterilerinizden bahsedin.</p></div>
+            <div class="msvp-field"><label for="msvp-vol">Aylık tahmini yönlendirme sayısı <span class="msvp-opt">(isteğe bağlı)</span></label><select id="msvp-vol"><option value="">Bir tahmin seçin</option><option value="v1">Henüz emin değilim</option><option value="v2">Ayda 1–2</option><option value="v3">Ayda 3–5</option><option value="v4">Ayda 6–10</option><option value="v5">Ayda 10’dan fazla</option></select></div>
+            <div class="msvp-hp" aria-hidden="true"><label for="msvp-hp">Bu alanı boş bırakın</label><input id="msvp-hp" type="text" tabindex="-1" autocomplete="off"></div>
+            <p class="msvp-hint" style="margin:0 0 1rem">Bu bilgileri başvurunuzu incelemek ve iş ortaklığı programı hakkında sizinle iletişime geçmek için kullanırız. <a href="/tr/privacy-policy">Gizlilik politikamıza</a> bakın.</p>
+            <button type="submit" id="msvp-send">İş ortaklığı başvurusunu gönder</button>
+            <div class="msvp-status" id="msvp-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+            <div hidden id="msvp-amsgs"><span data-msg="sending">Başvurunuz gönderiliyor…</span><span data-msg="ok">Teşekkürler. İş ortaklığı başvurunuz gönderildi. Her başvuruyu inceliyoruz ve belirttiğiniz e-posta adresine yanıt vereceğiz.</span><span data-msg="fail">Üzgünüz, başvurunuz gönderilemedi. Bilgileriniz formda duruyor. Lütfen birkaç dakika sonra tekrar deneyin.</span><span data-msg="check">Lütfen işaretli alanları kontrol edin.</span></div>
+          </form>
         </div>
 
         <div class="msv__trust-col">
@@ -564,6 +568,35 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
 </footer>
 
 
+<script>/* partner application: posts to /partner-apply.php (same site); the recipient is configured on the server only */
+(function(){
+var f=document.getElementById('msvp-apply');if(!f)return;
+var CAT=["Influencer or content creator", "Community organiser", "Estate agent", "Insurance agent or company", "Relocation or moving company", "Tax adviser", "Other business"],VOL=["Not sure yet", "1\u20132 a month", "3\u20135 a month", "6\u201310 a month", "More than 10 a month"];
+var T0=Date.now(),busy=false,st=document.getElementById('msvp-status'),btn=document.getElementById('msvp-send');
+var M={};var mm=document.querySelectorAll('#msvp-amsgs [data-msg]');for(var i=0;i<mm.length;i++)M[mm[i].getAttribute('data-msg')]=mm[i].textContent;
+function v(id){return (document.getElementById(id).value||'').trim();}
+function show(kind,msg){st.className='msvp-status msvp-status--'+kind;st.textContent=msg;st.removeAttribute('hidden');}
+function mark(id,key,bad){var el=document.getElementById(id),er=document.querySelector('[data-err="'+key+'"]');
+  if(bad){el.setAttribute('aria-invalid','true');er.removeAttribute('hidden');}else{el.removeAttribute('aria-invalid');er.setAttribute('hidden','');}return bad;}
+function check(){var bad=[];
+  if(mark('msvp-name','name',v('msvp-name').length<2))bad.push('msvp-name');
+  if(mark('msvp-email','email',!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('msvp-email'))))bad.push('msvp-email');
+  if(mark('msvp-country','country',v('msvp-country').length<2))bad.push('msvp-country');
+  if(mark('msvp-cat','cat',!v('msvp-cat')))bad.push('msvp-cat');
+  if(mark('msvp-aud','aud',v('msvp-aud').length<5))bad.push('msvp-aud');
+  return bad;}
+f.addEventListener('submit',function(e){e.preventDefault();if(busy)return;
+  var bad=check();if(bad.length){show('err',M.check);document.getElementById(bad[0]).focus();return;}
+  var cat=CAT[parseInt(v('msvp-cat').slice(1),10)-1]||'',vol=v('msvp-vol')?VOL[parseInt(v('msvp-vol').slice(1),10)-1]:'';
+  var data={name:v('msvp-name'),email:v('msvp-email'),business:v('msvp-biz'),website:v('msvp-web'),country:v('msvp-country'),category:cat,volume:vol,
+    audience:v('msvp-aud'),lang:document.documentElement.getAttribute('lang')||'en',page:location.pathname,hp:v('msvp-hp'),elapsed:Date.now()-T0};
+  busy=true;btn.disabled=true;show('info',M.sending);
+  fetch('/partner-apply.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),credentials:'same-origin'})
+  .then(function(r){return r.json().then(function(j){if(!r.ok||!j||!j.ok)throw new Error(r.status);return j;});})
+  .then(function(){f.reset();T0=Date.now();show('ok',M.ok);st.focus();})
+  .catch(function(){show('err',M.fail);st.focus();})
+  .then(function(){busy=false;btn.disabled=false;});
+});})();</script>
 <script id="msv-lang-js">
 (function(){
   function init(root){

@@ -505,17 +505,21 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div class="msv__form-col">
           <span class="msv__form-col-label">Candidatura de parceiro</span>
           <h3>Candidate-se ao programa</h3>
-                    <p>Envie-nos estas informações por e-mail:</p>
-          <ul class="msvp-next">
-            <li>Nome completo</li>
-            <li>Empresa, site ou perfil em rede social</li>
-            <li>País</li>
-            <li>Categoria de parceiro</li>
-            <li>Seu público ou seus clientes</li>
-            <li>Indicações estimadas por mês <span class="msvp-opt">(opcional)</span></li>
-          </ul>
-          <p class="msvp-hint" style="margin:0 0 1rem">Usamos esses dados para analisar sua candidatura e entrar em contato com você sobre o programa de parceiros. Veja nossa <a href="/pt-br/privacy-policy">política de privacidade</a>.</p>
-          <p><a class="msv__btn msv__btn--primary" href="mailto:neil@myspanishvisa.com" dir="ltr">&#9993; neil@myspanishvisa.com</a></p>
+          <form class="msvp-form" id="msvp-apply" novalidate>
+            <div class="msvp-field"><label for="msvp-name">Nome completo</label><input id="msvp-name" type="text" autocomplete="name" maxlength="120" required aria-describedby="msvp-name-err"><p class="msvp-err" id="msvp-name-err" data-err="name" hidden>Informe seu nome completo.</p></div>
+            <div class="msvp-field"><label for="msvp-email">E-mail</label><input id="msvp-email" type="email" autocomplete="email" maxlength="160" required dir="ltr" aria-describedby="msvp-email-err"><p class="msvp-err" id="msvp-email-err" data-err="email" hidden>Informe um e-mail válido.</p></div>
+            <div class="msvp-field"><label for="msvp-biz">Nome da empresa <span class="msvp-opt">(opcional)</span></label><input id="msvp-biz" type="text" autocomplete="organization" maxlength="160"></div>
+            <div class="msvp-field"><label for="msvp-web">Site ou perfil em rede social <span class="msvp-opt">(opcional)</span></label><input id="msvp-web" type="text" inputmode="url" maxlength="300" dir="ltr"></div>
+            <div class="msvp-field"><label for="msvp-country">País</label><input id="msvp-country" type="text" autocomplete="country-name" maxlength="80" required aria-describedby="msvp-country-err"><p class="msvp-err" id="msvp-country-err" data-err="country" hidden>Informe seu país.</p></div>
+            <div class="msvp-field"><label for="msvp-cat">Categoria de parceiro</label><select id="msvp-cat" required aria-describedby="msvp-cat-err"><option value="">Escolha uma categoria</option><option value="c1">Influenciador ou criador de conteúdo</option><option value="c2">Organizador de comunidade</option><option value="c3">Corretor de imóveis</option><option value="c4">Corretor ou empresa de seguros</option><option value="c5">Empresa de relocation ou de mudanças</option><option value="c6">Consultor tributário</option><option value="c7">Outra empresa</option></select><p class="msvp-err" id="msvp-cat-err" data-err="cat" hidden>Escolha uma categoria de parceiro.</p></div>
+            <div class="msvp-field"><label for="msvp-aud">Fale sobre seu público ou seus clientes</label><textarea id="msvp-aud" maxlength="3000" required aria-describedby="msvp-aud-err"></textarea><p class="msvp-err" id="msvp-aud-err" data-err="aud" hidden>Fale sobre seu público ou seus clientes.</p></div>
+            <div class="msvp-field"><label for="msvp-vol">Indicações estimadas por mês <span class="msvp-opt">(opcional)</span></label><select id="msvp-vol"><option value="">Escolha uma estimativa</option><option value="v1">Ainda não sei</option><option value="v2">1–2 por mês</option><option value="v3">3–5 por mês</option><option value="v4">6–10 por mês</option><option value="v5">Mais de 10 por mês</option></select></div>
+            <div class="msvp-hp" aria-hidden="true"><label for="msvp-hp">Deixe este campo em branco</label><input id="msvp-hp" type="text" tabindex="-1" autocomplete="off"></div>
+            <p class="msvp-hint" style="margin:0 0 1rem">Usamos esses dados para analisar sua candidatura e entrar em contato com você sobre o programa de parceiros. Veja nossa <a href="/pt-br/privacy-policy">política de privacidade</a>.</p>
+            <button type="submit" id="msvp-send">Enviar candidatura de parceiro</button>
+            <div class="msvp-status" id="msvp-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+            <div hidden id="msvp-amsgs"><span data-msg="sending">Enviando sua candidatura…</span><span data-msg="ok">Obrigado. Sua candidatura de parceiro foi enviada. Analisamos todas as candidaturas e responderemos no e-mail que você informou.</span><span data-msg="fail">Desculpe, não foi possível enviar sua candidatura. Seus dados continuam no formulário. Tente novamente em alguns minutos.</span><span data-msg="check">Verifique os campos destacados.</span></div>
+          </form>
         </div>
 
         <div class="msv__trust-col">
@@ -564,6 +568,35 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
 </footer>
 
 
+<script>/* partner application: posts to /partner-apply.php (same site); the recipient is configured on the server only */
+(function(){
+var f=document.getElementById('msvp-apply');if(!f)return;
+var CAT=["Influencer or content creator", "Community organiser", "Estate agent", "Insurance agent or company", "Relocation or moving company", "Tax adviser", "Other business"],VOL=["Not sure yet", "1\u20132 a month", "3\u20135 a month", "6\u201310 a month", "More than 10 a month"];
+var T0=Date.now(),busy=false,st=document.getElementById('msvp-status'),btn=document.getElementById('msvp-send');
+var M={};var mm=document.querySelectorAll('#msvp-amsgs [data-msg]');for(var i=0;i<mm.length;i++)M[mm[i].getAttribute('data-msg')]=mm[i].textContent;
+function v(id){return (document.getElementById(id).value||'').trim();}
+function show(kind,msg){st.className='msvp-status msvp-status--'+kind;st.textContent=msg;st.removeAttribute('hidden');}
+function mark(id,key,bad){var el=document.getElementById(id),er=document.querySelector('[data-err="'+key+'"]');
+  if(bad){el.setAttribute('aria-invalid','true');er.removeAttribute('hidden');}else{el.removeAttribute('aria-invalid');er.setAttribute('hidden','');}return bad;}
+function check(){var bad=[];
+  if(mark('msvp-name','name',v('msvp-name').length<2))bad.push('msvp-name');
+  if(mark('msvp-email','email',!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('msvp-email'))))bad.push('msvp-email');
+  if(mark('msvp-country','country',v('msvp-country').length<2))bad.push('msvp-country');
+  if(mark('msvp-cat','cat',!v('msvp-cat')))bad.push('msvp-cat');
+  if(mark('msvp-aud','aud',v('msvp-aud').length<5))bad.push('msvp-aud');
+  return bad;}
+f.addEventListener('submit',function(e){e.preventDefault();if(busy)return;
+  var bad=check();if(bad.length){show('err',M.check);document.getElementById(bad[0]).focus();return;}
+  var cat=CAT[parseInt(v('msvp-cat').slice(1),10)-1]||'',vol=v('msvp-vol')?VOL[parseInt(v('msvp-vol').slice(1),10)-1]:'';
+  var data={name:v('msvp-name'),email:v('msvp-email'),business:v('msvp-biz'),website:v('msvp-web'),country:v('msvp-country'),category:cat,volume:vol,
+    audience:v('msvp-aud'),lang:document.documentElement.getAttribute('lang')||'en',page:location.pathname,hp:v('msvp-hp'),elapsed:Date.now()-T0};
+  busy=true;btn.disabled=true;show('info',M.sending);
+  fetch('/partner-apply.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),credentials:'same-origin'})
+  .then(function(r){return r.json().then(function(j){if(!r.ok||!j||!j.ok)throw new Error(r.status);return j;});})
+  .then(function(){f.reset();T0=Date.now();show('ok',M.ok);st.focus();})
+  .catch(function(){show('err',M.fail);st.focus();})
+  .then(function(){busy=false;btn.disabled=false;});
+});})();</script>
 <script id="msv-lang-js">
 (function(){
   function init(root){

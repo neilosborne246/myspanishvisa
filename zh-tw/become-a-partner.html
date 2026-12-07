@@ -505,17 +505,21 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div class="msv__form-col">
           <span class="msv__form-col-label">合作夥伴申請</span>
           <h3>申請加入本計畫</h3>
-                    <p>請以電子郵件將以下資料寄給我們：</p>
-          <ul class="msvp-next">
-            <li>姓名</li>
-            <li>企業、網站或社群媒體頁面</li>
-            <li>國家</li>
-            <li>合作夥伴類別</li>
-            <li>您的受眾或客戶</li>
-            <li>預估每月推薦數量<span class="msvp-opt">（選填）</span></li>
-          </ul>
-          <p class="msvp-hint" style="margin:0 0 1rem">我們會使用這些資料審核您的申請，並就合作夥伴計畫與您聯絡。請參閱我們的<a href="/zh-tw/privacy-policy">隱私權政策</a>。</p>
-          <p><a class="msv__btn msv__btn--primary" href="mailto:neil@myspanishvisa.com" dir="ltr">&#9993; neil@myspanishvisa.com</a></p>
+          <form class="msvp-form" id="msvp-apply" novalidate>
+            <div class="msvp-field"><label for="msvp-name">姓名</label><input id="msvp-name" type="text" autocomplete="name" maxlength="120" required aria-describedby="msvp-name-err"><p class="msvp-err" id="msvp-name-err" data-err="name" hidden>請輸入您的姓名。</p></div>
+            <div class="msvp-field"><label for="msvp-email">電子郵件地址</label><input id="msvp-email" type="email" autocomplete="email" maxlength="160" required dir="ltr" aria-describedby="msvp-email-err"><p class="msvp-err" id="msvp-email-err" data-err="email" hidden>請輸入有效的電子郵件地址。</p></div>
+            <div class="msvp-field"><label for="msvp-biz">企業名稱<span class="msvp-opt">（選填）</span></label><input id="msvp-biz" type="text" autocomplete="organization" maxlength="160"></div>
+            <div class="msvp-field"><label for="msvp-web">網站或社群媒體頁面<span class="msvp-opt">（選填）</span></label><input id="msvp-web" type="text" inputmode="url" maxlength="300" dir="ltr"></div>
+            <div class="msvp-field"><label for="msvp-country">國家</label><input id="msvp-country" type="text" autocomplete="country-name" maxlength="80" required aria-describedby="msvp-country-err"><p class="msvp-err" id="msvp-country-err" data-err="country" hidden>請輸入您所在的國家。</p></div>
+            <div class="msvp-field"><label for="msvp-cat">合作夥伴類別</label><select id="msvp-cat" required aria-describedby="msvp-cat-err"><option value="">請選擇類別</option><option value="c1">網紅或內容創作者</option><option value="c2">社群組織者</option><option value="c3">房地產仲介</option><option value="c4">保險經紀人或保險公司</option><option value="c5">搬遷或搬家公司</option><option value="c6">稅務顧問</option><option value="c7">其他企業</option></select><p class="msvp-err" id="msvp-cat-err" data-err="cat" hidden>請選擇合作夥伴類別。</p></div>
+            <div class="msvp-field"><label for="msvp-aud">請介紹您的受眾或客戶</label><textarea id="msvp-aud" maxlength="3000" required aria-describedby="msvp-aud-err"></textarea><p class="msvp-err" id="msvp-aud-err" data-err="aud" hidden>請介紹您的受眾或客戶。</p></div>
+            <div class="msvp-field"><label for="msvp-vol">預估每月推薦數量<span class="msvp-opt">（選填）</span></label><select id="msvp-vol"><option value="">請選擇預估數量</option><option value="v1">還不確定</option><option value="v2">每月1–2位</option><option value="v3">每月3–5位</option><option value="v4">每月6–10位</option><option value="v5">每月超過10位</option></select></div>
+            <div class="msvp-hp" aria-hidden="true"><label for="msvp-hp">請將此欄位留空</label><input id="msvp-hp" type="text" tabindex="-1" autocomplete="off"></div>
+            <p class="msvp-hint" style="margin:0 0 1rem">我們會使用這些資料審核您的申請，並就合作夥伴計畫與您聯絡。請參閱我們的<a href="/zh-tw/privacy-policy">隱私權政策</a>。</p>
+            <button type="submit" id="msvp-send">提交合作夥伴申請</button>
+            <div class="msvp-status" id="msvp-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+            <div hidden id="msvp-amsgs"><span data-msg="sending">正在傳送您的申請…</span><span data-msg="ok">謝謝。您的合作夥伴申請已送出。我們會審核每一份申請，並回覆至您填寫的電子郵件地址。</span><span data-msg="fail">抱歉，您的申請未能送出。您填寫的資料仍保留在表單中。請幾分鐘後再試。</span><span data-msg="check">請檢查標示的欄位。</span></div>
+          </form>
         </div>
 
         <div class="msv__trust-col">
@@ -564,6 +568,35 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
 </footer>
 
 
+<script>/* partner application: posts to /partner-apply.php (same site); the recipient is configured on the server only */
+(function(){
+var f=document.getElementById('msvp-apply');if(!f)return;
+var CAT=["Influencer or content creator", "Community organiser", "Estate agent", "Insurance agent or company", "Relocation or moving company", "Tax adviser", "Other business"],VOL=["Not sure yet", "1\u20132 a month", "3\u20135 a month", "6\u201310 a month", "More than 10 a month"];
+var T0=Date.now(),busy=false,st=document.getElementById('msvp-status'),btn=document.getElementById('msvp-send');
+var M={};var mm=document.querySelectorAll('#msvp-amsgs [data-msg]');for(var i=0;i<mm.length;i++)M[mm[i].getAttribute('data-msg')]=mm[i].textContent;
+function v(id){return (document.getElementById(id).value||'').trim();}
+function show(kind,msg){st.className='msvp-status msvp-status--'+kind;st.textContent=msg;st.removeAttribute('hidden');}
+function mark(id,key,bad){var el=document.getElementById(id),er=document.querySelector('[data-err="'+key+'"]');
+  if(bad){el.setAttribute('aria-invalid','true');er.removeAttribute('hidden');}else{el.removeAttribute('aria-invalid');er.setAttribute('hidden','');}return bad;}
+function check(){var bad=[];
+  if(mark('msvp-name','name',v('msvp-name').length<2))bad.push('msvp-name');
+  if(mark('msvp-email','email',!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('msvp-email'))))bad.push('msvp-email');
+  if(mark('msvp-country','country',v('msvp-country').length<2))bad.push('msvp-country');
+  if(mark('msvp-cat','cat',!v('msvp-cat')))bad.push('msvp-cat');
+  if(mark('msvp-aud','aud',v('msvp-aud').length<5))bad.push('msvp-aud');
+  return bad;}
+f.addEventListener('submit',function(e){e.preventDefault();if(busy)return;
+  var bad=check();if(bad.length){show('err',M.check);document.getElementById(bad[0]).focus();return;}
+  var cat=CAT[parseInt(v('msvp-cat').slice(1),10)-1]||'',vol=v('msvp-vol')?VOL[parseInt(v('msvp-vol').slice(1),10)-1]:'';
+  var data={name:v('msvp-name'),email:v('msvp-email'),business:v('msvp-biz'),website:v('msvp-web'),country:v('msvp-country'),category:cat,volume:vol,
+    audience:v('msvp-aud'),lang:document.documentElement.getAttribute('lang')||'en',page:location.pathname,hp:v('msvp-hp'),elapsed:Date.now()-T0};
+  busy=true;btn.disabled=true;show('info',M.sending);
+  fetch('/partner-apply.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),credentials:'same-origin'})
+  .then(function(r){return r.json().then(function(j){if(!r.ok||!j||!j.ok)throw new Error(r.status);return j;});})
+  .then(function(){f.reset();T0=Date.now();show('ok',M.ok);st.focus();})
+  .catch(function(){show('err',M.fail);st.focus();})
+  .then(function(){busy=false;btn.disabled=false;});
+});})();</script>
 <script id="msv-lang-js">
 (function(){
   function init(root){
