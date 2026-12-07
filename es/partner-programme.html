@@ -16,7 +16,7 @@
   <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Programa de colaboradores: recomienda clientes y gana un 5 % de comisión | My Spanish Visa</title>
-  <meta name="description" content="Únete al programa de colaboradores de My Spanish Visa. Gana un 5 % de comisión, pagada mensualmente; los clientes recomendados para el visado no lucrativo o de nómada digital obtienen un 10 % de descuento en el último pago. Unirse es gratis.">
+  <meta name="description" content="Únete al programa de colaboradores de My Spanish Visa. Gana el 5 % del importe que pagan tus clientes referidos, en todas las vías de visado que ofrecemos, con pago mensual. Unirse es gratis.">
   <link rel="canonical" href="https://www.myspanishvisa.com/es/partner-programme">
   <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/partner-programme">
@@ -32,7 +32,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myspanishvisa.com/es/partner-programme">
   <meta property="og:title" content="Programa de colaboradores: recomienda clientes y gana un 5 % de comisión | My Spanish Visa">
-  <meta property="og:description" content="Únete al programa de colaboradores de My Spanish Visa. Gana un 5 % de comisión, pagada mensualmente; los clientes recomendados para el visado no lucrativo o de nómada digital obtienen un 10 % de descuento en el último pago. Unirse es gratis.">
+  <meta property="og:description" content="Únete al programa de colaboradores de My Spanish Visa. Gana el 5 % del importe que pagan tus clientes referidos, en todas las vías de visado que ofrecemos, con pago mensual. Unirse es gratis.">
   <meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@myspanishvisa">
   <meta name="twitter:title" content="Programa de colaboradores: recomienda clientes y gana un 5 % de comisión | My Spanish Visa">
-  <meta name="twitter:description" content="Únete al programa de colaboradores de My Spanish Visa. Gana un 5 % de comisión, pagada mensualmente; los clientes recomendados para el visado no lucrativo o de nómada digital obtienen un 10 % de descuento en el último pago. Unirse es gratis.">
+  <meta name="twitter:description" content="Únete al programa de colaboradores de My Spanish Visa. Gana el 5 % del importe que pagan tus clientes referidos, en todas las vías de visado que ofrecemos, con pago mensual. Unirse es gratis.">
   <meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <script type="application/ld+json">
 {
@@ -51,7 +51,7 @@
    "@id": "https://www.myspanishvisa.com/es/partner-programme#webpage",
    "url": "https://www.myspanishvisa.com/es/partner-programme",
    "name": "Programa de colaboradores",
-   "description": "Únete al programa de colaboradores de My Spanish Visa. Gana un 5 % de comisión, pagada mensualmente; los clientes recomendados para el visado no lucrativo o de nómada digital obtienen un 10 % de descuento en el último pago. Unirse es gratis.",
+   "description": "Únete al programa de colaboradores de My Spanish Visa. Gana el 5 % del importe que pagan tus clientes referidos, en todas las vías de visado que ofrecemos, con pago mensual. Unirse es gratis.",
    "inLanguage": "es",
    "isPartOf": {
     "@id": "https://www.myspanishvisa.com/es/#website"
@@ -286,7 +286,17 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
 .msvp-form input:focus,.msvp-form select:focus,.msvp-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(12,25,48,.08)}
 .msvp-form textarea{min-height:120px;resize:vertical}
 .msvp-form .msvp-hint{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}
-.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:#9aa3b2;color:#fff;font-weight:700;font-size:.95rem;cursor:not-allowed}
+.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.msvp-form button[type=submit]:hover{background:var(--red)}
+.msvp-form button[type=submit]:disabled{background:#9aa3b2;cursor:wait}
+.msvp-form [aria-invalid=true]{border-color:#c0392b}
+.msvp-form .msvp-err{font-size:.82rem!important;color:#b03a2e!important;margin:.3rem 0 0;font-weight:600}
+.msvp-form{position:relative}
+.msvp-hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.msvp-status{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;font-size:.9rem;line-height:1.6}
+.msvp-status--info{background:#eef2f8;border:1px solid #c9d3e3;color:var(--navy)}
+.msvp-status--ok{background:#e8f5ec;border:1px solid #9fd1ae;color:#1d5a2e}
+.msvp-status--err{background:#fdecea;border:1px solid #f1b0a8;color:#7d1f14}
 .msvp-next{list-style:none;counter-reset:msvn}
 .msvp-next li{counter-increment:msvn;position:relative;padding-inline-start:2.3rem;margin-bottom:.9rem;font-size:.9rem;color:var(--muted);line-height:1.6}
 .msvp-next li::before{content:counter(msvn);position:absolute;inset-inline-start:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--cream);border:1px solid var(--border);color:var(--navy);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
@@ -483,10 +493,9 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">Programa de colaboradores</div>
         <h1>Recomiéndanos clientes y <span class="msv__shimmer">gana un 5 % de comisión</span></h1>
-        <p class="msv__hero-sub">Para creadores de contenido, organizadores de comunidades, agentes inmobiliarios, profesionales de seguros y reubicación, asesores fiscales y otros negocios cuyos clientes necesitan un visado español. Tú presentas al cliente, nuestro equipo de extranjería gestiona el expediente y tú ganas el 5 % de lo que paga el cliente una vez completado su expediente.</p>
+        <p class="msv__hero-sub">Para creadores de contenido, organizadores de comunidades, agentes inmobiliarios, profesionales de seguros y reubicación, asesores fiscales y otros negocios cuyos clientes necesitan un visado español. Tú presentas al cliente, nuestro equipo de extranjería gestiona el expediente y tú ganas una comisión una vez completado su expediente: el 5 % del importe que el cliente paga realmente; se pueden acordar porcentajes más altos según el volumen de referidos.</p>
         <div class="msv__btn-group">
           <a href="/es/become-a-partner" class="msv__btn msv__btn--primary">Solicita ser colaborador</a>
-          <a href="/es/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Calcula tus ganancias</a>
         </div>
       </div>
     </div>
@@ -512,7 +521,7 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <ol class="msvp-steps">
         <li><h3>Presenta a tus clientes</h3><p>Habla de My Spanish Visa a tus clientes, miembros o seguidores cuando necesiten un visado español. Cuando se acepte tu solicitud, te confirmamos cómo se registran tus referidos.</p></li>
         <li><h3>Nosotros gestionamos el expediente</h3><p>Nuestro equipo de extranjería acompaña al cliente desde la primera revisión de sus circunstancias hasta la resolución de su solicitud. Tú no tienes que ocuparte de ningún trámite.</p></li>
-        <li><h3>Tú ganas comisión</h3><p>Cuando se completa el expediente de un cliente referido, ganas el 5 % del importe que ha pagado realmente. Pagamos mensualmente por transferencia bancaria, con un extracto de referidos.</p></li>
+        <li><h3>Tú ganas comisión</h3><p>Cuando se completa el expediente de un cliente referido, ganas una comisión. Pagamos mensualmente por transferencia bancaria, con un extracto de referidos.</p></li>
       </ol>
     </div>
   </section>
@@ -524,15 +533,14 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <p>Las condiciones principales del programa. Los colaboradores aceptados reciben un acuerdo de afiliación que las recoge íntegramente.</p>
       </div>
       <dl class="msvp-terms">
-        <div><dt>Comisión</dt><dd>Comisión estándar del 5 % sobre el importe que el cliente referido paga realmente por nuestros servicios, después de aplicar su descuento.</dd></div>
-        <div><dt>Descuento para el cliente</dt><dd>Los clientes que recomiendes para una solicitud de visado de residencia no lucrativa o de visado de nómada digital obtienen un 10 % de descuento en el último pago de nuestra tarifa de servicio.</dd></div>
+        <div><dt>Comisión</dt><dd>El 5 % del importe que el cliente paga realmente; se pueden acordar porcentajes más altos según el volumen de referidos.</dd></div>
+        <div><dt>Descuentos para clientes</dt><dd>Se pueden acordar descuentos para clientes de forma individual con colaboradores que refieran volúmenes más altos.</dd></div>
         <div><dt>Cuándo se genera la comisión</dt><dd>Cuando se completa el expediente del cliente referido.</dd></div>
-        <div><dt>Pago</dt><dd>Mensualmente, por transferencia bancaria, con un extracto que identifica los referidos que cumplen los requisitos. La comisión de los casos finalizados en un mes natural se paga el mes siguiente. Te pedimos tus datos bancarios una vez aceptada tu solicitud, nunca a través de esta web.</dd></div>
-        <div><dt>Reembolsos</dt><dd>No se devenga comisión sobre ningún importe que se reembolse al cliente.</dd></div>
+        <div><dt>Pago</dt><dd>Mensualmente, por transferencia bancaria, con un extracto que identifica los referidos que cumplen los requisitos. La comisión de los casos finalizados en un mes natural se paga el mes siguiente.</dd></div>
         <div><dt>Coste y compromiso</dt><dd>Unirse es gratis. Sin objetivos y sin compromiso mínimo.</dd></div>
         <div><dt>Vías de visado</dt><dd>Todas las vías de visado que ofrecemos cuentan para la comisión.</dd></div>
         <div><dt>Exclusividad</dt><dd>Sin exclusividad por defecto.</dd></div>
-        <div><dt>Volúmenes más altos</dt><dd>Se pueden acordar otros porcentajes de comisión para un volumen significativo y constante. Cualquier porcentaje acordado se recoge en el acuerdo de afiliación.</dd></div>
+        <div><dt>Volúmenes más altos</dt><dd>Cualquier porcentaje más alto acordado según el volumen de referidos se recoge en el acuerdo de afiliación.</dd></div>
         <div><dt>Qué no se incluye</dt><dd>Las tasas oficiales, las primas de seguro y otros costes de terceros son independientes de nuestras tarifas de servicio y no cuentan para la comisión.</dd></div>
       </dl>
     </div>
@@ -564,11 +572,11 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       </div>
       <div class="msvp-cards">
         <div><h3>Tus clientes están en buenas manos</h3><p>Nuestro equipo de extranjería gestiona cada expediente, así que puedes recomendarnos con confianza.</p></div>
-        <div><h3>Gana con cada expediente completado</h3><p>El 5 % del importe que el cliente paga realmente, en todas las vías de visado que ofrecemos.</p></div>
+        <div><h3>Gana el 5 % del importe que el cliente paga realmente</h3><p>En todas las vías de visado que ofrecemos. Se pueden acordar porcentajes más altos según el volumen de referidos.</p></div>
         <div><h3>Sin trámites para ti</h3><p>Tú haces la presentación. Nosotros nos ocupamos de los documentos, los formularios y el seguimiento con el cliente.</p></div>
         <div><h3>Pagos mensuales claros</h3><p>La comisión se paga mensualmente por transferencia bancaria, con un extracto que detalla los referidos incluidos.</p></div>
         <div><h3>Sin coste y sin objetivos</h3><p>Unirse es gratis, sin un número mínimo de referidos y sin exclusividad.</p></div>
-        <div><h3>Un descuento para tus clientes</h3><p>Los clientes que recomiendes para una solicitud de visado de residencia no lucrativa o de visado de nómada digital obtienen un 10 % de descuento en el último pago de nuestra tarifa de servicio.</p></div>
+        <div><h3>Descuentos para tus clientes</h3><p>Se pueden acordar descuentos para clientes de forma individual con colaboradores que refieran volúmenes más altos.</p></div>
       </div>
     </div>
   </section>
@@ -598,7 +606,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div><h3>Renovaciones y prórrogas</h3><p>Renovación de residencia no lucrativa, renovación de residencia de nómada digital y prórroga de estancia por estudios.</p></div>
         <div><h3>Vías de residencia</h3><p>Profesional altamente cualificado (PAC y tarjeta azul UE) y residencia de larga duración (nacional y UE).</p></div>
       </div>
-      <p class="msvp-small" style="margin-top:1.25rem">Consulta los precios de nuestros servicios y una estimación de tu comisión en la <a href="/es/partner-earnings-calculator">calculadora de ganancias para colaboradores</a>.</p>
     </div>
   </section>
 
@@ -620,12 +627,12 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <h2>Preguntas frecuentes</h2>
       <details><summary>¿Quién puede ser colaborador?</summary><div class="msv__faq-body"><p>Creadores de contenido, organizadores de comunidades, agentes inmobiliarios, agentes y compañías de seguros, empresas de reubicación y mudanzas, asesores fiscales y cualquier otro negocio cuyos clientes necesiten un visado español. Revisamos cada solicitud antes de aceptar a un colaborador.</p></div></details>
       <details><summary>¿Cuesta algo unirse?</summary><div class="msv__faq-body"><p>No. Unirse al programa es gratis, sin objetivos y sin compromiso mínimo.</p></div></details>
-      <details><summary>¿Qué obtienen los clientes que recomiendo?</summary><div class="msv__faq-body"><p>Para una solicitud de visado de residencia no lucrativa o de visado de nómada digital, un 10 % de descuento en el último pago de nuestra tarifa de servicio. Nuestro equipo de extranjería gestiona su expediente de principio a fin.</p></div></details>
-      <details><summary>¿Cómo se calcula mi comisión?</summary><div class="msv__faq-body"><p>La comisión estándar es del 5 % del importe que el cliente referido paga realmente por nuestros servicios, después de aplicar su descuento. Las tasas oficiales, las primas de seguro y otros costes de terceros son independientes de nuestras tarifas de servicio y no se incluyen.</p></div></details>
-      <details><summary>¿Cuándo y cómo cobro?</summary><div class="msv__faq-body"><p>La comisión se devenga cuando finaliza el expediente del cliente recomendado. La comisión de los casos finalizados en un mes natural se paga el mes siguiente por transferencia bancaria, con un extracto que identifica los referidos que cumplen los requisitos. No se devenga comisión sobre ningún importe que se reembolse al cliente.</p></div></details>
+      <details><summary>¿Qué obtienen los clientes que recomiendo?</summary><div class="msv__faq-body"><p>Nuestro equipo de inmigración gestiona su expediente de principio a fin. Se pueden acordar descuentos para clientes de forma individual con colaboradores que refieran volúmenes más altos.</p></div></details>
+      <details><summary>¿Cómo se calcula mi comisión?</summary><div class="msv__faq-body"><p>La comisión es el 5 % del importe que el cliente paga realmente; se pueden acordar porcentajes más altos según el volumen de referidos. Las tasas oficiales, las primas de seguro y otros costes de terceros son independientes de nuestras tarifas de servicio y no se incluyen.</p></div></details>
+      <details><summary>¿Cuándo y cómo cobro?</summary><div class="msv__faq-body"><p>La comisión se genera cuando se completa el expediente del cliente referido. La comisión de los casos finalizados en un mes natural se paga el mes siguiente por transferencia bancaria, con un extracto que identifica los referidos que cumplen los requisitos.</p></div></details>
       <details><summary>¿Tengo que gestionar algún trámite?</summary><div class="msv__faq-body"><p>No. Tú presentas al cliente; nuestro equipo de extranjería gestiona el expediente.</p></div></details>
       <details><summary>¿Cómo se hace el seguimiento de mis referidos?</summary><div class="msv__faq-body"><p>Registramos manualmente cada referido, según lo acordado contigo al unirte, antes de aceptar el expediente del cliente recomendado. El panel de colaborador está en preparación; mientras no esté disponible, tu extracto mensual recoge tus referidos que cumplen los requisitos.</p></div></details>
-      <details><summary>¿El programa es exclusivo?</summary><div class="msv__faq-body"><p>No. Las colaboraciones no son exclusivas por defecto. Se pueden acordar otros porcentajes de comisión para un volumen significativo y constante, y se recogen en el acuerdo de afiliación.</p></div></details>
+      <details><summary>¿El programa es exclusivo?</summary><div class="msv__faq-body"><p>No. Las colaboraciones no son exclusivas por defecto.</p></div></details>
     </div>
   </div>
 
@@ -635,7 +642,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <p>Cuéntanos sobre tu negocio y las personas con las que trabajas. Revisamos cada solicitud antes de conceder el acceso.</p>
       <div class="msv__btn-group">
         <a href="/es/become-a-partner" class="msv__btn msv__btn--primary">Solicita ser colaborador</a>
-        <a href="/es/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Calcula tus ganancias</a>
       </div>
     </div>
   </section>

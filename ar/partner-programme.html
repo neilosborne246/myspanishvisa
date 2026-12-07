@@ -16,7 +16,7 @@
   <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>برنامج الشركاء: رشّح العملاء واربح عمولة 5% | My Spanish Visa</title>
-  <meta name="description" content="انضم إلى برنامج الشركاء لدى My Spanish Visa. اكسب عمولة 5% تُدفع شهريًا؛ ويحصل العملاء المرشَّحون لتأشيرة الإقامة غير الربحية أو تأشيرة الرحّالة الرقميين على خصم 10% على القسط الأخير. الانضمام مجاني.">
+  <meta name="description" content="انضم إلى برنامج الشركاء في My Spanish Visa. اربح 5% من المبلغ الذي يدفعه عملاؤك المرشَّحون، لكل مسار تأشيرة نقدّمه، مع دفع شهري. الانضمام مجاني.">
   <link rel="canonical" href="https://www.myspanishvisa.com/ar/partner-programme">
   <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/partner-programme">
@@ -32,7 +32,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myspanishvisa.com/ar/partner-programme">
   <meta property="og:title" content="برنامج الشركاء: رشّح العملاء واربح عمولة 5% | My Spanish Visa">
-  <meta property="og:description" content="انضم إلى برنامج الشركاء لدى My Spanish Visa. اكسب عمولة 5% تُدفع شهريًا؛ ويحصل العملاء المرشَّحون لتأشيرة الإقامة غير الربحية أو تأشيرة الرحّالة الرقميين على خصم 10% على القسط الأخير. الانضمام مجاني.">
+  <meta property="og:description" content="انضم إلى برنامج الشركاء في My Spanish Visa. اربح 5% من المبلغ الذي يدفعه عملاؤك المرشَّحون، لكل مسار تأشيرة نقدّمه، مع دفع شهري. الانضمام مجاني.">
   <meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@myspanishvisa">
   <meta name="twitter:title" content="برنامج الشركاء: رشّح العملاء واربح عمولة 5% | My Spanish Visa">
-  <meta name="twitter:description" content="انضم إلى برنامج الشركاء لدى My Spanish Visa. اكسب عمولة 5% تُدفع شهريًا؛ ويحصل العملاء المرشَّحون لتأشيرة الإقامة غير الربحية أو تأشيرة الرحّالة الرقميين على خصم 10% على القسط الأخير. الانضمام مجاني.">
+  <meta name="twitter:description" content="انضم إلى برنامج الشركاء في My Spanish Visa. اربح 5% من المبلغ الذي يدفعه عملاؤك المرشَّحون، لكل مسار تأشيرة نقدّمه، مع دفع شهري. الانضمام مجاني.">
   <meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <script type="application/ld+json">
 {
@@ -51,7 +51,7 @@
    "@id": "https://www.myspanishvisa.com/ar/partner-programme#webpage",
    "url": "https://www.myspanishvisa.com/ar/partner-programme",
    "name": "برنامج الشركاء",
-   "description": "انضم إلى برنامج الشركاء لدى My Spanish Visa. اكسب عمولة 5% تُدفع شهريًا؛ ويحصل العملاء المرشَّحون لتأشيرة الإقامة غير الربحية أو تأشيرة الرحّالة الرقميين على خصم 10% على القسط الأخير. الانضمام مجاني.",
+   "description": "انضم إلى برنامج الشركاء في My Spanish Visa. اربح 5% من المبلغ الذي يدفعه عملاؤك المرشَّحون، لكل مسار تأشيرة نقدّمه، مع دفع شهري. الانضمام مجاني.",
    "inLanguage": "ar",
    "isPartOf": {
     "@id": "https://www.myspanishvisa.com/ar/#website"
@@ -286,7 +286,17 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
 .msvp-form input:focus,.msvp-form select:focus,.msvp-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(12,25,48,.08)}
 .msvp-form textarea{min-height:120px;resize:vertical}
 .msvp-form .msvp-hint{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}
-.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:#9aa3b2;color:#fff;font-weight:700;font-size:.95rem;cursor:not-allowed}
+.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.msvp-form button[type=submit]:hover{background:var(--red)}
+.msvp-form button[type=submit]:disabled{background:#9aa3b2;cursor:wait}
+.msvp-form [aria-invalid=true]{border-color:#c0392b}
+.msvp-form .msvp-err{font-size:.82rem!important;color:#b03a2e!important;margin:.3rem 0 0;font-weight:600}
+.msvp-form{position:relative}
+.msvp-hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.msvp-status{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;font-size:.9rem;line-height:1.6}
+.msvp-status--info{background:#eef2f8;border:1px solid #c9d3e3;color:var(--navy)}
+.msvp-status--ok{background:#e8f5ec;border:1px solid #9fd1ae;color:#1d5a2e}
+.msvp-status--err{background:#fdecea;border:1px solid #f1b0a8;color:#7d1f14}
 .msvp-next{list-style:none;counter-reset:msvn}
 .msvp-next li{counter-increment:msvn;position:relative;padding-inline-start:2.3rem;margin-bottom:.9rem;font-size:.9rem;color:var(--muted);line-height:1.6}
 .msvp-next li::before{content:counter(msvn);position:absolute;inset-inline-start:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--cream);border:1px solid var(--border);color:var(--navy);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
@@ -483,10 +493,9 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">برنامج الشركاء</div>
         <h1>رشّح لنا العملاء و<span class="msv__shimmer">اربح عمولة 5%</span></h1>
-        <p class="msv__hero-sub">لصنّاع المحتوى، ومنظّمي المجتمعات، والوكلاء العقاريين، والمختصين في التأمين والانتقال، والمستشارين الضريبيين، وغيرهم من الأنشطة التجارية التي يحتاج عملاؤها إلى تأشيرة إسبانية. أنت تقدّم العميل، ويتولى فريق الهجرة لدينا الملف، وتحصل على 5% مما يدفعه العميل بمجرد اكتمال ملفه.</p>
+        <p class="msv__hero-sub">لصنّاع المحتوى، ومنظّمي المجتمعات، والوكلاء العقاريين، والمختصين في التأمين والانتقال، والمستشارين الضريبيين، وغيرهم من الأنشطة التجارية التي يحتاج عملاؤها إلى تأشيرة إسبانية. أنت تقدّم العميل، ويتولى فريق الهجرة لدينا الملف، وتحصل على عمولة بمجرد اكتمال ملفه: 5% من المبلغ الذي يدفعه العميل فعليًا؛ ويمكن الاتفاق على نسب أعلى بحسب حجم الترشيحات.</p>
         <div class="msv__btn-group">
           <a href="/ar/become-a-partner" class="msv__btn msv__btn--primary">قدّم طلبًا لتصبح شريكًا</a>
-          <a href="/ar/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">احسب أرباحك التقديرية</a>
         </div>
       </div>
     </div>
@@ -512,7 +521,7 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <ol class="msvp-steps">
         <li><h3>قدّم عملاءك إلينا</h3><p>أخبر عملاءك أو أعضاءك أو متابعيك عن My Spanish Visa عندما يحتاجون إلى تأشيرة إسبانية. وسنؤكد لك طريقة تسجيل ترشيحاتك عند قبول طلبك.</p></li>
         <li><h3>نتولى نحن الملف</h3><p>يرافق فريق الهجرة لدينا العميل من المراجعة الأولى لظروفه حتى صدور القرار بشأن طلبه. ولا تتعامل أنت مع أي أوراق.</p></li>
-        <li><h3>تحصل على عمولتك</h3><p>عند اكتمال ملف العميل الذي رشّحته، تحصل على 5% من المبلغ الذي دفعه فعليًا. وندفع شهريًا بتحويل مصرفي، مع كشف ترشيحات.</p></li>
+        <li><h3>تحصل على عمولتك</h3><p>عند اكتمال ملف العميل الذي رشّحته، تحصل على عمولة. وندفع شهريًا بتحويل مصرفي، مع كشف ترشيحات.</p></li>
       </ol>
     </div>
   </section>
@@ -524,15 +533,14 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <p>الشروط الرئيسية للبرنامج. يتسلّم الشركاء المقبولون اتفاقية شراكة تتضمّن هذه الشروط كاملةً.</p>
       </div>
       <dl class="msvp-terms">
-        <div><dt>العمولة</dt><dd>عمولة قياسية بنسبة 5% على المبلغ الذي يدفعه العميل المرشَّح فعليًا مقابل خدماتنا، بعد خصمه.</dd></div>
-        <div><dt>خصم العميل</dt><dd>يحصل العملاء الذين ترشّحهم لطلب تأشيرة الإقامة غير الربحية أو تأشيرة الرحّالة الرقميين على خصم 10% على القسط الأخير من أتعاب خدماتنا.</dd></div>
+        <div><dt>العمولة</dt><dd>5% من المبلغ الذي يدفعه العميل فعليًا؛ ويمكن الاتفاق على نسب أعلى بحسب حجم الترشيحات.</dd></div>
+        <div><dt>خصومات العملاء</dt><dd>يمكن الاتفاق على خصومات للعملاء بشكل فردي مع الشركاء الذين يرشّحون أعدادًا أكبر.</dd></div>
         <div><dt>متى تُستحق العمولة</dt><dd>عند اكتمال ملف العميل المرشَّح.</dd></div>
-        <div><dt>الدفع</dt><dd>شهريًا، بتحويل مصرفي، مع كشف يحدّد الترشيحات المؤهِّلة. وتُدفع عمولة الملفات المكتملة خلال شهر تقويمي في الشهر التالي. ونطلب بياناتك المصرفية بعد قبول طلبك، ولا نطلبها أبدًا عبر هذا الموقع.</dd></div>
-        <div><dt>المبالغ المستردّة</dt><dd>لا تُستحق أي عمولة على أي مبلغ يُردّ إلى العميل.</dd></div>
+        <div><dt>الدفع</dt><dd>شهريًا، بتحويل مصرفي، مع كشف يحدّد الترشيحات المؤهِّلة. وتُدفع عمولة الملفات المكتملة خلال شهر تقويمي في الشهر التالي.</dd></div>
         <div><dt>التكلفة والالتزام</dt><dd>الانضمام مجاني. لا أهداف مطلوبة ولا حد أدنى من الالتزام.</dd></div>
         <div><dt>مسارات التأشيرة</dt><dd>تُحتسب جميع مسارات التأشيرة التي نقدّمها ضمن العمولة.</dd></div>
         <div><dt>الحصرية</dt><dd>غير حصرية بشكل افتراضي.</dd></div>
-        <div><dt>الأحجام الأكبر</dt><dd>يمكن الاتفاق على نسب عمولة مختلفة عند وجود حجم كبير ومنتظم. وتُدوَّن أي نسبة متفق عليها في اتفاقية الشراكة.</dd></div>
+        <div><dt>الأحجام الأكبر</dt><dd>تُدوَّن أي نسبة أعلى يُتفق عليها بحسب حجم الترشيحات في اتفاقية الشراكة.</dd></div>
         <div><dt>ما لا يُحتسب</dt><dd>الرسوم الحكومية وأقساط التأمين وغيرها من تكاليف الأطراف الثالثة منفصلة عن أتعاب خدماتنا ولا تُحتسب ضمن العمولة.</dd></div>
       </dl>
     </div>
@@ -564,11 +572,11 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       </div>
       <div class="msvp-cards">
         <div><h3>عملاؤك في أيدٍ أمينة</h3><p>يتولى فريق الهجرة لدينا كل ملف، لذا يمكنك أن توصي بنا بثقة.</p></div>
-        <div><h3>اربح على كل ملف مكتمل</h3><p>5% من المبلغ الذي يدفعه العميل فعليًا، لكل مسار تأشيرة نقدّمه.</p></div>
+        <div><h3>اربح 5% من المبلغ الذي يدفعه العميل فعليًا</h3><p>لكل مسار تأشيرة نقدّمه. ويمكن الاتفاق على نسب أعلى بحسب حجم الترشيحات.</p></div>
         <div><h3>لا أوراق عليك</h3><p>أنت تقدّم العميل. ونتولى نحن المستندات والنماذج والمتابعة مع العميل.</p></div>
         <div><h3>مدفوعات شهرية واضحة</h3><p>تُدفع العمولة شهريًا بتحويل مصرفي، مع كشف يسرد الترشيحات التي تغطيها.</p></div>
         <div><h3>بلا تكلفة وبلا أهداف</h3><p>الانضمام مجاني، دون حد أدنى لعدد الترشيحات ودون حصرية.</p></div>
-        <div><h3>خصم لعملائك</h3><p>يحصل العملاء الذين ترشّحهم لطلب تأشيرة الإقامة غير الربحية أو تأشيرة الرحّالة الرقميين على خصم 10% على القسط الأخير من أتعاب خدماتنا.</p></div>
+        <div><h3>خصومات لعملائك</h3><p>يمكن الاتفاق على خصومات للعملاء بشكل فردي مع الشركاء الذين يرشّحون أعدادًا أكبر.</p></div>
       </div>
     </div>
   </section>
@@ -598,7 +606,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div><h3>التجديد والتمديد</h3><p>تجديد الإقامة غير الربحية، وتجديد إقامة الرحّالة الرقميين، وتمديد إقامة الدراسة.</p></div>
         <div><h3>مسارات الإقامة</h3><p>المهنيون ذوو الكفاءة العالية (PAC والبطاقة الزرقاء الأوروبية) والإقامة طويلة الأمد (الوطنية والأوروبية).</p></div>
       </div>
-      <p class="msvp-small" style="margin-top:1.25rem">اطّلع على أسعار خدماتنا وتقدير لعمولتك في <a href="/ar/partner-earnings-calculator">حاسبة أرباح الشركاء</a>.</p>
     </div>
   </section>
 
@@ -620,12 +627,12 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <h2>الأسئلة الشائعة</h2>
       <details><summary>من يمكنه أن يصبح شريكًا؟</summary><div class="msv__faq-body"><p>صنّاع المحتوى، ومنظّمو المجتمعات، والوكلاء العقاريون، ووكلاء وشركات التأمين، وشركات الانتقال والنقل، والمستشارون الضريبيون، وأي نشاط تجاري آخر يحتاج عملاؤه إلى تأشيرة إسبانية. ونراجع كل طلب قبل قبول أي شريك.</p></div></details>
       <details><summary>هل يكلّف الانضمام أي شيء؟</summary><div class="msv__faq-body"><p>لا. الانضمام إلى البرنامج مجاني، دون أهداف مطلوبة ودون حد أدنى من الالتزام.</p></div></details>
-      <details><summary>ماذا يحصل العملاء الذين أرشّحهم؟</summary><div class="msv__faq-body"><p>لطلب تأشيرة الإقامة غير الربحية أو تأشيرة الرحّالة الرقميين، خصم 10% على القسط الأخير من أتعاب خدماتنا. ويتولى فريق الهجرة لدينا ملفهم من البداية حتى النهاية.</p></div></details>
-      <details><summary>كيف تُحسب عمولتي؟</summary><div class="msv__faq-body"><p>العمولة القياسية هي 5% من المبلغ الذي يدفعه العميل المرشَّح فعليًا مقابل خدماتنا، بعد خصمه. والرسوم الحكومية وأقساط التأمين وغيرها من تكاليف الأطراف الثالثة منفصلة عن أتعاب خدماتنا ولا تدخل في الحساب.</p></div></details>
-      <details><summary>متى وكيف أتقاضى مستحقاتي؟</summary><div class="msv__faq-body"><p>تُستحق العمولة عند اكتمال ملف العميل المرشَّح. وتُدفع عمولة الملفات المكتملة خلال شهر تقويمي في الشهر التالي بتحويل مصرفي، مع كشف يحدّد الترشيحات المؤهِّلة. ولا تُستحق أي عمولة على أي مبلغ يُردّ إلى العميل.</p></div></details>
+      <details><summary>ماذا يحصل العملاء الذين أرشّحهم؟</summary><div class="msv__faq-body"><p>يتولى فريق الهجرة لدينا ملفهم من البداية إلى النهاية. ويمكن الاتفاق على خصومات للعملاء بشكل فردي مع الشركاء الذين يرشّحون أعدادًا أكبر.</p></div></details>
+      <details><summary>كيف تُحسب عمولتي؟</summary><div class="msv__faq-body"><p>العمولة هي 5% من المبلغ الذي يدفعه العميل فعليًا؛ ويمكن الاتفاق على نسب أعلى بحسب حجم الترشيحات. والرسوم الحكومية وأقساط التأمين وغيرها من تكاليف الأطراف الثالثة منفصلة عن أتعاب خدماتنا ولا تدخل في الحساب.</p></div></details>
+      <details><summary>متى وكيف أتقاضى مستحقاتي؟</summary><div class="msv__faq-body"><p>تُستحق العمولة عند اكتمال ملف العميل المرشَّح. وتُدفع عمولة الملفات المكتملة خلال شهر تقويمي في الشهر التالي بتحويل مصرفي، مع كشف يحدّد الترشيحات المؤهِّلة.</p></div></details>
       <details><summary>هل عليّ التعامل مع أي أوراق؟</summary><div class="msv__faq-body"><p>لا. أنت تقدّم العميل، ويتولى فريق الهجرة لدينا الملف.</p></div></details>
       <details><summary>كيف تُتتبَّع ترشيحاتي؟</summary><div class="msv__faq-body"><p>نسجّل كل ترشيح يدويًا، وفق ما نتفق عليه معك عند انضمامك، قبل قبول ملف العميل المرشَّح. ولوحة تحكم الشريك قيد الإعداد؛ وإلى أن تصبح متاحة، يتضمّن كشفك الشهري ترشيحاتك المؤهِّلة.</p></div></details>
-      <details><summary>هل البرنامج حصري؟</summary><div class="msv__faq-body"><p>لا. الشراكات غير حصرية بشكل افتراضي. ويمكن الاتفاق على نسب عمولة مختلفة عند وجود حجم كبير ومنتظم، وتُدوَّن في اتفاقية الشراكة.</p></div></details>
+      <details><summary>هل البرنامج حصري؟</summary><div class="msv__faq-body"><p>لا. الشراكات غير حصرية بشكل افتراضي.</p></div></details>
     </div>
   </div>
 
@@ -635,7 +642,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <p>أخبرنا عن عملك والأشخاص الذين تعمل معهم. نراجع كل طلب قبل منح الوصول.</p>
       <div class="msv__btn-group">
         <a href="/ar/become-a-partner" class="msv__btn msv__btn--primary">قدّم طلبًا لتصبح شريكًا</a>
-        <a href="/ar/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">احسب أرباحك التقديرية</a>
       </div>
     </div>
   </section>

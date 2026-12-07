@@ -16,7 +16,7 @@
   <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Partner Programme: Refer Clients and Earn 5% Commission | My Spanish Visa</title>
-  <meta name="description" content="Join the My Spanish Visa partner programme. Earn 5% commission, paid monthly; referred Non-Lucrative and Digital Nomad Visa clients get 10% off the final instalment. Free to join.">
+  <meta name="description" content="Join the My Spanish Visa partner programme. Earn 5% of the amount your referred clients pay, for every visa route we offer, paid monthly. Free to join.">
   <link rel="canonical" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/partner-programme">
@@ -32,7 +32,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myspanishvisa.com/partner-programme">
   <meta property="og:title" content="Partner Programme: Refer Clients and Earn 5% Commission | My Spanish Visa">
-  <meta property="og:description" content="Join the My Spanish Visa partner programme. Earn 5% commission, paid monthly; referred Non-Lucrative and Digital Nomad Visa clients get 10% off the final instalment. Free to join.">
+  <meta property="og:description" content="Join the My Spanish Visa partner programme. Earn 5% of the amount your referred clients pay, for every visa route we offer, paid monthly. Free to join.">
   <meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,13 +40,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@myspanishvisa">
   <meta name="twitter:title" content="Partner Programme: Refer Clients and Earn 5% Commission | My Spanish Visa">
-  <meta name="twitter:description" content="Join the My Spanish Visa partner programme. Earn 5% commission, paid monthly; referred Non-Lucrative and Digital Nomad Visa clients get 10% off the final instalment. Free to join.">
+  <meta name="twitter:description" content="Join the My Spanish Visa partner programme. Earn 5% of the amount your referred clients pay, for every visa route we offer, paid monthly. Free to join.">
   <meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "WebPage", "@id": "https://www.myspanishvisa.com/partner-programme#webpage", "url": "https://www.myspanishvisa.com/partner-programme", "name": "Partner Programme", "description": "Join the My Spanish Visa partner programme. Earn 5% commission, paid monthly; referred Non-Lucrative and Digital Nomad Visa clients get 10% off the final instalment. Free to join.", "inLanguage": "en", "isPartOf": { "@id": "https://www.myspanishvisa.com/#website" } },
+      { "@type": "WebPage", "@id": "https://www.myspanishvisa.com/partner-programme#webpage", "url": "https://www.myspanishvisa.com/partner-programme", "name": "Partner Programme", "description": "Join the My Spanish Visa partner programme. Earn 5% of the amount your referred clients pay, for every visa route we offer, paid monthly. Free to join.", "inLanguage": "en", "isPartOf": { "@id": "https://www.myspanishvisa.com/#website" } },
       { "@type": "BreadcrumbList", "@id": "https://www.myspanishvisa.com/partner-programme#breadcrumb", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.myspanishvisa.com" }, { "@type": "ListItem", "position": 2, "name": "Partner Programme", "item": "https://www.myspanishvisa.com/partner-programme" }] }
     ]
   }
@@ -259,7 +259,17 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
 .msvp-form input:focus,.msvp-form select:focus,.msvp-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(12,25,48,.08)}
 .msvp-form textarea{min-height:120px;resize:vertical}
 .msvp-form .msvp-hint{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}
-.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:#9aa3b2;color:#fff;font-weight:700;font-size:.95rem;cursor:not-allowed}
+.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.msvp-form button[type=submit]:hover{background:var(--red)}
+.msvp-form button[type=submit]:disabled{background:#9aa3b2;cursor:wait}
+.msvp-form [aria-invalid=true]{border-color:#c0392b}
+.msvp-form .msvp-err{font-size:.82rem!important;color:#b03a2e!important;margin:.3rem 0 0;font-weight:600}
+.msvp-form{position:relative}
+.msvp-hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.msvp-status{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;font-size:.9rem;line-height:1.6}
+.msvp-status--info{background:#eef2f8;border:1px solid #c9d3e3;color:var(--navy)}
+.msvp-status--ok{background:#e8f5ec;border:1px solid #9fd1ae;color:#1d5a2e}
+.msvp-status--err{background:#fdecea;border:1px solid #f1b0a8;color:#7d1f14}
 .msvp-next{list-style:none;counter-reset:msvn}
 .msvp-next li{counter-increment:msvn;position:relative;padding-inline-start:2.3rem;margin-bottom:.9rem;font-size:.9rem;color:var(--muted);line-height:1.6}
 .msvp-next li::before{content:counter(msvn);position:absolute;inset-inline-start:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--cream);border:1px solid var(--border);color:var(--navy);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
@@ -478,10 +488,9 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">Partner Programme</div>
         <h1>Refer clients to us and <span class="msv__shimmer">earn 5% commission</span></h1>
-        <p class="msv__hero-sub">For creators, community organisers, estate agents, insurance and relocation professionals, tax advisers and other businesses whose clients need a Spanish visa. You introduce the client, our immigration team handles the case, and you earn 5% of what the client pays once their case is completed.</p>
+        <p class="msv__hero-sub">For creators, community organisers, estate agents, insurance and relocation professionals, tax advisers and other businesses whose clients need a Spanish visa. You introduce the client, our immigration team handles the case, and you earn commission once their case is completed: 5% of the amount the client actually pays; higher rates may be agreed depending on referral volume.</p>
         <div class="msv__btn-group">
           <a href="/become-a-partner" class="msv__btn msv__btn--primary">Apply to become a partner</a>
-          <a href="/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Estimate your earnings</a>
         </div>
       </div>
     </div>
@@ -507,7 +516,7 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
       <ol class="msvp-steps">
         <li><h3>Introduce your clients</h3><p>Tell your clients, members or followers about My Spanish Visa when they need a Spanish visa. We confirm how your referrals are recorded when your application is accepted.</p></li>
         <li><h3>We handle the case</h3><p>Our immigration team takes the client from the first review of their circumstances to the decision on their application. You do not handle any paperwork.</p></li>
-        <li><h3>You earn commission</h3><p>When a referred client’s case is completed, you earn 5% of the amount they actually paid. We pay monthly by bank transfer, with a referral statement.</p></li>
+        <li><h3>You earn commission</h3><p>When a referred client’s case is completed, you earn commission. We pay monthly by bank transfer, with a referral statement.</p></li>
       </ol>
     </div>
   </section>
@@ -519,15 +528,14 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
         <p>The main terms of the programme. Accepted partners receive an affiliate agreement that sets them out in full.</p>
       </div>
       <dl class="msvp-terms">
-        <div><dt>Commission</dt><dd>5% standard commission on the amount the referred client actually pays for our services, after their discount.</dd></div>
-        <div><dt>Client discount</dt><dd>Clients you refer for a Non-Lucrative Visa or Digital Nomad Visa application get 10% off the final instalment of our service fee.</dd></div>
+        <div><dt>Commission</dt><dd>5% of the amount the client actually pays; higher rates may be agreed depending on referral volume.</dd></div>
+        <div><dt>Client discounts</dt><dd>Client discounts may be agreed individually for partners referring higher volumes.</dd></div>
         <div><dt>When commission is earned</dt><dd>When the referred client’s case is completed.</dd></div>
-        <div><dt>Payment</dt><dd>Monthly, by bank transfer, with a referral statement identifying the qualifying referrals. Commission for cases completed in a calendar month is paid the following month. We ask for your bank details after your application is accepted, never through this website.</dd></div>
-        <div><dt>Refunds</dt><dd>No commission is due on any amount that is refunded to the client.</dd></div>
+        <div><dt>Payment</dt><dd>Monthly, by bank transfer, with a referral statement identifying the qualifying referrals. Commission for cases completed in a calendar month is paid the following month.</dd></div>
         <div><dt>Cost and commitment</dt><dd>Free to join. No targets and no minimum commitment.</dd></div>
         <div><dt>Visa routes</dt><dd>Every visa route we offer counts towards commission.</dd></div>
         <div><dt>Exclusivity</dt><dd>Non-exclusive by default.</dd></div>
-        <div><dt>Higher volumes</dt><dd>Different commission rates may be agreed for significant, consistent volume. Any agreed rate is recorded in the affiliate agreement.</dd></div>
+        <div><dt>Higher volumes</dt><dd>Any higher rate agreed for referral volume is recorded in the affiliate agreement.</dd></div>
         <div><dt>What is not included</dt><dd>Government charges, insurance premiums and other third-party costs are separate from our service fees and do not count towards commission.</dd></div>
       </dl>
     </div>
@@ -559,11 +567,11 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
       </div>
       <div class="msvp-cards">
         <div><h3>Your clients are in good hands</h3><p>Our immigration team handles each case, so you can recommend us with confidence.</p></div>
-        <div><h3>Earn on every completed case</h3><p>5% of the amount the client actually pays, for every visa route we offer.</p></div>
+        <div><h3>Earn 5% of the amount the client actually pays</h3><p>For every visa route we offer. Higher rates may be agreed depending on referral volume.</p></div>
         <div><h3>No paperwork for you</h3><p>You make the introduction. We handle documents, forms and follow-up with the client.</p></div>
         <div><h3>Clear monthly payments</h3><p>Commission is paid monthly by bank transfer, with a statement listing the referrals it covers.</p></div>
         <div><h3>No cost, no targets</h3><p>Free to join, with no minimum number of referrals and no exclusivity.</p></div>
-        <div><h3>A discount for your clients</h3><p>Clients you refer for a Non-Lucrative Visa or Digital Nomad Visa application get 10% off the final instalment of our service fee.</p></div>
+        <div><h3>Discounts for your clients</h3><p>Client discounts may be agreed individually for partners referring higher volumes.</p></div>
       </div>
     </div>
   </section>
@@ -593,7 +601,6 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
         <div><h3>Renewals and extensions</h3><p>Non-Lucrative Residence Renewal, Digital Nomad Residence Renewal and Student Visa Extension.</p></div>
         <div><h3>Residence routes</h3><p>Highly Qualified Professional (PAC and EU Blue Card) and Long-Term Residence (national and EU).</p></div>
       </div>
-      <p class="msvp-small" style="margin-top:1.25rem">See our service prices and an estimate of your commission in the <a href="/partner-earnings-calculator">partner earnings calculator</a>.</p>
     </div>
   </section>
 
@@ -615,12 +622,12 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
       <h2>Frequently Asked Questions</h2>
       <details><summary>Who can become a partner?</summary><div class="msv__faq-body"><p>Creators, community organisers, estate agents, insurance agents and companies, relocation and moving companies, tax advisers and any other business whose clients need a Spanish visa. We review every application before accepting a partner.</p></div></details>
       <details><summary>Does it cost anything to join?</summary><div class="msv__faq-body"><p>No. The programme is free to join, with no targets and no minimum commitment.</p></div></details>
-      <details><summary>What do the clients I refer get?</summary><div class="msv__faq-body"><p>For a Non-Lucrative Visa or Digital Nomad Visa application, 10% off the final instalment of our service fee. Our immigration team handles their case from start to finish.</p></div></details>
-      <details><summary>How is my commission calculated?</summary><div class="msv__faq-body"><p>The standard commission is 5% of the amount the referred client actually pays for our services, after their discount. Government charges, insurance premiums and other third-party costs are separate from our service fees and are not included.</p></div></details>
-      <details><summary>When and how am I paid?</summary><div class="msv__faq-body"><p>Commission is earned when the referred client’s case is completed. Commission for cases completed in a calendar month is paid the following month by bank transfer, with a referral statement identifying the qualifying referrals. No commission is due on any amount that is refunded to the client.</p></div></details>
+      <details><summary>What do the clients I refer get?</summary><div class="msv__faq-body"><p>Our immigration team handles their case from start to finish. Client discounts may be agreed individually for partners referring higher volumes.</p></div></details>
+      <details><summary>How is my commission calculated?</summary><div class="msv__faq-body"><p>Commission is 5% of the amount the client actually pays; higher rates may be agreed depending on referral volume. Government charges, insurance premiums and other third-party costs are separate from our service fees and are not included.</p></div></details>
+      <details><summary>When and how am I paid?</summary><div class="msv__faq-body"><p>Commission is earned when the referred client’s case is completed. Commission for cases completed in a calendar month is paid the following month by bank transfer, with a referral statement identifying the qualifying referrals.</p></div></details>
       <details><summary>Do I have to handle any paperwork?</summary><div class="msv__faq-body"><p>No. You introduce the client; our immigration team handles the case.</p></div></details>
       <details><summary>How are my referrals tracked?</summary><div class="msv__faq-body"><p>We record each referral manually, as agreed with you when you join, before we accept the referred client’s case. The partner dashboard is being set up; until it is available, your monthly statement lists your qualifying referrals.</p></div></details>
-      <details><summary>Is the programme exclusive?</summary><div class="msv__faq-body"><p>No. Partnerships are non-exclusive by default. Different commission rates may be agreed for significant, consistent volume and are recorded in the affiliate agreement.</p></div></details>
+      <details><summary>Is the programme exclusive?</summary><div class="msv__faq-body"><p>No. Partnerships are non-exclusive by default.</p></div></details>
     </div>
   </div>
 
@@ -630,7 +637,6 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
       <p>Tell us about your business and the people you work with. We review every application before granting access.</p>
       <div class="msv__btn-group">
         <a href="/become-a-partner" class="msv__btn msv__btn--primary">Apply to become a partner</a>
-        <a href="/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Estimate your earnings</a>
       </div>
     </div>
   </section>

@@ -16,7 +16,7 @@
   <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>İş Ortaklığı Programı: Müşteri Yönlendirin, %5 Komisyon Kazanın | My Spanish Visa</title>
-  <meta name="description" content="My Spanish Visa iş ortaklığı programına katılın. Aylık ödenen %5 komisyon kazanın; çalışma izinsiz oturum veya dijital göçebe vizesi için yönlendirilen müşteriler son taksitte %10 indirim alır. Katılım ücretsizdir.">
+  <meta name="description" content="My Spanish Visa iş ortaklığı programına katılın. Sunduğumuz tüm vize türlerinde, yönlendirdiğiniz müşterilerin ödediği tutarın %5’ini kazanın; ödemeler aylık yapılır. Katılım ücretsizdir.">
   <link rel="canonical" href="https://www.myspanishvisa.com/tr/partner-programme">
   <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/partner-programme">
@@ -32,7 +32,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myspanishvisa.com/tr/partner-programme">
   <meta property="og:title" content="İş Ortaklığı Programı: Müşteri Yönlendirin, %5 Komisyon Kazanın | My Spanish Visa">
-  <meta property="og:description" content="My Spanish Visa iş ortaklığı programına katılın. Aylık ödenen %5 komisyon kazanın; çalışma izinsiz oturum veya dijital göçebe vizesi için yönlendirilen müşteriler son taksitte %10 indirim alır. Katılım ücretsizdir.">
+  <meta property="og:description" content="My Spanish Visa iş ortaklığı programına katılın. Sunduğumuz tüm vize türlerinde, yönlendirdiğiniz müşterilerin ödediği tutarın %5’ini kazanın; ödemeler aylık yapılır. Katılım ücretsizdir.">
   <meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@myspanishvisa">
   <meta name="twitter:title" content="İş Ortaklığı Programı: Müşteri Yönlendirin, %5 Komisyon Kazanın | My Spanish Visa">
-  <meta name="twitter:description" content="My Spanish Visa iş ortaklığı programına katılın. Aylık ödenen %5 komisyon kazanın; çalışma izinsiz oturum veya dijital göçebe vizesi için yönlendirilen müşteriler son taksitte %10 indirim alır. Katılım ücretsizdir.">
+  <meta name="twitter:description" content="My Spanish Visa iş ortaklığı programına katılın. Sunduğumuz tüm vize türlerinde, yönlendirdiğiniz müşterilerin ödediği tutarın %5’ini kazanın; ödemeler aylık yapılır. Katılım ücretsizdir.">
   <meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <script type="application/ld+json">
 {
@@ -51,7 +51,7 @@
    "@id": "https://www.myspanishvisa.com/tr/partner-programme#webpage",
    "url": "https://www.myspanishvisa.com/tr/partner-programme",
    "name": "İş Ortaklığı Programı",
-   "description": "My Spanish Visa iş ortaklığı programına katılın. Aylık ödenen %5 komisyon kazanın; çalışma izinsiz oturum veya dijital göçebe vizesi için yönlendirilen müşteriler son taksitte %10 indirim alır. Katılım ücretsizdir.",
+   "description": "My Spanish Visa iş ortaklığı programına katılın. Sunduğumuz tüm vize türlerinde, yönlendirdiğiniz müşterilerin ödediği tutarın %5’ini kazanın; ödemeler aylık yapılır. Katılım ücretsizdir.",
    "inLanguage": "tr",
    "isPartOf": {
     "@id": "https://www.myspanishvisa.com/tr/#website"
@@ -286,7 +286,17 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
 .msvp-form input:focus,.msvp-form select:focus,.msvp-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(12,25,48,.08)}
 .msvp-form textarea{min-height:120px;resize:vertical}
 .msvp-form .msvp-hint{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}
-.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:#9aa3b2;color:#fff;font-weight:700;font-size:.95rem;cursor:not-allowed}
+.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.msvp-form button[type=submit]:hover{background:var(--red)}
+.msvp-form button[type=submit]:disabled{background:#9aa3b2;cursor:wait}
+.msvp-form [aria-invalid=true]{border-color:#c0392b}
+.msvp-form .msvp-err{font-size:.82rem!important;color:#b03a2e!important;margin:.3rem 0 0;font-weight:600}
+.msvp-form{position:relative}
+.msvp-hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.msvp-status{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;font-size:.9rem;line-height:1.6}
+.msvp-status--info{background:#eef2f8;border:1px solid #c9d3e3;color:var(--navy)}
+.msvp-status--ok{background:#e8f5ec;border:1px solid #9fd1ae;color:#1d5a2e}
+.msvp-status--err{background:#fdecea;border:1px solid #f1b0a8;color:#7d1f14}
 .msvp-next{list-style:none;counter-reset:msvn}
 .msvp-next li{counter-increment:msvn;position:relative;padding-inline-start:2.3rem;margin-bottom:.9rem;font-size:.9rem;color:var(--muted);line-height:1.6}
 .msvp-next li::before{content:counter(msvn);position:absolute;inset-inline-start:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--cream);border:1px solid var(--border);color:var(--navy);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
@@ -483,10 +493,9 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">İş Ortaklığı Programı</div>
         <h1>Bize müşteri yönlendirin ve <span class="msv__shimmer">%5 komisyon kazanın</span></h1>
-        <p class="msv__hero-sub">İçerik üreticileri, topluluk organizatörleri, emlak danışmanları, sigorta ve taşınma sektörü profesyonelleri, vergi danışmanları ve müşterileri İspanya vizesine ihtiyaç duyan diğer işletmeler için. Siz müşteriyi bize yönlendirirsiniz, göçmenlik ekibimiz dosyayı yürütür; müşterinin dosyası tamamlandığında ödediği tutarın %5’ini kazanırsınız.</p>
+        <p class="msv__hero-sub">İçerik üreticileri, topluluk organizatörleri, emlak danışmanları, sigorta ve taşınma sektörü profesyonelleri, vergi danışmanları ve müşterileri İspanya vizesine ihtiyaç duyan diğer işletmeler için. Siz müşteriyi bize yönlendirirsiniz, göçmenlik ekibimiz dosyayı yürütür; müşterinin dosyası tamamlandığında komisyon kazanırsınız: müşterinin fiilen ödediği tutarın %5’i; yönlendirme hacmine göre daha yüksek oranlar kararlaştırılabilir.</p>
         <div class="msv__btn-group">
           <a href="/tr/become-a-partner" class="msv__btn msv__btn--primary">İş ortağı olmak için başvurun</a>
-          <a href="/tr/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Kazancınızı hesaplayın</a>
         </div>
       </div>
     </div>
@@ -512,7 +521,7 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <ol class="msvp-steps">
         <li><h3>Müşterilerinizi yönlendirin</h3><p>Müşterileriniz, üyeleriniz veya takipçileriniz İspanya vizesine ihtiyaç duyduğunda onlara My Spanish Visa’dan bahsedin. Başvurunuz kabul edildiğinde yönlendirmelerinizin nasıl kaydedileceğini size teyit ederiz.</p></li>
         <li><h3>Dosyayı biz yürütürüz</h3><p>Göçmenlik ekibimiz, müşterinin durumunun ilk incelemesinden başvurusu hakkındaki karara kadar tüm süreci yürütür. Hiçbir evrak işiyle siz uğraşmazsınız.</p></li>
-        <li><h3>Komisyon kazanırsınız</h3><p>Yönlendirdiğiniz müşterinin dosyası tamamlandığında, fiilen ödediği tutarın %5’ini kazanırsınız. Ödemeyi her ay banka havalesiyle, bir yönlendirme dökümüyle birlikte yaparız.</p></li>
+        <li><h3>Komisyon kazanırsınız</h3><p>Yönlendirdiğiniz müşterinin dosyası tamamlandığında komisyon kazanırsınız. Ödemeyi her ay banka havalesiyle, bir yönlendirme dökümüyle birlikte yaparız.</p></li>
       </ol>
     </div>
   </section>
@@ -524,15 +533,14 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <p>Programın temel koşulları. Kabul edilen iş ortaklarına bu koşulları eksiksiz olarak belirleyen bir ortaklık sözleşmesi verilir.</p>
       </div>
       <dl class="msvp-terms">
-        <div><dt>Komisyon</dt><dd>Yönlendirilen müşterinin, indirimi uygulandıktan sonra hizmetlerimiz için fiilen ödediği tutar üzerinden %5 standart komisyon.</dd></div>
-        <div><dt>Müşteri indirimi</dt><dd>Çalışma izinsiz oturum vizesi veya dijital göçebe vizesi başvurusu için yönlendirdiğiniz müşteriler, hizmet ücretimizin son taksitinde %10 indirim alır.</dd></div>
+        <div><dt>Komisyon</dt><dd>Müşterinin fiilen ödediği tutarın %5’i; yönlendirme hacmine göre daha yüksek oranlar kararlaştırılabilir.</dd></div>
+        <div><dt>Müşteri indirimleri</dt><dd>Daha yüksek hacimde müşteri yönlendiren iş ortaklarıyla müşteri indirimleri bireysel olarak kararlaştırılabilir.</dd></div>
         <div><dt>Komisyon ne zaman hak edilir</dt><dd>Yönlendirilen müşterinin dosyası tamamlandığında.</dd></div>
-        <div><dt>Ödeme</dt><dd>Aylık olarak, banka havalesiyle ve komisyona hak kazandıran yönlendirmeleri gösteren bir dökümle. Bir takvim ayında tamamlanan dosyaların komisyonu bir sonraki ay ödenir. Banka bilgilerinizi başvurunuz kabul edildikten sonra isteriz; bu web sitesi üzerinden asla istemeyiz.</dd></div>
-        <div><dt>İadeler</dt><dd>Müşteriye iade edilen hiçbir tutar için komisyon ödenmez.</dd></div>
+        <div><dt>Ödeme</dt><dd>Aylık olarak, banka havalesiyle ve komisyona hak kazandıran yönlendirmeleri gösteren bir dökümle. Bir takvim ayında tamamlanan dosyaların komisyonu bir sonraki ay ödenir.</dd></div>
         <div><dt>Maliyet ve taahhüt</dt><dd>Katılım ücretsizdir. Hedef ve asgari taahhüt yoktur.</dd></div>
         <div><dt>Vize türleri</dt><dd>Sunduğumuz tüm vize türleri komisyona dahildir.</dd></div>
         <div><dt>Münhasırlık</dt><dd>Varsayılan olarak münhasır değildir.</dd></div>
-        <div><dt>Yüksek hacimler</dt><dd>Önemli ve istikrarlı hacimler için farklı komisyon oranları kararlaştırılabilir. Kararlaştırılan her oran ortaklık sözleşmesine kaydedilir.</dd></div>
+        <div><dt>Yüksek hacimler</dt><dd>Yönlendirme hacmine göre kararlaştırılan daha yüksek her oran ortaklık sözleşmesine kaydedilir.</dd></div>
         <div><dt>Neler dahil değildir</dt><dd>Resmî harçlar, sigorta primleri ve diğer üçüncü taraf masrafları hizmet ücretlerimizden ayrıdır ve komisyona dahil edilmez.</dd></div>
       </dl>
     </div>
@@ -564,11 +572,11 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       </div>
       <div class="msvp-cards">
         <div><h3>Müşterileriniz emin ellerde</h3><p>Her dosyayı göçmenlik ekibimiz yürütür; böylece bizi gönül rahatlığıyla önerebilirsiniz.</p></div>
-        <div><h3>Tamamlanan her dosyadan kazanç</h3><p>Sunduğumuz tüm vize türlerinde, müşterinin fiilen ödediği tutarın %5’i.</p></div>
+        <div><h3>Müşterinin fiilen ödediği tutarın %5’ini kazanın</h3><p>Sunduğumuz tüm vize türlerinde. Yönlendirme hacmine göre daha yüksek oranlar kararlaştırılabilir.</p></div>
         <div><h3>Size düşen evrak işi yok</h3><p>Siz tanıştırırsınız. Belgeleri, formları ve müşteriyle takibi biz yürütürüz.</p></div>
         <div><h3>Açık ve düzenli aylık ödemeler</h3><p>Komisyon her ay banka havalesiyle, kapsadığı yönlendirmeleri listeleyen bir dökümle birlikte ödenir.</p></div>
         <div><h3>Ücret yok, hedef yok</h3><p>Katılım ücretsizdir; asgari yönlendirme sayısı ve münhasırlık yoktur.</p></div>
-        <div><h3>Müşterileriniz için indirim</h3><p>Çalışma izinsiz oturum vizesi veya dijital göçebe vizesi başvurusu için yönlendirdiğiniz müşteriler, hizmet ücretimizin son taksitinde %10 indirim alır.</p></div>
+        <div><h3>Müşterileriniz için indirimler</h3><p>Daha yüksek hacimde müşteri yönlendiren iş ortaklarıyla müşteri indirimleri bireysel olarak kararlaştırılabilir.</p></div>
       </div>
     </div>
   </section>
@@ -598,7 +606,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div><h3>Yenileme ve uzatma</h3><p>Çalışma izinsiz oturum yenileme, dijital göçebe oturum yenileme ve öğrenci kalış süresi uzatma.</p></div>
         <div><h3>Oturum yolları</h3><p>Yüksek nitelikli profesyonel izni (PAC ve AB Mavi Kart) ve uzun süreli oturum (ulusal ve AB).</p></div>
       </div>
-      <p class="msvp-small" style="margin-top:1.25rem">Hizmet fiyatlarımızı ve tahmini komisyonunuzu <a href="/tr/partner-earnings-calculator">iş ortağı kazanç hesaplayıcısında</a> görebilirsiniz.</p>
     </div>
   </section>
 
@@ -620,12 +627,12 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <h2>Sık sorulan sorular</h2>
       <details><summary>Kimler iş ortağı olabilir?</summary><div class="msv__faq-body"><p>İçerik üreticileri, topluluk organizatörleri, emlak danışmanları, sigorta acenteleri ve şirketleri, taşınma ve nakliyat şirketleri, vergi danışmanları ve müşterileri İspanya vizesine ihtiyaç duyan diğer tüm işletmeler. Bir iş ortağını kabul etmeden önce her başvuruyu inceleriz.</p></div></details>
       <details><summary>Katılmak ücretli mi?</summary><div class="msv__faq-body"><p>Hayır. Programa katılım ücretsizdir; hedef ve asgari taahhüt yoktur.</p></div></details>
-      <details><summary>Yönlendirdiğim müşteriler ne kazanır?</summary><div class="msv__faq-body"><p>Çalışma izinsiz oturum vizesi veya dijital göçebe vizesi başvurusu için hizmet ücretimizin son taksitinde %10 indirim. Dosyalarını baştan sona göçmenlik ekibimiz yürütür.</p></div></details>
-      <details><summary>Komisyonum nasıl hesaplanır?</summary><div class="msv__faq-body"><p>Standart komisyon, yönlendirilen müşterinin indirimi uygulandıktan sonra hizmetlerimiz için fiilen ödediği tutarın %5’idir. Resmî harçlar, sigorta primleri ve diğer üçüncü taraf masrafları hizmet ücretlerimizden ayrıdır ve dahil edilmez.</p></div></details>
-      <details><summary>Ödemem ne zaman ve nasıl yapılır?</summary><div class="msv__faq-body"><p>Komisyon, yönlendirilen müşterinin dosyası tamamlandığında kazanılır. Bir takvim ayında tamamlanan dosyaların komisyonu bir sonraki ay, komisyona hak kazandıran yönlendirmeleri gösteren bir dökümle birlikte banka havalesiyle ödenir. Müşteriye iade edilen hiçbir tutar için komisyon ödenmez.</p></div></details>
+      <details><summary>Yönlendirdiğim müşteriler ne kazanır?</summary><div class="msv__faq-body"><p>Göçmenlik ekibimiz dosyalarını baştan sona yürütür. Daha yüksek hacimde müşteri yönlendiren iş ortaklarıyla müşteri indirimleri bireysel olarak kararlaştırılabilir.</p></div></details>
+      <details><summary>Komisyonum nasıl hesaplanır?</summary><div class="msv__faq-body"><p>Komisyon, müşterinin fiilen ödediği tutarın %5’idir; yönlendirme hacmine göre daha yüksek oranlar kararlaştırılabilir. Resmî harçlar, sigorta primleri ve diğer üçüncü taraf masrafları hizmet ücretlerimizden ayrıdır ve dahil edilmez.</p></div></details>
+      <details><summary>Ödemem ne zaman ve nasıl yapılır?</summary><div class="msv__faq-body"><p>Komisyon, yönlendirilen müşterinin dosyası tamamlandığında hak edilir. Bir takvim ayında tamamlanan dosyaların komisyonu, komisyona hak kazandıran yönlendirmeleri gösteren bir dökümle birlikte bir sonraki ay banka havalesiyle ödenir.</p></div></details>
       <details><summary>Herhangi bir evrak işiyle uğraşmam gerekir mi?</summary><div class="msv__faq-body"><p>Hayır. Siz müşteriyi tanıştırırsınız; göçmenlik ekibimiz dosyayı yürütür.</p></div></details>
       <details><summary>Yönlendirmelerim nasıl takip edilir?</summary><div class="msv__faq-body"><p>Yönlendirilen müşterinin dosyasını kabul etmeden önce, programa katılırken sizinle kararlaştırdığımız şekilde her yönlendirmeyi manuel olarak kaydederiz. İş ortağı paneli hazırlanıyor; panel kullanıma açılana kadar, komisyona hak kazandıran yönlendirmeleriniz aylık dökümünüzde listelenir.</p></div></details>
-      <details><summary>Program münhasır mı?</summary><div class="msv__faq-body"><p>Hayır. İş ortaklıkları varsayılan olarak münhasır değildir. Önemli ve istikrarlı hacimler için farklı komisyon oranları kararlaştırılabilir ve bu oranlar ortaklık sözleşmesine kaydedilir.</p></div></details>
+      <details><summary>Program münhasır mı?</summary><div class="msv__faq-body"><p>Hayır. İş ortaklıkları varsayılan olarak münhasır değildir.</p></div></details>
     </div>
   </div>
 
@@ -635,7 +642,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <p>Bize işletmenizi ve birlikte çalıştığınız kişileri anlatın. Erişim vermeden önce her başvuruyu inceleriz.</p>
       <div class="msv__btn-group">
         <a href="/tr/become-a-partner" class="msv__btn msv__btn--primary">İş ortağı olmak için başvurun</a>
-        <a href="/tr/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Kazancınızı hesaplayın</a>
       </div>
     </div>
   </section>

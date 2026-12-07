@@ -43,6 +43,9 @@ RewriteRule ^(?:MSV_AboutUs_SEO_Schema(?:\.html)?|_cta_fix_log\.txt|_wrap_log\.t
 
 # 4b2) Old duplicate home page (homepage.html, no canonical, no known references or search use) -> the home page.
 RewriteRule ^homepage(?:\.html)?/?$ / [R=301,L]
+# partner earnings calculator retired 7 Dec 2026 -> partner programme page (same language)
+RewriteRule ^(es|fr|pt-br|ru|ar|tr|fa|zh-cn|zh-tw)/partner-earnings-calculator(?:\.html)?/?$ /$1/partner-programme [R=301,L]
+RewriteRule ^partner-earnings-calculator(?:\.html)?/?$ /partner-programme [R=301,L]
 
 # 4c) Build partials, templates and schema working files: never public pages. 410 Gone (extensionless and .html).
 #     Files stay in the repo; no page or script loads them at runtime (checked 23 Nov 2026).

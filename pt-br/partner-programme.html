@@ -16,7 +16,7 @@
   <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Programa de parceiros: indique clientes e ganhe 5% de comissão | My Spanish Visa</title>
-  <meta name="description" content="Participe do programa de parceiros da My Spanish Visa. Ganhe 5% de comissão, paga mensalmente; clientes indicados para o visto não lucrativo ou de nômade digital ganham 10% de desconto na última parcela. A adesão é gratuita.">
+  <meta name="description" content="Participe do programa de parceiros da My Spanish Visa. Ganhe 5% do valor que seus clientes indicados pagam, em todas as vias de visto que oferecemos, com pagamento mensal. Participação gratuita.">
   <link rel="canonical" href="https://www.myspanishvisa.com/pt-br/partner-programme">
   <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/partner-programme">
@@ -32,7 +32,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myspanishvisa.com/pt-br/partner-programme">
   <meta property="og:title" content="Programa de parceiros: indique clientes e ganhe 5% de comissão | My Spanish Visa">
-  <meta property="og:description" content="Participe do programa de parceiros da My Spanish Visa. Ganhe 5% de comissão, paga mensalmente; clientes indicados para o visto não lucrativo ou de nômade digital ganham 10% de desconto na última parcela. A adesão é gratuita.">
+  <meta property="og:description" content="Participe do programa de parceiros da My Spanish Visa. Ganhe 5% do valor que seus clientes indicados pagam, em todas as vias de visto que oferecemos, com pagamento mensal. Participação gratuita.">
   <meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@myspanishvisa">
   <meta name="twitter:title" content="Programa de parceiros: indique clientes e ganhe 5% de comissão | My Spanish Visa">
-  <meta name="twitter:description" content="Participe do programa de parceiros da My Spanish Visa. Ganhe 5% de comissão, paga mensalmente; clientes indicados para o visto não lucrativo ou de nômade digital ganham 10% de desconto na última parcela. A adesão é gratuita.">
+  <meta name="twitter:description" content="Participe do programa de parceiros da My Spanish Visa. Ganhe 5% do valor que seus clientes indicados pagam, em todas as vias de visto que oferecemos, com pagamento mensal. Participação gratuita.">
   <meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <script type="application/ld+json">
 {
@@ -51,7 +51,7 @@
    "@id": "https://www.myspanishvisa.com/pt-br/partner-programme#webpage",
    "url": "https://www.myspanishvisa.com/pt-br/partner-programme",
    "name": "Programa de parceiros",
-   "description": "Participe do programa de parceiros da My Spanish Visa. Ganhe 5% de comissão, paga mensalmente; clientes indicados para o visto não lucrativo ou de nômade digital ganham 10% de desconto na última parcela. A adesão é gratuita.",
+   "description": "Participe do programa de parceiros da My Spanish Visa. Ganhe 5% do valor que seus clientes indicados pagam, em todas as vias de visto que oferecemos, com pagamento mensal. Participação gratuita.",
    "inLanguage": "pt-BR",
    "isPartOf": {
     "@id": "https://www.myspanishvisa.com/pt-br/#website"
@@ -286,7 +286,17 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
 .msvp-form input:focus,.msvp-form select:focus,.msvp-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(12,25,48,.08)}
 .msvp-form textarea{min-height:120px;resize:vertical}
 .msvp-form .msvp-hint{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}
-.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:#9aa3b2;color:#fff;font-weight:700;font-size:.95rem;cursor:not-allowed}
+.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.msvp-form button[type=submit]:hover{background:var(--red)}
+.msvp-form button[type=submit]:disabled{background:#9aa3b2;cursor:wait}
+.msvp-form [aria-invalid=true]{border-color:#c0392b}
+.msvp-form .msvp-err{font-size:.82rem!important;color:#b03a2e!important;margin:.3rem 0 0;font-weight:600}
+.msvp-form{position:relative}
+.msvp-hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.msvp-status{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;font-size:.9rem;line-height:1.6}
+.msvp-status--info{background:#eef2f8;border:1px solid #c9d3e3;color:var(--navy)}
+.msvp-status--ok{background:#e8f5ec;border:1px solid #9fd1ae;color:#1d5a2e}
+.msvp-status--err{background:#fdecea;border:1px solid #f1b0a8;color:#7d1f14}
 .msvp-next{list-style:none;counter-reset:msvn}
 .msvp-next li{counter-increment:msvn;position:relative;padding-inline-start:2.3rem;margin-bottom:.9rem;font-size:.9rem;color:var(--muted);line-height:1.6}
 .msvp-next li::before{content:counter(msvn);position:absolute;inset-inline-start:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--cream);border:1px solid var(--border);color:var(--navy);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
@@ -483,10 +493,9 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">Programa de parceiros</div>
         <h1>Indique clientes para nós e <span class="msv__shimmer">ganhe 5% de comissão</span></h1>
-        <p class="msv__hero-sub">Para criadores de conteúdo, organizadores de comunidades, corretores de imóveis, profissionais de seguros e de mudança internacional, consultores tributários e outras empresas cujos clientes precisam de um visto espanhol. Você apresenta o cliente, nossa equipe de imigração cuida do caso e você recebe 5% do valor que o cliente paga quando o caso dele é concluído.</p>
+        <p class="msv__hero-sub">Para criadores de conteúdo, organizadores de comunidades, corretores de imóveis, profissionais de seguros e de mudança internacional, consultores tributários e outras empresas cujos clientes precisam de um visto espanhol. Você apresenta o cliente, nossa equipe de imigração cuida do caso e você recebe uma comissão quando o caso dele é concluído: 5% do valor que o cliente efetivamente paga; taxas mais altas podem ser acordadas conforme o volume de indicações.</p>
         <div class="msv__btn-group">
           <a href="/pt-br/become-a-partner" class="msv__btn msv__btn--primary">Candidate-se para ser parceiro</a>
-          <a href="/pt-br/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Estime seus ganhos</a>
         </div>
       </div>
     </div>
@@ -512,7 +521,7 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <ol class="msvp-steps">
         <li><h3>Apresente seus clientes</h3><p>Fale da My Spanish Visa para seus clientes, membros ou seguidores quando eles precisarem de um visto espanhol. Quando sua candidatura for aceita, confirmamos como suas indicações serão registradas.</p></li>
         <li><h3>Nós cuidamos do caso</h3><p>Nossa equipe de imigração acompanha o cliente desde a primeira análise da situação dele até a decisão sobre o pedido. Você não precisa lidar com nenhuma papelada.</p></li>
-        <li><h3>Você recebe a comissão</h3><p>Quando o caso de um cliente indicado é concluído, você recebe 5% do valor que ele efetivamente pagou. Pagamos mensalmente por transferência bancária, com um extrato de indicações.</p></li>
+        <li><h3>Você recebe a comissão</h3><p>Quando o caso de um cliente indicado é concluído, você recebe uma comissão. Pagamos mensalmente por transferência bancária, com um extrato de indicações.</p></li>
       </ol>
     </div>
   </section>
@@ -524,15 +533,14 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <p>As principais condições do programa. Os parceiros aceitos recebem um contrato de afiliação que as apresenta por completo.</p>
       </div>
       <dl class="msvp-terms">
-        <div><dt>Comissão</dt><dd>Comissão padrão de 5% sobre o valor que o cliente indicado efetivamente paga pelos nossos serviços, após o desconto dele.</dd></div>
-        <div><dt>Desconto para o cliente</dt><dd>Os clientes que você indicar para um pedido de visto de residência não lucrativa ou de visto de nômade digital ganham 10% de desconto na última parcela da nossa tarifa de serviço.</dd></div>
+        <div><dt>Comissão</dt><dd>5% do valor que o cliente efetivamente paga; taxas mais altas podem ser acordadas conforme o volume de indicações.</dd></div>
+        <div><dt>Descontos para clientes</dt><dd>Descontos para clientes podem ser acordados individualmente com parceiros que indicam volumes maiores.</dd></div>
         <div><dt>Quando a comissão é gerada</dt><dd>Quando o caso do cliente indicado é concluído.</dd></div>
-        <div><dt>Pagamento</dt><dd>Mensalmente, por transferência bancária, com um extrato que identifica as indicações elegíveis. A comissão dos casos concluídos em um mês civil é paga no mês seguinte. Pedimos seus dados bancários depois que sua candidatura for aceita, nunca por este site.</dd></div>
-        <div><dt>Reembolsos</dt><dd>Não é devida comissão sobre nenhum valor reembolsado ao cliente.</dd></div>
+        <div><dt>Pagamento</dt><dd>Mensalmente, por transferência bancária, com um extrato que identifica as indicações elegíveis. A comissão dos casos concluídos em um mês civil é paga no mês seguinte.</dd></div>
         <div><dt>Custo e compromisso</dt><dd>Participação gratuita. Sem metas e sem compromisso mínimo.</dd></div>
         <div><dt>Vias de visto</dt><dd>Todas as vias de visto que oferecemos contam para a comissão.</dd></div>
         <div><dt>Exclusividade</dt><dd>Sem exclusividade, por padrão.</dd></div>
-        <div><dt>Volumes maiores</dt><dd>Taxas de comissão diferentes podem ser acordadas para um volume significativo e constante. Qualquer taxa acordada fica registrada no contrato de afiliação.</dd></div>
+        <div><dt>Volumes maiores</dt><dd>Qualquer taxa mais alta acordada conforme o volume de indicações fica registrada no contrato de afiliação.</dd></div>
         <div><dt>O que não está incluído</dt><dd>Taxas oficiais, prêmios de seguro e outros custos de terceiros são separados das nossas tarifas de serviço e não contam para a comissão.</dd></div>
       </dl>
     </div>
@@ -564,11 +572,11 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       </div>
       <div class="msvp-cards">
         <div><h3>Seus clientes em boas mãos</h3><p>Nossa equipe de imigração cuida de cada caso, então você pode nos recomendar com confiança.</p></div>
-        <div><h3>Ganhe em cada caso concluído</h3><p>5% do valor que o cliente efetivamente paga, em todas as vias de visto que oferecemos.</p></div>
+        <div><h3>Ganhe 5% do valor que o cliente efetivamente paga</h3><p>Em todas as vias de visto que oferecemos. Taxas mais altas podem ser acordadas conforme o volume de indicações.</p></div>
         <div><h3>Nenhuma papelada para você</h3><p>Você faz a apresentação. Nós cuidamos dos documentos, dos formulários e do acompanhamento com o cliente.</p></div>
         <div><h3>Pagamentos mensais claros</h3><p>A comissão é paga mensalmente por transferência bancária, com um extrato que lista as indicações cobertas.</p></div>
         <div><h3>Sem custo, sem metas</h3><p>Participação gratuita, sem número mínimo de indicações e sem exclusividade.</p></div>
-        <div><h3>Um desconto para seus clientes</h3><p>Os clientes que você indicar para um pedido de visto de residência não lucrativa ou de visto de nômade digital ganham 10% de desconto na última parcela da nossa tarifa de serviço.</p></div>
+        <div><h3>Descontos para seus clientes</h3><p>Descontos para clientes podem ser acordados individualmente com parceiros que indicam volumes maiores.</p></div>
       </div>
     </div>
   </section>
@@ -598,7 +606,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div><h3>Renovações e prorrogações</h3><p>Renovação da residência não lucrativa, renovação da residência de nômade digital e prorrogação da estadia de estudos.</p></div>
         <div><h3>Vias de residência</h3><p>Profissional altamente qualificado (PAC e Cartão Azul UE) e residência de longa duração (nacional e UE).</p></div>
       </div>
-      <p class="msvp-small" style="margin-top:1.25rem">Veja os preços dos nossos serviços e uma estimativa da sua comissão na <a href="/pt-br/partner-earnings-calculator">calculadora de ganhos do parceiro</a>.</p>
     </div>
   </section>
 
@@ -620,12 +627,12 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <h2>Perguntas frequentes</h2>
       <details><summary>Quem pode ser parceiro?</summary><div class="msv__faq-body"><p>Criadores de conteúdo, organizadores de comunidades, corretores de imóveis, corretores e empresas de seguros, empresas de relocation e de mudanças, consultores tributários e qualquer outra empresa cujos clientes precisem de um visto espanhol. Analisamos cada candidatura antes de aceitar um parceiro.</p></div></details>
       <details><summary>Custa algo para participar?</summary><div class="msv__faq-body"><p>Não. A participação no programa é gratuita, sem metas e sem compromisso mínimo.</p></div></details>
-      <details><summary>O que ganham os clientes que eu indicar?</summary><div class="msv__faq-body"><p>Para um pedido de visto de residência não lucrativa ou de visto de nômade digital, 10% de desconto na última parcela da nossa tarifa de serviço. Nossa equipe de imigração cuida do caso deles do início ao fim.</p></div></details>
-      <details><summary>Como minha comissão é calculada?</summary><div class="msv__faq-body"><p>A comissão padrão é de 5% do valor que o cliente indicado efetivamente paga pelos nossos serviços, após o desconto dele. Taxas oficiais, prêmios de seguro e outros custos de terceiros são separados das nossas tarifas de serviço e não estão incluídos.</p></div></details>
-      <details><summary>Quando e como eu recebo?</summary><div class="msv__faq-body"><p>A comissão é devida quando o caso do cliente indicado é concluído. A comissão dos casos concluídos em um mês civil é paga no mês seguinte por transferência bancária, com um extrato que identifica as indicações elegíveis. Não é devida comissão sobre nenhum valor reembolsado ao cliente.</p></div></details>
+      <details><summary>O que ganham os clientes que eu indicar?</summary><div class="msv__faq-body"><p>Nossa equipe de imigração cuida do caso deles do início ao fim. Descontos para clientes podem ser acordados individualmente com parceiros que indicam volumes maiores.</p></div></details>
+      <details><summary>Como minha comissão é calculada?</summary><div class="msv__faq-body"><p>A comissão é de 5% do valor que o cliente efetivamente paga; taxas mais altas podem ser acordadas conforme o volume de indicações. Taxas oficiais, prêmios de seguro e outros custos de terceiros são separados das nossas tarifas de serviço e não estão incluídos.</p></div></details>
+      <details><summary>Quando e como eu recebo?</summary><div class="msv__faq-body"><p>A comissão é gerada quando o caso do cliente indicado é concluído. A comissão dos casos concluídos em um mês civil é paga no mês seguinte por transferência bancária, com um extrato que identifica as indicações elegíveis.</p></div></details>
       <details><summary>Preciso lidar com alguma papelada?</summary><div class="msv__faq-body"><p>Não. Você apresenta o cliente; nossa equipe de imigração cuida do caso.</p></div></details>
       <details><summary>Como minhas indicações são acompanhadas?</summary><div class="msv__faq-body"><p>Registramos cada indicação manualmente, conforme combinado com você ao entrar no programa, antes de aceitarmos o caso do cliente indicado. O painel do parceiro está em implantação; enquanto ele não estiver disponível, seu extrato mensal lista suas indicações elegíveis.</p></div></details>
-      <details><summary>O programa é exclusivo?</summary><div class="msv__faq-body"><p>Não. As parcerias não são exclusivas, por padrão. Taxas de comissão diferentes podem ser acordadas para um volume significativo e constante e ficam registradas no contrato de afiliação.</p></div></details>
+      <details><summary>O programa é exclusivo?</summary><div class="msv__faq-body"><p>Não. As parcerias não são exclusivas, por padrão.</p></div></details>
     </div>
   </div>
 
@@ -635,7 +642,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <p>Conte-nos sobre sua empresa e as pessoas com quem você trabalha. Analisamos cada candidatura antes de liberar o acesso.</p>
       <div class="msv__btn-group">
         <a href="/pt-br/become-a-partner" class="msv__btn msv__btn--primary">Candidate-se para ser parceiro</a>
-        <a href="/pt-br/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Estime seus ganhos</a>
       </div>
     </div>
   </section>

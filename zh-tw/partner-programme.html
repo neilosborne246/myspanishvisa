@@ -16,7 +16,7 @@
   <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>合作夥伴計畫：推薦客戶，賺取5%佣金 | My Spanish Visa</title>
-  <meta name="description" content="加入My Spanish Visa合作夥伴計畫。賺取5%的佣金，按月支付；為非營利居留簽證或數位遊牧簽證推薦的客戶可在最後一期款項享有10%的折扣。免費加入。">
+  <meta name="description" content="加入 My Spanish Visa 合作夥伴計畫。您推薦的客戶所付金額的5%歸您所有，適用於我們提供的所有簽證途徑，按月支付。免費加入。">
   <link rel="canonical" href="https://www.myspanishvisa.com/zh-tw/partner-programme">
   <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/partner-programme">
@@ -32,7 +32,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myspanishvisa.com/zh-tw/partner-programme">
   <meta property="og:title" content="合作夥伴計畫：推薦客戶，賺取5%佣金 | My Spanish Visa">
-  <meta property="og:description" content="加入My Spanish Visa合作夥伴計畫。賺取5%的佣金，按月支付；為非營利居留簽證或數位遊牧簽證推薦的客戶可在最後一期款項享有10%的折扣。免費加入。">
+  <meta property="og:description" content="加入 My Spanish Visa 合作夥伴計畫。您推薦的客戶所付金額的5%歸您所有，適用於我們提供的所有簽證途徑，按月支付。免費加入。">
   <meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@myspanishvisa">
   <meta name="twitter:title" content="合作夥伴計畫：推薦客戶，賺取5%佣金 | My Spanish Visa">
-  <meta name="twitter:description" content="加入My Spanish Visa合作夥伴計畫。賺取5%的佣金，按月支付；為非營利居留簽證或數位遊牧簽證推薦的客戶可在最後一期款項享有10%的折扣。免費加入。">
+  <meta name="twitter:description" content="加入 My Spanish Visa 合作夥伴計畫。您推薦的客戶所付金額的5%歸您所有，適用於我們提供的所有簽證途徑，按月支付。免費加入。">
   <meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <script type="application/ld+json">
 {
@@ -51,7 +51,7 @@
    "@id": "https://www.myspanishvisa.com/zh-tw/partner-programme#webpage",
    "url": "https://www.myspanishvisa.com/zh-tw/partner-programme",
    "name": "合作夥伴計畫",
-   "description": "加入My Spanish Visa合作夥伴計畫。賺取5%的佣金，按月支付；為非營利居留簽證或數位遊牧簽證推薦的客戶可在最後一期款項享有10%的折扣。免費加入。",
+   "description": "加入 My Spanish Visa 合作夥伴計畫。您推薦的客戶所付金額的5%歸您所有，適用於我們提供的所有簽證途徑，按月支付。免費加入。",
    "inLanguage": "zh-TW",
    "isPartOf": {
     "@id": "https://www.myspanishvisa.com/zh-tw/#website"
@@ -286,7 +286,17 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
 .msvp-form input:focus,.msvp-form select:focus,.msvp-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(12,25,48,.08)}
 .msvp-form textarea{min-height:120px;resize:vertical}
 .msvp-form .msvp-hint{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}
-.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:#9aa3b2;color:#fff;font-weight:700;font-size:.95rem;cursor:not-allowed}
+.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.msvp-form button[type=submit]:hover{background:var(--red)}
+.msvp-form button[type=submit]:disabled{background:#9aa3b2;cursor:wait}
+.msvp-form [aria-invalid=true]{border-color:#c0392b}
+.msvp-form .msvp-err{font-size:.82rem!important;color:#b03a2e!important;margin:.3rem 0 0;font-weight:600}
+.msvp-form{position:relative}
+.msvp-hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.msvp-status{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;font-size:.9rem;line-height:1.6}
+.msvp-status--info{background:#eef2f8;border:1px solid #c9d3e3;color:var(--navy)}
+.msvp-status--ok{background:#e8f5ec;border:1px solid #9fd1ae;color:#1d5a2e}
+.msvp-status--err{background:#fdecea;border:1px solid #f1b0a8;color:#7d1f14}
 .msvp-next{list-style:none;counter-reset:msvn}
 .msvp-next li{counter-increment:msvn;position:relative;padding-inline-start:2.3rem;margin-bottom:.9rem;font-size:.9rem;color:var(--muted);line-height:1.6}
 .msvp-next li::before{content:counter(msvn);position:absolute;inset-inline-start:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--cream);border:1px solid var(--border);color:var(--navy);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
@@ -483,10 +493,9 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">合作夥伴計畫</div>
         <h1>向我們推薦客戶，<span class="msv__shimmer">賺取5%佣金</span></h1>
-        <p class="msv__hero-sub">適合創作者、社群組織者、房地產仲介、保險與搬遷專業人士、稅務顧問，以及其他客戶需要西班牙簽證的企業。您負責介紹客戶，我們的移民團隊處理案件，客戶案件完成後，您即可獲得客戶支付金額的5%。</p>
+        <p class="msv__hero-sub">適合創作者、社群組織者、房地產仲介、保險與搬遷專業人士、稅務顧問，以及其他客戶需要西班牙簽證的企業。您負責介紹客戶，我們的移民團隊處理案件，客戶案件完成後，您即可獲得佣金：客戶實際支付金額的5%；可依推薦量議定更高的比例。</p>
         <div class="msv__btn-group">
           <a href="/zh-tw/become-a-partner" class="msv__btn msv__btn--primary">申請成為合作夥伴</a>
-          <a href="/zh-tw/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">試算您的收益</a>
         </div>
       </div>
     </div>
@@ -512,7 +521,7 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <ol class="msvp-steps">
         <li><h3>介紹您的客戶</h3><p>當您的客戶、會員或追蹤者需要西班牙簽證時，向他們介紹 My Spanish Visa。您的申請獲准後，我們會確認您的推薦如何記錄。</p></li>
         <li><h3>我們處理案件</h3><p>我們的移民團隊從初步審查客戶情況，一路協助到申請結果出爐。您不需要處理任何文書作業。</p></li>
-        <li><h3>您賺取佣金</h3><p>被推薦客戶的案件完成後，您即可獲得其實際支付金額的5%。我們每月以銀行轉帳支付，並附上推薦對帳單。</p></li>
+        <li><h3>您賺取佣金</h3><p>被推薦客戶的案件完成後，您即可獲得佣金。我們每月以銀行轉帳支付，並附上推薦對帳單。</p></li>
       </ol>
     </div>
   </section>
@@ -524,15 +533,14 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <p>本計畫的主要條款。獲准加入的合作夥伴將收到完整載明這些條款的合作協議。</p>
       </div>
       <dl class="msvp-terms">
-        <div><dt>佣金</dt><dd>標準佣金為被推薦客戶就我們的服務實際支付金額（扣除其折扣後）的5%。</dd></div>
-        <div><dt>客戶折扣</dt><dd>您為非營利居留簽證或數位遊牧簽證申請推薦的客戶，可在我們服務費的最後一期款項享有10%的折扣。</dd></div>
+        <div><dt>佣金</dt><dd>客戶實際支付金額的5%；可依推薦量議定更高的比例。</dd></div>
+        <div><dt>客戶折扣</dt><dd>對於推薦量較大的合作夥伴，可個別議定客戶折扣。</dd></div>
         <div><dt>佣金何時成立</dt><dd>被推薦客戶的案件完成時。</dd></div>
-        <div><dt>付款</dt><dd>每月以銀行轉帳支付，並附有列出符合資格推薦的對帳單。於某一日曆月內完成的案件，其佣金於次月支付。我們會在您的申請獲准後索取您的銀行資料，絕不透過本網站收集。</dd></div>
-        <div><dt>退款</dt><dd>退還給客戶的任何金額均不計佣金。</dd></div>
+        <div><dt>付款</dt><dd>每月以銀行轉帳支付，並附有列出符合資格推薦的對帳單。於某一日曆月內完成的案件，其佣金於次月支付。</dd></div>
         <div><dt>費用與承諾</dt><dd>免費加入。沒有業績目標，也沒有最低承諾。</dd></div>
         <div><dt>簽證途徑</dt><dd>我們提供的所有簽證途徑皆可計入佣金。</dd></div>
         <div><dt>獨家性</dt><dd>預設為非獨家合作。</dd></div>
-        <div><dt>較大業務量</dt><dd>若業務量大且穩定，可另行議定不同的佣金比例。任何議定的比例都會載明於合作協議中。</dd></div>
+        <div><dt>較大業務量</dt><dd>依推薦量議定的任何更高比例都會載明於合作協議中。</dd></div>
         <div><dt>不包含的項目</dt><dd>政府規費、保險費及其他第三方費用與我們的服務費分開計算，不計入佣金。</dd></div>
       </dl>
     </div>
@@ -564,11 +572,11 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       </div>
       <div class="msvp-cards">
         <div><h3>您的客戶交給我們，盡可放心</h3><p>每個案件都由我們的移民團隊處理，您可以放心推薦我們。</p></div>
-        <div><h3>每完成一件案件即可賺取佣金</h3><p>客戶實際支付金額的5%，適用於我們提供的所有簽證途徑。</p></div>
+        <div><h3>賺取客戶實際支付金額的5%</h3><p>適用於我們提供的所有簽證途徑。可依推薦量議定更高的比例。</p></div>
         <div><h3>您無需處理文書作業</h3><p>您負責介紹。文件、表格以及與客戶的後續聯繫，都由我們處理。</p></div>
         <div><h3>清楚透明的每月付款</h3><p>佣金每月以銀行轉帳支付，並附上列出所涵蓋推薦的對帳單。</p></div>
         <div><h3>零費用，無業績目標</h3><p>免費加入，沒有最低推薦數量要求，也非獨家合作。</p></div>
-        <div><h3>為您的客戶提供折扣</h3><p>您為非營利居留簽證或數位遊牧簽證申請推薦的客戶，可在我們服務費的最後一期款項享有10%的折扣。</p></div>
+        <div><h3>為您的客戶提供折扣</h3><p>對於推薦量較大的合作夥伴，可個別議定客戶折扣。</p></div>
       </div>
     </div>
   </section>
@@ -598,7 +606,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div><h3>續簽與延期</h3><p>非營利居留續簽、數位遊牧居留續簽與學生居留延期。</p></div>
         <div><h3>居留途徑</h3><p>高素質專業人才許可（PAC 與歐盟藍卡）與長期居留（國家與歐盟）。</p></div>
       </div>
-      <p class="msvp-small" style="margin-top:1.25rem">在<a href="/zh-tw/partner-earnings-calculator">合作夥伴收益計算器</a>中查看我們的服務價格與您的佣金估算。</p>
     </div>
   </section>
 
@@ -620,12 +627,12 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <h2>常見問題</h2>
       <details><summary>誰可以成為合作夥伴？</summary><div class="msv__faq-body"><p>創作者、社群組織者、房地產仲介、保險經紀人與保險公司、搬遷與搬家公司、稅務顧問，以及任何客戶需要西班牙簽證的其他企業。在接受合作夥伴之前，我們會審核每一份申請。</p></div></details>
       <details><summary>加入需要付費嗎？</summary><div class="msv__faq-body"><p>不需要。本計畫免費加入，沒有業績目標，也沒有最低承諾。</p></div></details>
-      <details><summary>我推薦的客戶可以獲得什麼？</summary><div class="msv__faq-body"><p>非營利居留簽證或數位遊牧簽證申請，可在我們服務費的最後一期款項享有10%的折扣。我們的移民團隊會從頭到尾處理他們的案件。</p></div></details>
-      <details><summary>我的佣金如何計算？</summary><div class="msv__faq-body"><p>標準佣金為被推薦客戶就我們的服務實際支付金額（扣除其折扣後）的5%。政府規費、保險費及其他第三方費用與我們的服務費分開計算，不包含在內。</p></div></details>
-      <details><summary>何時以及如何付款給我？</summary><div class="msv__faq-body"><p>被推薦客戶的案件完成後即產生佣金。於某一日曆月內完成的案件，其佣金於次月以銀行轉帳支付，並附有列出符合資格推薦的對帳單。退還給客戶的任何金額均不計佣金。</p></div></details>
+      <details><summary>我推薦的客戶可以獲得什麼？</summary><div class="msv__faq-body"><p>我們的移民團隊從頭到尾處理他們的案件。對於推薦量較大的合作夥伴，可個別議定客戶折扣。</p></div></details>
+      <details><summary>我的佣金如何計算？</summary><div class="msv__faq-body"><p>佣金為客戶實際支付金額的5%；可依推薦量議定更高的比例。政府規費、保險費及其他第三方費用與我們的服務費分開計算，不包含在內。</p></div></details>
+      <details><summary>何時以及如何付款給我？</summary><div class="msv__faq-body"><p>佣金於被推薦客戶的案件完成時成立。於某一日曆月內完成的案件，其佣金於次月以銀行轉帳支付，並附有列出符合資格推薦的對帳單。</p></div></details>
       <details><summary>我需要處理任何文書作業嗎？</summary><div class="msv__faq-body"><p>不需要。您負責介紹客戶，我們的移民團隊處理案件。</p></div></details>
       <details><summary>我的推薦如何追蹤？</summary><div class="msv__faq-body"><p>在接受被推薦客戶的案件之前，我們會依照您加入時與您約定的方式，以人工記錄每一筆推薦。合作夥伴後台正在建置中；在其啟用之前，您的每月對帳單會列出您符合資格的推薦。</p></div></details>
-      <details><summary>本計畫是獨家的嗎？</summary><div class="msv__faq-body"><p>不是。合作預設為非獨家。若業務量大且穩定，可另行議定不同的佣金比例，並載明於合作協議中。</p></div></details>
+      <details><summary>本計畫是獨家的嗎？</summary><div class="msv__faq-body"><p>不是。合作預設為非獨家。</p></div></details>
     </div>
   </div>
 
@@ -635,7 +642,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <p>請介紹您的業務以及您服務的對象。在開通權限之前，我們會審核每一份申請。</p>
       <div class="msv__btn-group">
         <a href="/zh-tw/become-a-partner" class="msv__btn msv__btn--primary">申請成為合作夥伴</a>
-        <a href="/zh-tw/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">試算您的收益</a>
       </div>
     </div>
   </section>

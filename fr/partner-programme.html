@@ -16,7 +16,7 @@
   <link rel="dns-prefetch" href="https://dashboard.myspanishvisa.com">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Programme partenaires : recommandez des clients et gagnez 5 % de commission | My Spanish Visa</title>
-  <meta name="description" content="Rejoignez le programme partenaires de My Spanish Visa. Touchez 5 % de commission, versée chaque mois ; les clients recommandés pour un visa non lucratif ou nomade numérique bénéficient de 10 % de réduction sur le dernier versement. Inscription gratuite.">
+  <meta name="description" content="Rejoignez le programme partenaires de My Spanish Visa. Gagnez 5 % du montant payé par les clients que vous recommandez, pour toutes nos voies de visa, avec un versement mensuel. Inscription gratuite.">
   <link rel="canonical" href="https://www.myspanishvisa.com/fr/partner-programme">
   <link rel="alternate" hreflang="en" href="https://www.myspanishvisa.com/partner-programme">
   <link rel="alternate" hreflang="es" href="https://www.myspanishvisa.com/es/partner-programme">
@@ -32,7 +32,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.myspanishvisa.com/fr/partner-programme">
   <meta property="og:title" content="Programme partenaires : recommandez des clients et gagnez 5 % de commission | My Spanish Visa">
-  <meta property="og:description" content="Rejoignez le programme partenaires de My Spanish Visa. Touchez 5 % de commission, versée chaque mois ; les clients recommandés pour un visa non lucratif ou nomade numérique bénéficient de 10 % de réduction sur le dernier versement. Inscription gratuite.">
+  <meta property="og:description" content="Rejoignez le programme partenaires de My Spanish Visa. Gagnez 5 % du montant payé par les clients que vous recommandez, pour toutes nos voies de visa, avec un versement mensuel. Inscription gratuite.">
   <meta property="og:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -40,7 +40,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@myspanishvisa">
   <meta name="twitter:title" content="Programme partenaires : recommandez des clients et gagnez 5 % de commission | My Spanish Visa">
-  <meta name="twitter:description" content="Rejoignez le programme partenaires de My Spanish Visa. Touchez 5 % de commission, versée chaque mois ; les clients recommandés pour un visa non lucratif ou nomade numérique bénéficient de 10 % de réduction sur le dernier versement. Inscription gratuite.">
+  <meta name="twitter:description" content="Rejoignez le programme partenaires de My Spanish Visa. Gagnez 5 % du montant payé par les clients que vous recommandez, pour toutes nos voies de visa, avec un versement mensuel. Inscription gratuite.">
   <meta name="twitter:image" content="https://www.myspanishvisa.com/assets/images/og/og-myspanishvisa-default.jpg">
   <script type="application/ld+json">
 {
@@ -51,7 +51,7 @@
    "@id": "https://www.myspanishvisa.com/fr/partner-programme#webpage",
    "url": "https://www.myspanishvisa.com/fr/partner-programme",
    "name": "Programme partenaires",
-   "description": "Rejoignez le programme partenaires de My Spanish Visa. Touchez 5 % de commission, versée chaque mois ; les clients recommandés pour un visa non lucratif ou nomade numérique bénéficient de 10 % de réduction sur le dernier versement. Inscription gratuite.",
+   "description": "Rejoignez le programme partenaires de My Spanish Visa. Gagnez 5 % du montant payé par les clients que vous recommandez, pour toutes nos voies de visa, avec un versement mensuel. Inscription gratuite.",
    "inLanguage": "fr",
    "isPartOf": {
     "@id": "https://www.myspanishvisa.com/fr/#website"
@@ -286,7 +286,17 @@ body{font-family:'Inter','Segoe UI',system-ui,Arial,sans-serif;font-size:16px;li
 .msvp-form input:focus,.msvp-form select:focus,.msvp-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(12,25,48,.08)}
 .msvp-form textarea{min-height:120px;resize:vertical}
 .msvp-form .msvp-hint{font-size:.8rem;color:var(--muted);margin:.3rem 0 0}
-.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:#9aa3b2;color:#fff;font-weight:700;font-size:.95rem;cursor:not-allowed}
+.msvp-form button[type=submit]{width:100%;min-height:48px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:.95rem;cursor:pointer}
+.msvp-form button[type=submit]:hover{background:var(--red)}
+.msvp-form button[type=submit]:disabled{background:#9aa3b2;cursor:wait}
+.msvp-form [aria-invalid=true]{border-color:#c0392b}
+.msvp-form .msvp-err{font-size:.82rem!important;color:#b03a2e!important;margin:.3rem 0 0;font-weight:600}
+.msvp-form{position:relative}
+.msvp-hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.msvp-status{margin-top:1rem;padding:.85rem 1rem;border-radius:10px;font-size:.9rem;line-height:1.6}
+.msvp-status--info{background:#eef2f8;border:1px solid #c9d3e3;color:var(--navy)}
+.msvp-status--ok{background:#e8f5ec;border:1px solid #9fd1ae;color:#1d5a2e}
+.msvp-status--err{background:#fdecea;border:1px solid #f1b0a8;color:#7d1f14}
 .msvp-next{list-style:none;counter-reset:msvn}
 .msvp-next li{counter-increment:msvn;position:relative;padding-inline-start:2.3rem;margin-bottom:.9rem;font-size:.9rem;color:var(--muted);line-height:1.6}
 .msvp-next li::before{content:counter(msvn);position:absolute;inset-inline-start:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--cream);border:1px solid var(--border);color:var(--navy);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center}
@@ -483,10 +493,9 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <div class="msv__hero-inner">
         <div class="msv__eyebrow">Programme partenaires</div>
         <h1>Recommandez-nous des clients et <span class="msv__shimmer">gagnez 5 % de commission</span></h1>
-        <p class="msv__hero-sub">Pour les créateurs de contenu, les animateurs de communautés, les agents immobiliers, les professionnels de l’assurance et de la relocation, les conseillers fiscaux et toute autre entreprise dont les clients ont besoin d’un visa espagnol. Vous nous présentez le client, notre équipe spécialisée en immigration gère son dossier, et vous touchez 5 % de ce que le client paie une fois son dossier finalisé.</p>
+        <p class="msv__hero-sub">Pour les créateurs de contenu, les animateurs de communautés, les agents immobiliers, les professionnels de l’assurance et de la relocation, les conseillers fiscaux et toute autre entreprise dont les clients ont besoin d’un visa espagnol. Vous nous présentez le client, notre équipe spécialisée en immigration gère son dossier, et vous touchez une commission une fois son dossier finalisé : 5 % du montant effectivement payé par le client ; des taux plus élevés peuvent être convenus selon le volume de recommandations.</p>
         <div class="msv__btn-group">
           <a href="/fr/become-a-partner" class="msv__btn msv__btn--primary">Devenir partenaire</a>
-          <a href="/fr/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Estimer vos gains</a>
         </div>
       </div>
     </div>
@@ -512,7 +521,7 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <ol class="msvp-steps">
         <li><h3>Présentez-nous vos clients</h3><p>Parlez de My Spanish Visa à vos clients, membres ou abonnés lorsqu’ils ont besoin d’un visa espagnol. Nous vous indiquons comment vos recommandations sont enregistrées lorsque votre candidature est acceptée.</p></li>
         <li><h3>Nous gérons le dossier</h3><p>Notre équipe spécialisée en immigration accompagne le client depuis le premier examen de sa situation jusqu’à la décision sur sa demande. Vous n’avez aucune démarche administrative à effectuer.</p></li>
-        <li><h3>Vous touchez une commission</h3><p>Lorsque le dossier d’un client recommandé est finalisé, vous touchez 5 % du montant qu’il a effectivement payé. Nous payons chaque mois par virement bancaire, avec un relevé de recommandations.</p></li>
+        <li><h3>Vous touchez une commission</h3><p>Lorsque le dossier d’un client recommandé est finalisé, vous touchez une commission. Nous payons chaque mois par virement bancaire, avec un relevé de recommandations.</p></li>
       </ol>
     </div>
   </section>
@@ -524,15 +533,14 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <p>Les principales conditions du programme. Les partenaires acceptés reçoivent un contrat d’affiliation qui les détaille intégralement.</p>
       </div>
       <dl class="msvp-terms">
-        <div><dt>Commission</dt><dd>Commission standard de 5 % sur le montant effectivement payé pour nos services par le client recommandé, après sa réduction.</dd></div>
-        <div><dt>Réduction client</dt><dd>Les clients que vous recommandez pour une demande de visa non lucratif ou de visa nomade numérique bénéficient de 10 % de réduction sur le dernier versement de nos honoraires.</dd></div>
+        <div><dt>Commission</dt><dd>5 % du montant effectivement payé par le client ; des taux plus élevés peuvent être convenus selon le volume de recommandations.</dd></div>
+        <div><dt>Réductions clients</dt><dd>Des réductions pour les clients peuvent être convenues au cas par cas avec les partenaires qui recommandent des volumes plus importants.</dd></div>
         <div><dt>Quand la commission est acquise</dt><dd>Lorsque le dossier du client recommandé est finalisé.</dd></div>
-        <div><dt>Paiement</dt><dd>Chaque mois, par virement bancaire, avec un relevé indiquant les recommandations éligibles. La commission des dossiers finalisés au cours d’un mois civil est versée le mois suivant. Nous vous demandons vos coordonnées bancaires après l’acceptation de votre candidature, jamais via ce site.</dd></div>
-        <div><dt>Remboursements</dt><dd>Aucune commission n’est due sur un montant remboursé au client.</dd></div>
+        <div><dt>Paiement</dt><dd>Chaque mois, par virement bancaire, avec un relevé indiquant les recommandations éligibles. La commission des dossiers finalisés au cours d’un mois civil est versée le mois suivant.</dd></div>
         <div><dt>Coût et engagement</dt><dd>Inscription gratuite. Ni objectifs ni engagement minimum.</dd></div>
         <div><dt>Voies de visa</dt><dd>Toutes nos voies de visa sont prises en compte pour la commission.</dd></div>
         <div><dt>Exclusivité</dt><dd>Non exclusif par défaut.</dd></div>
-        <div><dt>Volumes plus importants</dt><dd>D’autres taux de commission peuvent être convenus pour un volume important et régulier. Tout taux convenu est inscrit dans le contrat d’affiliation.</dd></div>
+        <div><dt>Volumes plus importants</dt><dd>Tout taux plus élevé convenu selon le volume de recommandations est inscrit dans le contrat d’affiliation.</dd></div>
         <div><dt>Ce qui n’est pas inclus</dt><dd>Les taxes officielles, les primes d’assurance et les autres frais de tiers sont distincts de nos honoraires et ne sont pas pris en compte pour la commission.</dd></div>
       </dl>
     </div>
@@ -564,11 +572,11 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       </div>
       <div class="msvp-cards">
         <div><h3>Vos clients sont entre de bonnes mains</h3><p>Notre équipe spécialisée en immigration gère chaque dossier : vous pouvez nous recommander en toute confiance.</p></div>
-        <div><h3>Une commission sur chaque dossier finalisé</h3><p>5 % du montant effectivement payé par le client, pour toutes nos voies de visa.</p></div>
+        <div><h3>Gagnez 5 % du montant effectivement payé par le client</h3><p>Pour toutes nos voies de visa. Des taux plus élevés peuvent être convenus selon le volume de recommandations.</p></div>
         <div><h3>Aucune démarche administrative pour vous</h3><p>Vous nous présentez le client. Nous nous occupons des documents, des formulaires et du suivi avec lui.</p></div>
         <div><h3>Des versements mensuels clairs</h3><p>La commission est versée chaque mois par virement bancaire, avec un relevé indiquant les recommandations concernées.</p></div>
         <div><h3>Sans frais, sans objectifs</h3><p>Inscription gratuite, sans nombre minimum de recommandations et sans exclusivité.</p></div>
-        <div><h3>Une réduction pour vos clients</h3><p>Les clients que vous recommandez pour une demande de visa non lucratif ou de visa nomade numérique bénéficient de 10 % de réduction sur le dernier versement de nos honoraires.</p></div>
+        <div><h3>Des réductions pour vos clients</h3><p>Des réductions pour les clients peuvent être convenues au cas par cas avec les partenaires qui recommandent des volumes plus importants.</p></div>
       </div>
     </div>
   </section>
@@ -598,7 +606,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
         <div><h3>Renouvellements et prolongations</h3><p>Renouvellement de la résidence non lucrative, renouvellement de la résidence nomade numérique et prolongation du séjour pour études.</p></div>
         <div><h3>Voies de résidence</h3><p>Professionnel hautement qualifié (PAC et carte bleue UE) et résidence de longue durée (nationale et UE).</p></div>
       </div>
-      <p class="msvp-small" style="margin-top:1.25rem">Consultez les prix de nos services et une estimation de votre commission dans le <a href="/fr/partner-earnings-calculator">calculateur de gains partenaire</a>.</p>
     </div>
   </section>
 
@@ -620,12 +627,12 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <h2>Questions fréquentes</h2>
       <details><summary>Qui peut devenir partenaire ?</summary><div class="msv__faq-body"><p>Les créateurs de contenu, les animateurs de communautés, les agents immobiliers, les agents et compagnies d’assurance, les entreprises de relocation et de déménagement, les conseillers fiscaux et toute autre entreprise dont les clients ont besoin d’un visa espagnol. Nous examinons chaque candidature avant d’accepter un partenaire.</p></div></details>
       <details><summary>L’inscription est-elle payante ?</summary><div class="msv__faq-body"><p>Non. L’inscription au programme est gratuite, sans objectifs ni engagement minimum.</p></div></details>
-      <details><summary>Qu’obtiennent les clients que je recommande ?</summary><div class="msv__faq-body"><p>Pour une demande de visa non lucratif ou de visa nomade numérique, 10 % de réduction sur le dernier versement de nos honoraires. Notre équipe spécialisée en immigration gère leur dossier du début à la fin.</p></div></details>
-      <details><summary>Comment ma commission est-elle calculée ?</summary><div class="msv__faq-body"><p>La commission standard est de 5 % du montant effectivement payé pour nos services par le client recommandé, après sa réduction. Les taxes officielles, les primes d’assurance et les autres frais de tiers sont distincts de nos honoraires et ne sont pas inclus.</p></div></details>
-      <details><summary>Quand et comment suis-je payé ?</summary><div class="msv__faq-body"><p>La commission est acquise lorsque le dossier du client recommandé est finalisé. La commission des dossiers finalisés au cours d’un mois civil est versée le mois suivant par virement bancaire, avec un relevé indiquant les recommandations éligibles. Aucune commission n’est due sur un montant remboursé au client.</p></div></details>
+      <details><summary>Qu’obtiennent les clients que je recommande ?</summary><div class="msv__faq-body"><p>Notre équipe d’immigration gère leur dossier du début à la fin. Des réductions pour les clients peuvent être convenues au cas par cas avec les partenaires qui recommandent des volumes plus importants.</p></div></details>
+      <details><summary>Comment ma commission est-elle calculée ?</summary><div class="msv__faq-body"><p>La commission est de 5 % du montant effectivement payé par le client ; des taux plus élevés peuvent être convenus selon le volume de recommandations. Les taxes officielles, les primes d’assurance et les autres frais de tiers sont distincts de nos honoraires et ne sont pas inclus.</p></div></details>
+      <details><summary>Quand et comment suis-je payé ?</summary><div class="msv__faq-body"><p>La commission est acquise lorsque le dossier du client recommandé est finalisé. La commission des dossiers finalisés au cours d’un mois civil est versée le mois suivant par virement bancaire, avec un relevé indiquant les recommandations éligibles.</p></div></details>
       <details><summary>Dois-je m’occuper de démarches administratives ?</summary><div class="msv__faq-body"><p>Non. Vous nous présentez le client ; notre équipe spécialisée en immigration gère le dossier.</p></div></details>
       <details><summary>Comment mes recommandations sont-elles suivies ?</summary><div class="msv__faq-body"><p>Nous enregistrons manuellement chaque recommandation, selon les modalités convenues avec vous lors de votre adhésion, avant d’accepter le dossier du client recommandé. Le tableau de bord partenaire est en cours de mise en place ; en attendant, votre relevé mensuel indique vos recommandations éligibles.</p></div></details>
-      <details><summary>Le programme est-il exclusif ?</summary><div class="msv__faq-body"><p>Non. Les partenariats sont non exclusifs par défaut. D’autres taux de commission peuvent être convenus pour un volume important et régulier ; ils sont inscrits dans le contrat d’affiliation.</p></div></details>
+      <details><summary>Le programme est-il exclusif ?</summary><div class="msv__faq-body"><p>Non. Les partenariats sont non exclusifs par défaut.</p></div></details>
     </div>
   </div>
 
@@ -635,7 +642,6 @@ header.msv-nav .msv-nav__inner > .msv-nav__cta{display:none} /* as on the locale
       <p>Parlez-nous de votre activité et des personnes avec qui vous travaillez. Nous examinons chaque candidature avant d’accorder l’accès.</p>
       <div class="msv__btn-group">
         <a href="/fr/become-a-partner" class="msv__btn msv__btn--primary">Devenir partenaire</a>
-        <a href="/fr/partner-earnings-calculator" class="msv__btn msv__btn--outline-white">Estimer vos gains</a>
       </div>
     </div>
   </section>
